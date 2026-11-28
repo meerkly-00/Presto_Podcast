@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-28",
+  "kind": "poll",
+  "text": "Ce matin → Netanyahu offre à Eisenkot de diriger le gouvernement en premier en cas de rotation de poste.\n\nNouveau : Les deux conviennent de tenir des pourparlers de coalition\n\nUne rotation de premier ministre entre deux dirigeants de coalition : favorable ou défavorable?",
+  "poll": {
+    "options": [
+      "Favorable à cette formule",
+      "Défavorable à cette",
+      "Dépend des détails de",
+      "Pas d'opinion"
+    ],
+    "duration_minutes": 1440
+  }
+}
