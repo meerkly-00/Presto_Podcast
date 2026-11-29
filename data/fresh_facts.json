@@ -1,50 +1,54 @@
 {
-  "generated_at": "2026-11-28T20:45:45.422717+00:00",
+  "generated_at": "2026-11-29T02:50:55.069964+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Décès aux urgences québécoises",
-      "fait": "Un coroner recommande à Santé Québec de réexaminer la prise en charge d'une femme de 61 ans décédée après avoir passé près de trois heures dans la salle d'attente des urgences. Selon La Presse."
+      "sujet": "Contamination au plomb en Iowa",
+      "fait": "Selon la CBC, les résultats initiaux de laboratoire indiquent que la détonation contrôlée de près de cinq tonnes d'azoture de plomb dans le sud-est de l'Iowa n'a pas causé d'augmentation du métal lourd dans les plans d'eau approvisionnant la région en eau potable."
     },
     {
-      "sujet": "Loi 21 et constitutionnalité",
-      "fait": "Le premier ministre québécois Paul St-Pierre Plamondon demande au premier ministre du Manitoba Wab Kinew de se rétracter après que ce dernier ait qualifié la Loi sur la laïcité de l'État de « racisme législatif » suite à une décision de la Cour suprême du Canada. Selon La Presse."
+      "sujet": "Élections en Australie Victoria",
+      "fait": "Selon Al Jazeera, la coalition d'opposition libérale-nationale remporte au moins 49 sièges sur les 88 de la chambre basse victorienne, infligeant une défaite électorale majeure au Parti travailliste dans un bastion historique."
     },
     {
-      "sujet": "Élections palestiniennes",
-      "fait": "Huit pays, dont le Canada, appellent l'Autorité palestinienne à organiser des élections présidentielle et législatives au premier trimestre 2027. Selon La Presse."
+      "sujet": "Troubles en Albanie",
+      "fait": "Selon Al Jazeera, des manifestations étudiantes anti-gouvernementales en Albanie ont dégénéré en violences, avec des affrontements entre manifestants et forces de l'ordre."
     },
     {
-      "sujet": "Faillite bancaire américaine",
-      "fait": "United Fidelity Bank, basée à Evansville en Indiana, a été saisie dans la plus grande faillite bancaire américaine depuis 2024. First Citizens Bank reprendra tous les dépôts et actifs. Selon Global News."
+      "sujet": "Manifestation contre la violence faite aux femmes",
+      "fait": "Selon Al Jazeera, 2 500 personnes ont participé à un rassemblement dirigé par des hommes à Vienne contre la violence fondée sur le sexe, le deuxième tel événement organisé en Autriche cette année."
+    },
+    {
+      "sujet": "Situation sanitaire urgences Québec",
+      "fait": "Selon Radio-Canada, un patient est décédé dans la salle d'attente des urgences de l'hôpital Royal Victoria à Montréal mi-novembre, s'ajoutant à deux autres décès similaires en 2026 dans la région."
+    },
+    {
+      "sujet": "Accord de libre-échange Blue Jays",
+      "fait": "Selon Sportsnet, les Blue Jays de Toronto ont signé un contrat de cinq ans et 115 millions de dollars avec le lanceur Adrian Morejon, leur troisième signature de joueur autonome en cinq jours."
+    },
+    {
+      "sujet": "Netanyahu offre partage du pouvoir",
+      "fait": "Selon la CBC et Global News, le premier ministre israélien Benjamin Netanyahu a annoncé samedi qu'il accepterait de céder temporairement le pouvoir dans un gouvernement d'unité mené d'abord par Gadi Eisenkot."
+    },
+    {
+      "sujet": "Football universitaire Coupe Vanier",
+      "fait": "Selon Le Devoir et Radio-Canada, les Carabins de l'Université de Montréal remportent la Coupe Vanier en battant les Mustangs de Western 19-16, avec un placement de 36 verges en dernière seconde, décrochant leur deuxième titre consécutif."
+    },
+    {
+      "sujet": "Appel pour élections palestiniennes",
+      "fait": "Selon Radio-Canada et La Presse, huit pays dont le Canada appellent l'Autorité palestinienne à organiser des élections présidentielle et législative au premier trimestre 2027."
+    },
+    {
+      "sujet": "Loi 21 constitutionnalité confirmée",
+      "fait": "Selon La Presse et Le Devoir, la Cour suprême du Canada s'est prononcée sur la constitutionnalité de la Loi sur la laïcité de l'État du Québec, suscitant une controverse politique entre les premiers ministres du Québec et du Manitoba."
     },
     {
       "sujet": "Incident cybernétique Pacific Blue Cross",
-      "fait": "Pacific Blue Cross enquête sur un incident cybernétique perturbant ses services, sans préciser s'il y a eu violation de données sensibles. Selon Global News."
+      "fait": "Selon Global News, Pacific Blue Cross enquête sur un incident cybernétique perturbant ses services, sans préciser s'il y a eu violation de données sensibles."
     },
     {
-      "sujet": "Crypto-monnaie World Liberty",
-      "fait": "Le jeton World Liberty soutenu par Trump a chuté d'environ 50% en une nuit. Selon Reuters."
-    },
-    {
-      "sujet": "Frappe aérienne Myanmar",
-      "fait": "Des dizaines de civils ont été tués lors de frappes aériennes du gouvernement militaire du Myanmar contre un lieu de mariage et une école ces derniers jours. Selon BBC World."
-    },
-    {
-      "sujet": "Attaques Russie-Ukraine",
-      "fait": "Au moins 10 personnes ont été tuées en Ukraine lors d'attaques visant les infrastructures énergétiques. La Russie affirme avoir abattu un nombre record de drones, notamment plus de 50 au-dessus de Rostov. Selon Al Jazeera et Associated Press."
-    },
-    {
-      "sujet": "Tremblement de terre en Californie",
-      "fait": "Un tremblement de terre de magnitude 5 a frappé la Californie sans rapports immédiats de blessés ou de dégâts. Selon Global News."
-    },
-    {
-      "sujet": "Coalition gouvernementale Israël",
-      "fait": "Le premier ministre Netanyahou offre à Gadi Eisenkot de diriger le gouvernement en premier en cas de rotation de poste suite aux élections du 27 octobre. Les deux conviennent de tenir des pourparlers de coalition dimanche. Selon Al Jazeera."
-    },
-    {
-      "sujet": "Événements aquatiques déplacés du Canada",
-      "fait": "World Aquatics déplace deux épreuves de Coupe du monde hors du Canada en raison de la position du gouvernement fédéral interdisant l'entrée aux athlètes russes et biélorusses sauf s'ils concourent comme athlètes neutres. Selon CBC."
+      "sujet": "Prix des actions coréennes volatilité",
+      "fait": "Selon Bloomberg, les stocks coréens ayant connu une hausse de 116 % connaissent désormais une baisse majeure sans précédents parallèles comparables."
     }
   ]
 }
