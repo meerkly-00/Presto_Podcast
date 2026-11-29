@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-29",
+  "kind": "poll",
+  "text": "Ce matin → La droite espagnole en bonne position aux législatives. Nouveauté : Le Parti populaire remporte la majorité absolue avec le soutien de l'extrême droite, selon Radio-Canada.\n\nComment vois-tu les coalitions entre partis traditionnels et extrême droite en Europe ?",
+  "poll": {
+    "options": [
+      "Nécessaire face aux",
+      "Problématique pour les",
+      "Au cas par cas selon le",
+      "Sans opinion"
+    ],
+    "duration_minutes": 1440
+  }
+}
