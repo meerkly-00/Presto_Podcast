@@ -1,54 +1,50 @@
 {
-  "generated_at": "2026-11-29T02:50:55.069964+00:00",
+  "generated_at": "2026-11-29T21:09:45.540011+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Contamination au plomb en Iowa",
-      "fait": "Selon la CBC, les résultats initiaux de laboratoire indiquent que la détonation contrôlée de près de cinq tonnes d'azoture de plomb dans le sud-est de l'Iowa n'a pas causé d'augmentation du métal lourd dans les plans d'eau approvisionnant la région en eau potable."
+      "sujet": "Élection en Espagne",
+      "fait": "Le taux de participation aux élections législatives espagnoles atteint 68% à 18h, dépassant le taux de 2023. Selon Reuters, la droite espagnole apparaît en bonne position pour obtenir une majorité."
     },
     {
-      "sujet": "Élections en Australie Victoria",
-      "fait": "Selon Al Jazeera, la coalition d'opposition libérale-nationale remporte au moins 49 sièges sur les 88 de la chambre basse victorienne, infligeant une défaite électorale majeure au Parti travailliste dans un bastion historique."
+      "sujet": "Unification du Parti conservateur albertain",
+      "fait": "La Team Unity de Danielle Smith remporte les huit sièges du conseil exécutif à pourvoir en Alberta. Selon Radio-Canada, Danielle Smith semble avoir réussi à unifier son parti."
     },
     {
-      "sujet": "Troubles en Albanie",
-      "fait": "Selon Al Jazeera, des manifestations étudiantes anti-gouvernementales en Albanie ont dégénéré en violences, avec des affrontements entre manifestants et forces de l'ordre."
+      "sujet": "Accord nucléaire iranien",
+      "fait": "Les Suisses votent en faveur d'une facilitation des exportations d'armes. Selon Radio-Canada, les exportations suisses de matériel de guerre ont bondu de 43% après deux années de recul."
     },
     {
-      "sujet": "Manifestation contre la violence faite aux femmes",
-      "fait": "Selon Al Jazeera, 2 500 personnes ont participé à un rassemblement dirigé par des hommes à Vienne contre la violence fondée sur le sexe, le deuxième tel événement organisé en Autriche cette année."
+      "sujet": "Violence au Pakistan",
+      "fait": "Onze mineurs de charbon sont tués par des hommes armés dans la province du Balouchistan. Selon Al Jazeera, ces meurtres surviennent dans un contexte de violences contre les travailleurs dans cette région riche en ressources."
     },
     {
-      "sujet": "Situation sanitaire urgences Québec",
-      "fait": "Selon Radio-Canada, un patient est décédé dans la salle d'attente des urgences de l'hôpital Royal Victoria à Montréal mi-novembre, s'ajoutant à deux autres décès similaires en 2026 dans la région."
+      "sujet": "Brèche de sécurité RuneScape",
+      "fait": "Le jeu RuneScape subit une brèche exposant des millions d'adresses e-mail de joueurs et potentiellement des mots de passe hachés. Selon The Verge, Jagex recommande à tous les joueurs de changer immédiatement leurs mots de passe."
     },
     {
-      "sujet": "Accord de libre-échange Blue Jays",
-      "fait": "Selon Sportsnet, les Blue Jays de Toronto ont signé un contrat de cinq ans et 115 millions de dollars avec le lanceur Adrian Morejon, leur troisième signature de joueur autonome en cinq jours."
+      "sujet": "Discussions de coalition en Israël",
+      "fait": "Le Premier ministre Benjamin Netanyahu et le chef de l'opposition Gadi Eisenkot tiennent une réunion 'professionnelle' après que Netanyahu ait proposé une démission temporaire dans un gouvernement d'union. Selon Al Jazeera, Eisenkot minimise les perspectives d'un tel accord."
     },
     {
-      "sujet": "Netanyahu offre partage du pouvoir",
-      "fait": "Selon la CBC et Global News, le premier ministre israélien Benjamin Netanyahu a annoncé samedi qu'il accepterait de céder temporairement le pouvoir dans un gouvernement d'unité mené d'abord par Gadi Eisenkot."
+      "sujet": "Tensions migratoires à Crète",
+      "fait": "Environ 2000 migrants arrivent à Crète par bateau depuis vendredi. Selon la BBC, le ministre grec des migrations qualifie cet afflux massif de fin de semaine comme le plus difficile de l'année."
     },
     {
-      "sujet": "Football universitaire Coupe Vanier",
-      "fait": "Selon Le Devoir et Radio-Canada, les Carabins de l'Université de Montréal remportent la Coupe Vanier en battant les Mustangs de Western 19-16, avec un placement de 36 verges en dernière seconde, décrochant leur deuxième titre consécutif."
+      "sujet": "Rappel de dégivreurs de serrures",
+      "fait": "Santé Canada annonce le rappel de plusieurs produits de dégivrage en raison de risques de fuite et d'incendie. Selon La Presse, plusieurs produits sont affectés par ce rappel."
     },
     {
-      "sujet": "Appel pour élections palestiniennes",
-      "fait": "Selon Radio-Canada et La Presse, huit pays dont le Canada appellent l'Autorité palestinienne à organiser des élections présidentielle et législative au premier trimestre 2027."
+      "sujet": "Réunion OPEC+ sur la production",
+      "fait": "L'OPEC+ échoue à faire des progrès sur les décisions clés de 2027 et reporte l'examen de la production à 2027 au milieu de désaccords. Selon Reuters et le Wall Street Journal, des divergences émergent concernant les décisions futures."
     },
     {
-      "sujet": "Loi 21 constitutionnalité confirmée",
-      "fait": "Selon La Presse et Le Devoir, la Cour suprême du Canada s'est prononcée sur la constitutionnalité de la Loi sur la laïcité de l'État du Québec, suscitant une controverse politique entre les premiers ministres du Québec et du Manitoba."
+      "sujet": "Crise de traçabilité alimentaire",
+      "fait": "L'enquête sur une éclosion de salmonellose liée à des pistaches iraniennes contaminées a été entravée par des problèmes de traçabilité. Selon La Presse, plus de 200 personnes ont été affectées au Canada et les défaillances des importateurs ont retardé le travail de l'ACIA."
     },
     {
-      "sujet": "Incident cybernétique Pacific Blue Cross",
-      "fait": "Selon Global News, Pacific Blue Cross enquête sur un incident cybernétique perturbant ses services, sans préciser s'il y a eu violation de données sensibles."
-    },
-    {
-      "sujet": "Prix des actions coréennes volatilité",
-      "fait": "Selon Bloomberg, les stocks coréens ayant connu une hausse de 116 % connaissent désormais une baisse majeure sans précédents parallèles comparables."
+      "sujet": "Accident automobile à Montréal",
+      "fait": "Une perte de contrôle automobile cause un décès et trois blessés graves après qu'une voiture ait percuté un arbre dans un parc de Côte-des-Neiges–Notre-Dame-de-Grâce. Selon La Presse, l'incident s'est produit dimanche après-midi."
     }
   ]
 }
