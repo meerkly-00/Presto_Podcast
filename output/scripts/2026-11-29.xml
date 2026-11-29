@@ -1,0 +1,71 @@
+```xml
+<script>
+  <intro>Bonjour, on est le dimanche vingt-neuf novembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : la Cour suprême et la loi vingt et un, l'actualité internationale avec Israël, Taïwan et l'Espagne, l'économie et quelques nouvelles de tech et de sport.</intro>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    On commence au Québec, où les réactions continuent de s'accumuler après la décision de la Cour suprême sur la loi vingt et un. Selon Radio-Canada, ce jugement de plus de cinq cents pages, qualifié d'historique par le plus haut tribunal du pays, a validé la presque totalité de la loi québécoise sur la laïcité de l'État. Les employés de l'État en position d'autorité ne retrouvent donc pas le droit de porter des signes religieux ostentatoires dans le cadre de leurs fonctions. Seuls les députés de l'Assemblée nationale sont dispensés de cette obligation.
+
+    Toujours selon Radio-Canada, un point a particulièrement divisé les juges : l'usage par le Québec de la disposition de dérogation pour adopter cette loi de manière préventive. Le jugement précise que cette clause n'empêche pas les tribunaux d'examiner si la loi porte atteinte aux droits fondamentaux, ce qui explique pourquoi certains observateurs qualifient la décision de demi-victoire pour le gouvernement québécois.
+
+    La controverse a aussi une dimension interprovinciale. Selon Le Devoir, le chef du Parti québécois, Paul St-Pierre Plamondon, a condamné les propos du premier ministre du Manitoba, Wab Kinew, qui s'était dit déçu du jugement et avait qualifié la loi vingt et un de, je le cite : "racisme législatif", fin de citation.
+
+    Ailleurs au pays, Global News rapporte que la première ministre de l'Alberta, Danielle Smith, a lancé un appel à l'unité devant environ huit mille cinq cents membres du Parti conservateur uni à Calgary. Il s'agissait du premier rassemblement du genre depuis qu'une majorité d'Albertains ont voté pour rester au sein du Canada le mois dernier. L'appel a suscité des réactions mitigées.
+
+    Du côté du dossier ferroviaire, Radio-Canada rapporte que le ministre fédéral des Transports, Steven MacKinnon, défend le projet de train à grande vitesse en affirmant que le Québec en sort grand gagnant. Le ministre défend également l'élargissement des pouvoirs d'expropriation accordés au gouvernement fédéral dans ce dossier.
+
+    En bref, Global News rapporte que Pacific Blue Cross enquête sur un incident informatique qui perturbe ses services, sans préciser si des renseignements sensibles ont été compromis. Et dans le réseau de la santé, La Presse rapporte que l'hôpital Pierre-Boucher, à Longueuil, transformera bientôt les vestiaires des employés et la buanderie pour y aménager des cliniques externes, faute d'espace ailleurs dans l'établissement.
+  </chapitre>
+
+  <chapitre titre="International">
+    À l'international, la situation politique en Israël évolue rapidement. Selon CBC, le premier ministre sortant Benjamin Netanyahu a offert samedi de former un gouvernement d'unité où il céderait temporairement le pouvoir à son rival, l'ancien chef militaire Gadi Eisenkot. Selon Global News, Netanyahu a affirmé sur les réseaux sociaux qu'il croit devoir diriger en premier, mais que, je le cite : "unity is the need of the hour", fin de citation. La BBC rapporte que les deux rivaux se sont rencontrés pour tenter de dénouer l'impasse électorale qui secoue le pays.
+
+    En Espagne, les électeurs se rendent aux urnes aujourd'hui dans un scrutin législatif à haut risque. Selon la BBC, le premier ministre socialiste Pedro Sanchez a déclenché des élections anticipées après le rejet par les députés de réformes prévues au logement. Il brigue un nouveau mandat dans une course jugée serrée.
+
+    À Taïwan, l'Associated Press rapporte que le parti d'opposition a conservé le contrôle de la mairie de Taipei lors d'élections locales suivies de près par Pékin, même si le parti au pouvoir, que la Chine considère comme séparatiste, a remporté d'autres secteurs considérés comme des bastions de l'opposition. Selon Reuters, la Chine a répondu à ces élections par un nouvel appel à la, je le cite : "reunification", fin de citation.
+
+    En Ukraine, la guerre continue de faire des victimes. Selon l'Associated Press, au moins dix personnes ont été tuées à travers le pays alors que la Russie a abattu un nombre de drones proche d'un record. Sur le plan militaire, Reuters rapporte que l'entreprise suédoise Saab a obtenu un contrat de près de cinq cents millions de dollars pour la fourniture de radars à l'Ukraine.
+
+    En Estonie, CBC s'intéresse à la ville de Narva, située à la frontière russe, qui s'apprête à voir ses passages terrestres avec la Russie fermés dans le contexte de la confrontation entre Vladimir Poutine et l'Europe. Des familles qui pouvaient auparavant se visiter en dix minutes de marche devront désormais faire un détour de centaines de kilomètres, mais des défenseurs de la mesure soutiennent qu'il est impossible de tenir tête à Moscou sans douleur à l'intérieur même du pays.
+
+    En Albanie, CBC rapporte que des manifestations étudiantes ont tourné à la violence samedi à Tirana, des milliers de personnes réclamant la démission du premier ministre Edi Rama, dans ce qui constitue la plus récente d'une longue série de mobilisations antigouvernementales.
+
+    Du côté du marché pétrolier, Reuters rapporte que l'OPEP+ devrait maintenir sa production inchangée, alors que la guerre en Iran et des divisions persistantes sur les capacités de production compliquent les discussions au sein du cartel.
+
+    En Australie, Al Jazeera rapporte que la gouverneure générale Sam Mostyn a remis la plus haute distinction du pays pour acte de bravoure à Ahmed al-Ahmed, décrivant son geste lors de l'attaque de Bondi Beach comme, je le cite : "the most conspicuous courage", fin de citation.
+
+    Finalement, en Californie, Le Devoir rapporte qu'un séisme d'une magnitude préliminaire de cinq a secoué le sud de la région samedi matin, près de Manhattan Beach. Aucun blessé ni dégât important n'a été signalé, mais il s'agit du séisme le plus important dans la région depuis deux mille quatorze.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie. Selon Global News, la Federal Deposit Insurance Corporation américaine a annoncé la prise de contrôle de United Fidelity Bank, de l'Indiana, dans ce qui constitue la plus importante faillite bancaire américaine depuis deux mille vingt-quatre. L'organisme a précisé que First Citizens Bank reprendra l'ensemble des dépôts et des actifs de l'institution.
+
+    Du côté canadien, CBC rapporte que l'industrie des fonds négociés en bourse approche les mille milliards de dollars d'actifs nets sous gestion au pays, ayant atteint environ neuf cent quarante et un milliards de dollars à la fin du mois d'octobre. Ce jalon survient trente-six ans après l'inscription du tout premier fonds négocié en bourse au monde à la Bourse de Toronto, en mille neuf cent quatre-vingt-dix.
+
+    En politique américaine, The Economist s'intéresse à une première confrontation interne chez les démocrates, où le sénateur Chris Van Hollen conteste le leadership de Chuck Schumer au Sénat, un enjeu que le magazine décrit comme allant bien au-delà de la simple question de qui dirigera la formation parlementaire.
+
+    Du côté de la cryptomonnaie, Reuters rapporte que le jeton World Liberty, associé à Donald Trump, a chuté d'environ cinquante pour cent du jour au lendemain. Aucun détail supplémentaire n'accompagne pour l'instant cette dégringolade.
+
+    En Chine, le Financial Times s'intéresse à la transformation du marché de l'énergie verte dans le pays, tandis que Bloomberg rapporte que la banque centrale du Nigeria prévoit lancer des marchés de prises en pension et de swaps en deux mille vingt-sept.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, The Verge fait un retour sur le Vendredi fou. Presque toutes les offres annoncées restent disponibles, bien que certains détaillants prévoient y mettre fin au cours du week-end. Le magazine souligne que le MacBook Air d'Apple est retombé à son prix d'avant la hausse tarifaire pour la première fois depuis juillet, une aubaine jugée notable dans un contexte où les prix ont généralement augmenté dans plusieurs catégories de produits.
+
+    En sécurité informatique, l'Associated Press rapporte que des pirates informatiques se sont introduits dans le système infonuagique de l'armée de l'air américaine, mais que les composantes critiques n'ont pas été touchées. Au Québec, Radio-Canada s'intéresse à la manière dont les criminels utilisent les informations piratées contre les victimes, les nombreuses données volées pouvant à terme faire augmenter significativement les vols d'identité.
+
+    Du côté de la recherche, La Presse rapporte que l'intelligence artificielle pourrait aider à déchiffrer des langues mortes dont il ne reste que des traces écrites aujourd'hui indéchiffrables, une piste explorée par des chercheurs qui y voient une nouvelle frontière pour cette technologie.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Au hockey, Le Devoir rapporte que le Canadien de Montréal s'est incliné face aux Golden Knights de Vegas, subissant une quatrième défaite de suite. L'entraîneur-chef Martin St-Louis a complètement remanié ses trios pour tenter de relancer son équipe. Selon TVA Sports, la séquence actuelle pourrait devenir préoccupante pour la formation montréalaise.
+
+    Ailleurs dans la Ligue nationale, Sportsnet rapporte que les Oilers d'Edmonton ont vaincu leurs adversaires en prolongation grâce à un but de Leon Draisaitl, après un but égalisateur de dernière seconde du défenseur Evan Bouchard. Les Maple Leafs de Toronto, de leur côté, ont perdu en prolongation face aux Penguins de Pittsburgh à Pittsburgh même, après avoir laissé filer une avance tardive.
+
+    Au baseball, Sportsnet rapporte que les Blue Jays de Toronto ont conclu une entente historique de cinq ans et cent quinze millions de dollars avec le releveur Adrian Morejon, leur troisième signature majeure de joueur autonome en cinq jours.
+
+    Finalement, à Montréal, TVA Sports rapporte qu'une manifestation baptisée "Sauvez l'Impact" a réuni des partisans devant le stade Saputo.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du dimanche vingt-neuf novembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
