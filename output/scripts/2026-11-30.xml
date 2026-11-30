@@ -1,0 +1,59 @@
+```xml
+<script>
+  <intro>Bonjour, on est le lundi trente novembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : l'Espagne bascule à droite, un procès historique s'ouvre à La Haye, les marchés profitent du lundi post-Thanksgiving, et un dossier chaud sur le serment au roi à l'Assemblée nationale.</intro>
+
+  <chapitre titre="International">
+    On commence à l'international, où l'Espagne a officiellement tourné une page politique majeure. Selon l'Associated Press, confirmé par Reuters et CBC, le Parti populaire et le parti d'extrême droite Vox ont battu le premier ministre sortant Pedro Sanchez lors de l'élection législative de dimanche, les deux formations ayant obtenu ensemble bien plus que les cent soixante-seize sièges nécessaires pour former un gouvernement. Selon CBC, ce résultat reflète une demande plus large, à l'échelle européenne, pour un resserrement des politiques d'immigration. The Economist souligne qu'il s'agit d'un taux de participation particulièrement élevé, et que l'Espagne devient ainsi le dernier pays européen en date à basculer vers la droite. Selon l'Associated Press, des négociations difficiles s'annoncent maintenant entre les conservateurs et l'extrême droite pour former une coalition.
+
+    Toujours à l'international, le procès de l'ancien président des Philippines Rodrigo Duterte s'est ouvert lundi devant la Cour pénale internationale, à La Haye. Selon Reuters, confirmé par l'Associated Press et CBC, monsieur Duterte a plaidé non coupable aux trois chefs d'accusation de crimes contre l'humanité liés à sa campagne meurtrière contre la drogue. Selon Al Jazeera, des groupes de défense des droits de la personne estiment que cette campagne a fait environ trente mille morts. Par ailleurs, l'Associated Press rapporte que son propre travail d'enquête a révélé des lacunes dans le processus de vérification des antécédents des juges siégeant à la Cour pénale internationale.
+
+    Au Moyen-Orient, Al Jazeera se penche sur une série d'attaques répétées contre des navires qui transitent par le détroit d'Ormuz, que des experts attribuent à l'Iran. Selon Al Jazeera, cette stratégie viserait à maximiser les dommages causés et à dissuader les navires de emprunter le détroit. Toujours selon Al Jazeera, Israël, avec l'appui des États-Unis, pousse pour mettre fin au mandat de la force de maintien de la paix de l'ONU au Liban, la FINUL, ce qui inquiète certains responsables quant au vide sécuritaire que cela pourrait créer dans le sud du pays.
+
+    En Asie, la BBC rapporte que le dirigeant nord-coréen Kim Jong-un doit se rendre en Chine, selon les médias d'État nord-coréens. Il s'agirait de sa deuxième rencontre de l'année avec le président chinois Xi Jinping, après la visite de ce dernier à Pyongyang en juin. Par ailleurs, CBC rapporte que le renseignement allemand a conclu, la semaine dernière, que la Russie prévoirait lancer une arme nucléaire en orbite terrestre d'ici la fin de l'année, ce qui constituerait une violation directe du traité de l'ONU sur l'espace extra-atmosphérique.
+
+    En Birmanie, un autobus transportant des élèves et du personnel scolaire a fait une sortie de route sur un chemin de montagne et a plongé dans un ravin près de Mandalay. Selon Al Jazeera, confirmé par CBC, l'accident a fait vingt-quatre morts.
+
+    Aux États-Unis, la BBC rapporte que plus de cent répliques sismiques ont été enregistrées depuis le tremblement de terre survenu samedi à Los Angeles. Des experts cités par la BBC estiment que ces répliques pourraient se poursuivre pendant une à deux semaines, en s'atténuant progressivement. En Alaska, Reuters rapporte qu'une alerte au tsunami a été levée après un puissant séisme de magnitude sept virgule cinq survenu au large des côtes.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, le dossier du serment au roi continue d'occuper l'actualité politique. Selon Radio-Canada, la Cour d'appel a rendu une décision d'urgence qui ne tranche pas sur le fond du litige, en attendant de juger de la légitimité de la suspension de la loi quatre à l'Assemblée nationale. Toujours selon Radio-Canada, un ancien député libéral fédéral, René Arseneault, qui avait déposé en deux mille vingt-trois un projet de loi pour rendre ce serment facultatif à Ottawa, qualifie la pratique actuelle de dépassée et appelée à disparaître. Par ailleurs, le Journal de Montréal rapporte que l'avocat à l'origine de la démarche pour ramener le serment au roi nie avoir eu, par le passé, une carrière de chanteur hip-hop.
+
+    Du côté du bien-être animal, Radio-Canada rapporte que les épiciers refusent de préciser comment ils vérifient les conditions d'élevage chez leurs fournisseurs, dans le cadre des certifications de bien-être animal. En parallèle, Les Affaires rapporte que l'Union des producteurs agricoles demande à Québec d'enquêter sur des cas de maltraitance signalés et de rétablir les faits.
+
+    En Alberta, CBC rapporte que l'establishment fédéraliste du Parti conservateur uni a largement remporté les élections internes tenues lors du congrès du parti, ce qui laisse les partisans d'une plus grande autonomie, voire d'indépendance, amers et désillusionnés. Certains observateurs cités par CBC y voient une fracture grandissante au sein de la formation de la première ministre Danielle Smith, malgré un message officiel d'unité.
+
+    Dans les prisons fédérales du Québec, CBC rapporte, documents à l'appui, que des milliers d'objets interdits, allant de drogues et de téléphones cellulaires jusqu'à des armes, continuent d'être confisqués. Des agents correctionnels cités par CBC attribuent une large part de cette contrebande à l'utilisation de drones et soutiennent que les autorités n'en font pas assez pour les intercepter.
+
+    Du côté de l'éducation, Le Devoir rapporte qu'une trentaine de sommités universitaires américaines ont rejoint les rangs des universités québécoises depuis deux mille vingt-quatre, un mouvement qui profiterait directement au milieu universitaire d'ici.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où les marchés amorcent la semaine sur une note positive. Selon Bloomberg, les actions asiatiques et les contrats à terme sur le Nasdaq ont progressé lundi, l'intelligence artificielle demeurant au centre de l'attention des investisseurs. Selon Reuters, les marchés boursiers rebondissent après une semaine jugée risquée, le titre de Nvidia revenant à l'avant-plan. Reuters souligne par ailleurs que la multiplication des entrées en bourse de géants liés à l'intelligence artificielle commence à fragiliser l'un des piliers qui avaient soutenu les actions américaines jusqu'ici. Selon le Financial Times, les actions technologiques américaines s'apprêtent à terminer en hausse un mois jugé difficile.
+
+    Du côté obligataire, le Wall Street Journal rapporte que les taux des bons du Trésor américain ont progressé lors d'une séance écourtée au lendemain de l'Action de grâce.
+
+    En Corée du Sud, le Wall Street Journal rapporte que les actions ont bondi à la suite d'un appel de capitaux de plusieurs milliards de dollars visant à stabiliser les marchés. En Inde, Reuters rapporte que les actions progressent alors que le marché se dirige vers son meilleur mois en six ans. Selon Bloomberg, la production industrielle japonaise a fléchi de façon inattendue, en raison d'une accumulation des stocks.
+
+    Ailleurs, Reuters rapporte qu'un conflit commercial touche Taïwan : l'entreprise Gigabyte aurait retracé des puces Nvidia interdites d'exportation vers la Chine jusqu'à un client basé en Malaisie. Toujours selon le Wall Street Journal, l'Organisation des pays exportateurs de pétrole et ses alliés ont prolongé jusqu'en deux mille vingt-sept leur révision des niveaux de production, dans un contexte de désaccords internes et d'incertitude liée à la guerre.
+
+    Au Canada, BNN Bloomberg rapporte que des infirmières réclament l'imposition de ratios obligatoires entre le personnel infirmier et les patients. Toujours selon BNN Bloomberg, un leader de la Chambre des communes soutient que le processus d'approbation des projets doit changer, le qualifiant de lourd, trop long et redondant.
+
+    Au Québec, Les Affaires rapporte que le secteur spatial canadien montre des signes d'essoufflement. Le Devoir, de son côté, rapporte que les capitaux canadiens destinés au financement des technologies propres se font de plus en plus rares, alors que le déficit annuel d'investissement dans la lutte contre les changements climatiques dépasse les cent milliards de dollars au pays. Selon des investisseurs cités par Le Devoir, il ne suffit plus pour les jeunes entreprises de présenter une technologie fonctionnelle : elles doivent aussi démontrer des perspectives commerciales crédibles.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, The Verge rapporte que le bureau du greffier de la Cour du comté de Cook, en Illinois, fonctionne désormais uniquement sur papier à la suite d'un incident de cybersécurité survenu le jour de l'Action de grâce, qui a mis hors ligne son système de gestion des dossiers. Selon un communiqué cité par ABC News et repris par The Verge, les renseignements personnels des usagers n'auraient pas été compromis, et l'incident fait l'objet d'une enquête.
+
+    Toujours en tech, The Verge rapporte que le patron de Nvidia, Jensen Huang, doit témoigner cette semaine devant le Congrès américain. Le conseiller juridique général de l'entreprise, Tim Teter, doit aussi répondre aux questions de membres de comités de la Chambre des représentants lors d'une séance à huis clos. Selon The Verge, monsieur Huang devrait être interrogé sur ses liens avec Alice Huang, soupçonnée d'espionnage pour le compte de la Chine, ainsi que sur la vente de puces à des intermédiaires qui auraient pu les acheminer de façon détournée vers la Chine.
+
+    Ici, le ministre fédéral de l'Intelligence artificielle, Evan Solomon, a reconnu en entrevue à La Presse que l'acceptabilité sociale n'est pas acquise pour les entreprises qui souhaitent construire des centres de données au Canada. Il a précisé les mesures prises par Ottawa, en collaboration avec les municipalités, pour répondre aux préoccupations citoyennes. En lien avec ce dossier, Radio-Canada rapporte que l'appétit grandissant pour l'intelligence artificielle risque d'accélérer la production de polluants dits éternels, plusieurs géants de l'industrie chimique misant sur une demande accrue pour les PFAS.
+
+    Toujours en lien avec l'IA, Les Affaires souligne que les investisseurs font face à beaucoup de questions et à peu de certitudes lorsque vient le temps d'investir dans ce secteur.
+
+    Un mot enfin sur le Cyber Monday : The Verge rapporte que la plupart des rabais annoncés lors du Vendredi fou demeurent offerts, incluant une réduction importante sur le MacBook Air d'Apple équipé de la puce M cinq, qui serait retombé à son prix d'avant la hausse tarifaire.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du lundi trente novembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```

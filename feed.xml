@@ -23,6 +23,17 @@
       <link>https://www.prestopodcast.online</link>
     </image>
     <item>
+      <title>Presto — édition du 30 novembre 2026</title>
+      <description>Au menu : International, Actualité québécoise et canadienne, Économie et marchés, Tech</description>
+      <pubDate>Mon, 30 Nov 2026 11:00:46 +0000</pubDate>
+      <guid isPermaLink="false">https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-11-30/2026-11-30.mp3</guid>
+      <enclosure url="https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-11-30/2026-11-30.mp3" type="audio/mpeg" length="7503990"/>
+      <itunes:duration>692</itunes:duration>
+      <itunes:summary>Au menu : International, Actualité québécoise et canadienne, Économie et marchés, Tech</itunes:summary>
+      <itunes:episode>191</itunes:episode>
+      <itunes:image href="https://www.prestopodcast.online/artwork-v2.jpg"/>
+    </item>
+    <item>
       <title>Presto — édition du 29 novembre 2026</title>
       <description>Au menu : Actualité québécoise et canadienne, International, Économie et marchés, Tech, Sport</description>
       <pubDate>Sun, 29 Nov 2026 11:00:39 +0000</pubDate>
