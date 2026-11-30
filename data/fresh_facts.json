@@ -1,50 +1,54 @@
 {
-  "generated_at": "2026-11-29T21:09:45.540011+00:00",
+  "generated_at": "2026-11-30T03:10:56.208409+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Élection en Espagne",
-      "fait": "Le taux de participation aux élections législatives espagnoles atteint 68% à 18h, dépassant le taux de 2023. Selon Reuters, la droite espagnole apparaît en bonne position pour obtenir une majorité."
+      "sujet": "Hausse de taxes à Montréal",
+      "fait": "La mairesse Soraya Martinez Ferrada maintient sa décision d'augmenter les taxes résidentielles de 9,8 % mais garde la porte ouverte à un recul en attendant les recommandations de la Commission sur les finances. Selon La Presse, une deuxième élue, Caroline Braun (mairesse d'Outremont), quitte le parti Ensemble Montréal en dénonçant cette hausse."
+    },
+    {
+      "sujet": "Élections législatives en Espagne",
+      "fait": "Le Parti populaire (PP) de droite remporte les élections législatives espagnoles avec le soutien du parti d'extrême droite Vox, obtenant ensemble bien au-delà des 176 sièges nécessaires pour former un gouvernement. Selon Al Jazeera et Global News, Pedro Sánchez est vaincu."
+    },
+    {
+      "sujet": "Visite de Kim Jong Un en Chine",
+      "fait": "Kim Jong Un se prépare à visiter la Chine selon les médias d'État nord-coréens. Selon la BBC, ce serait sa deuxième rencontre avec Xi Jinping en 2026, après la visite de Xi à Pyongyang en juin."
+    },
+    {
+      "sujet": "Israël et peine capitale palestinienne",
+      "fait": "Israël envisage de poursuivre Qadri Samara, accusé du meurtre d'un colon en Cisjordanie occupée, en vertu d'une loi modifiée permettant de demander la peine de mort. Selon Al Jazeera et Le Devoir, ce serait le premier cas d'application de cette nouvelle loi."
+    },
+    {
+      "sujet": "Procès du former président Duterte",
+      "fait": "Rodrigo Duterte, ancien président des Philippines, est en procès devant la Cour pénale internationale pour crimes présumés contre l'humanité. Selon la BBC, Jonathan Head explique pourquoi ce procès est historique."
+    },
+    {
+      "sujet": "Épidémie d'Ebola en RDC",
+      "fait": "Le bilan des morts d'Ebola en République démocratique du Congo a dépassé 6 000 personnes. Selon Le Devoir, la pire épidémie antérieure en RDC avait fait environ 2 300 morts pour 3 500 malades."
+    },
+    {
+      "sujet": "Appel pour élections palestiniennes",
+      "fait": "Le Canada se joint à sept autres pays pour appeler à l'organisation d'élections législatives et présidentielles palestiniennes au premier trimestre 2027. Selon Global News et La Presse, les ministres des Affaires étrangères expriment leur regret face au report des élections."
+    },
+    {
+      "sujet": "Médicaments GLP-1 sans ordonnance",
+      "fait": "Radio-Canada rapporte qu'il est possible de se procurer des médicaments d'ordonnance comme l'Ozempic et le Wegovy en quelques jours par la poste sans consultation médicale."
+    },
+    {
+      "sujet": "Hydro-Québec et cybersécurité par IA",
+      "fait": "Hydro-Québec utilise l'intelligence artificielle pour renforcer ses capacités de cybersécurité afin de répondre aux nouvelles menaces. Selon Radio-Canada, cela fait partie de sa stratégie pour combattre les cyber-attaques."
+    },
+    {
+      "sujet": "Eau douce et sécheresses au Québec",
+      "fait": "Une nouvelle étude constate que les changements climatiques augmentent les précipitations mais provoquent paradoxalement des sécheresses, notamment au Québec, en raison de la raréfaction de l'eau douce. Selon La Presse, ce phénomène alerte les chercheurs."
+    },
+    {
+      "sujet": "Témoignage de Jensen Huang au Congrès",
+      "fait": "Le PDG d'Nvidia, Jensen Huang, est convoqué à témoigner devant le Congrès américain cette semaine. Selon The Verge, il devra répondre à des questions sur sa relation avec une femme soupçonnée d'être une espionne chinoise et sur la vente de puces à des intermédiaires qui auraient pu les contrebander vers la Chine."
     },
     {
       "sujet": "Unification du Parti conservateur albertain",
-      "fait": "La Team Unity de Danielle Smith remporte les huit sièges du conseil exécutif à pourvoir en Alberta. Selon Radio-Canada, Danielle Smith semble avoir réussi à unifier son parti."
-    },
-    {
-      "sujet": "Accord nucléaire iranien",
-      "fait": "Les Suisses votent en faveur d'une facilitation des exportations d'armes. Selon Radio-Canada, les exportations suisses de matériel de guerre ont bondu de 43% après deux années de recul."
-    },
-    {
-      "sujet": "Violence au Pakistan",
-      "fait": "Onze mineurs de charbon sont tués par des hommes armés dans la province du Balouchistan. Selon Al Jazeera, ces meurtres surviennent dans un contexte de violences contre les travailleurs dans cette région riche en ressources."
-    },
-    {
-      "sujet": "Brèche de sécurité RuneScape",
-      "fait": "Le jeu RuneScape subit une brèche exposant des millions d'adresses e-mail de joueurs et potentiellement des mots de passe hachés. Selon The Verge, Jagex recommande à tous les joueurs de changer immédiatement leurs mots de passe."
-    },
-    {
-      "sujet": "Discussions de coalition en Israël",
-      "fait": "Le Premier ministre Benjamin Netanyahu et le chef de l'opposition Gadi Eisenkot tiennent une réunion 'professionnelle' après que Netanyahu ait proposé une démission temporaire dans un gouvernement d'union. Selon Al Jazeera, Eisenkot minimise les perspectives d'un tel accord."
-    },
-    {
-      "sujet": "Tensions migratoires à Crète",
-      "fait": "Environ 2000 migrants arrivent à Crète par bateau depuis vendredi. Selon la BBC, le ministre grec des migrations qualifie cet afflux massif de fin de semaine comme le plus difficile de l'année."
-    },
-    {
-      "sujet": "Rappel de dégivreurs de serrures",
-      "fait": "Santé Canada annonce le rappel de plusieurs produits de dégivrage en raison de risques de fuite et d'incendie. Selon La Presse, plusieurs produits sont affectés par ce rappel."
-    },
-    {
-      "sujet": "Réunion OPEC+ sur la production",
-      "fait": "L'OPEC+ échoue à faire des progrès sur les décisions clés de 2027 et reporte l'examen de la production à 2027 au milieu de désaccords. Selon Reuters et le Wall Street Journal, des divergences émergent concernant les décisions futures."
-    },
-    {
-      "sujet": "Crise de traçabilité alimentaire",
-      "fait": "L'enquête sur une éclosion de salmonellose liée à des pistaches iraniennes contaminées a été entravée par des problèmes de traçabilité. Selon La Presse, plus de 200 personnes ont été affectées au Canada et les défaillances des importateurs ont retardé le travail de l'ACIA."
-    },
-    {
-      "sujet": "Accident automobile à Montréal",
-      "fait": "Une perte de contrôle automobile cause un décès et trois blessés graves après qu'une voiture ait percuté un arbre dans un parc de Côte-des-Neiges–Notre-Dame-de-Grâce. Selon La Presse, l'incident s'est produit dimanche après-midi."
+      "fait": "Danielle Smith semble avoir réussi à unifier son parti après que la Team Unity a remporté les huit sièges du conseil exécutif qui étaient à pourvoir. Selon Radio-Canada, ce succès renforce sa position à la direction du Parti conservateur uni de l'Alberta."
     }
   ]
 }
