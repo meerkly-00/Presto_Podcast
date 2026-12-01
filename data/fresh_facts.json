@@ -1,54 +1,46 @@
 {
-  "generated_at": "2026-11-30T03:10:56.208409+00:00",
+  "generated_at": "2026-12-01T03:33:45.779786+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Hausse de taxes à Montréal",
-      "fait": "La mairesse Soraya Martinez Ferrada maintient sa décision d'augmenter les taxes résidentielles de 9,8 % mais garde la porte ouverte à un recul en attendant les recommandations de la Commission sur les finances. Selon La Presse, une deuxième élue, Caroline Braun (mairesse d'Outremont), quitte le parti Ensemble Montréal en dénonçant cette hausse."
+      "sujet": "Cyberattaque IA au gouvernement fédéral canadien",
+      "fait": "Le gouvernement fédéral du Canada a détecté une activité non autorisée sur ses réseaux numériques au cours des dernières semaines, avec des pirates utilisant des outils assistés par l'IA. D'après CBC et Global News, le gouvernement dit qu'il pourrait devoir mettre hors ligne certaines pages web et services en attendant l'application de correctifs de sécurité."
     },
     {
-      "sujet": "Élections législatives en Espagne",
-      "fait": "Le Parti populaire (PP) de droite remporte les élections législatives espagnoles avec le soutien du parti d'extrême droite Vox, obtenant ensemble bien au-delà des 176 sièges nécessaires pour former un gouvernement. Selon Al Jazeera et Global News, Pedro Sánchez est vaincu."
+      "sujet": "Montréal réduit la hausse des taxes municipales",
+      "fait": "La mairesse de Montréal, Soraya Martinez Ferrada, a réduit la hausse des taxes municipales proposée de 9,8 % à 6,5 % pour le secteur résidentiel après une forte contestation. Selon Radio-Canada et Global News, le financement du fonds de maintien des infrastructures passe de 5,1 % à 1,8 % de la hausse des taxes."
     },
     {
-      "sujet": "Visite de Kim Jong Un en Chine",
-      "fait": "Kim Jong Un se prépare à visiter la Chine selon les médias d'État nord-coréens. Selon la BBC, ce serait sa deuxième rencontre avec Xi Jinping en 2026, après la visite de Xi à Pyongyang en juin."
+      "sujet": "Estonie ferme ses frontières avec la Russie",
+      "fait": "L'Estonie a fermé les cinq points de passage frontaliers avec la Russie, coupant l'une des rares routes terrestres restantes disponibles pour les Russes. Selon Al Jazeera, cette décision réduit considérablement les options de transit terrestre."
     },
     {
-      "sujet": "Israël et peine capitale palestinienne",
-      "fait": "Israël envisage de poursuivre Qadri Samara, accusé du meurtre d'un colon en Cisjordanie occupée, en vertu d'une loi modifiée permettant de demander la peine de mort. Selon Al Jazeera et Le Devoir, ce serait le premier cas d'application de cette nouvelle loi."
+      "sujet": "Exécution du tireur de Fort Hood suspendue",
+      "fait": "Un juge américain a suspendu l'exécution prévue pour le 3 décembre de Nidal Hasan, qui était programmée par fusillade. Selon la BBC, Hasan a tué 13 soldats désarmés lors d'une attaque en 2009."
     },
     {
-      "sujet": "Procès du former président Duterte",
-      "fait": "Rodrigo Duterte, ancien président des Philippines, est en procès devant la Cour pénale internationale pour crimes présumés contre l'humanité. Selon la BBC, Jonathan Head explique pourquoi ce procès est historique."
+      "sujet": "Californie fait face à des tempêtes hivernales menaçantes",
+      "fait": "Los Angeles se prépare à une puissante tempête hivernale avec risques de crues éclair, quelques jours après un séisme puissant et des vagues de marée record. D'après la BBC, la situation météorologique pose des risques menaçant la vie des habitants."
     },
     {
-      "sujet": "Épidémie d'Ebola en RDC",
-      "fait": "Le bilan des morts d'Ebola en République démocratique du Congo a dépassé 6 000 personnes. Selon Le Devoir, la pire épidémie antérieure en RDC avait fait environ 2 300 morts pour 3 500 malades."
+      "sujet": "Plaidoyer de culpabilité dans affaire Gaudreau",
+      "fait": "Sean Higgins a plaidé coupable à deux chefs d'accusation d'homicide involontaire pour avoir tué les frères Gaudreau en Nouvelle-Jersey. Selon CBC et Le Devoir, il encourt jusqu'à 20 ans de prison, soit 10 ans pour chacune des victimes."
     },
     {
-      "sujet": "Appel pour élections palestiniennes",
-      "fait": "Le Canada se joint à sept autres pays pour appeler à l'organisation d'élections législatives et présidentielles palestiniennes au premier trimestre 2027. Selon Global News et La Presse, les ministres des Affaires étrangères expriment leur regret face au report des élections."
+      "sujet": "Palestine confrontée à peine capitale en Israël",
+      "fait": "Israël demande la peine de mort pour le Palestinien Qadri Samara, accusé du meurtre d'un colon israélien. D'après Al Jazeera, il s'agit du premier Palestinien à faire face à cette peine sous une nouvelle loi israélienne."
     },
     {
-      "sujet": "Médicaments GLP-1 sans ordonnance",
-      "fait": "Radio-Canada rapporte qu'il est possible de se procurer des médicaments d'ordonnance comme l'Ozempic et le Wegovy en quelques jours par la poste sans consultation médicale."
+      "sujet": "Réseau de crimes à louer en Ontario",
+      "fait": "Onze personnes ont été arrêtées en lien avec un présumé réseau de crimes à louer en Ontario. Selon CBC, les autorités policières enquêtent sur cette organisation criminelle."
     },
     {
-      "sujet": "Hydro-Québec et cybersécurité par IA",
-      "fait": "Hydro-Québec utilise l'intelligence artificielle pour renforcer ses capacités de cybersécurité afin de répondre aux nouvelles menaces. Selon Radio-Canada, cela fait partie de sa stratégie pour combattre les cyber-attaques."
+      "sujet": "Retrait d'événements aquatiques au Canada",
+      "fait": "World Aquatics a retiré deux épreuves de Coupe mondiale 2027 du Canada en raison des restrictions canadiennes envers les athlètes russes et biélorusses. D'après CBC, le premier ministre Mark Carney a déclaré que World Aquatics devrait avoir honte de cette décision."
     },
     {
-      "sujet": "Eau douce et sécheresses au Québec",
-      "fait": "Une nouvelle étude constate que les changements climatiques augmentent les précipitations mais provoquent paradoxalement des sécheresses, notamment au Québec, en raison de la raréfaction de l'eau douce. Selon La Presse, ce phénomène alerte les chercheurs."
-    },
-    {
-      "sujet": "Témoignage de Jensen Huang au Congrès",
-      "fait": "Le PDG d'Nvidia, Jensen Huang, est convoqué à témoigner devant le Congrès américain cette semaine. Selon The Verge, il devra répondre à des questions sur sa relation avec une femme soupçonnée d'être une espionne chinoise et sur la vente de puces à des intermédiaires qui auraient pu les contrebander vers la Chine."
-    },
-    {
-      "sujet": "Unification du Parti conservateur albertain",
-      "fait": "Danielle Smith semble avoir réussi à unifier son parti après que la Team Unity a remporté les huit sièges du conseil exécutif qui étaient à pourvoir. Selon Radio-Canada, ce succès renforce sa position à la direction du Parti conservateur uni de l'Alberta."
+      "sujet": "Statut du serment au roi au Québec",
+      "fait": "La Cour d'appel du Québec a suspendu la décision de la Cour supérieure, rendant à nouveau le serment au roi facultatif pour les élus de l'Assemblée nationale. Selon La Presse, cette décision survient après plusieurs semaines de débat sur cette question."
     }
   ]
 }
