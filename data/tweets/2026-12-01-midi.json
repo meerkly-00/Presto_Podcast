@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "kind": "poll",
+  "text": "Ce matin → Le gouvernement fédéral a détecté une activité non autorisée sur ses réseaux, utilisant des outils assistés par l'IA.\n\nNouveau : Ottawa envisage de mettre hors ligne certaines pages\n\nSelon toi, quelle devrait être la priorité du gouvernement face à cette cybermenace?",
+  "poll": {
+    "options": [
+      "Sécuriser rapidement,",
+      "Maintenir les services",
+      "Publier plus de détails",
+      "Augmenter les"
+    ],
+    "duration_minutes": 1440
+  }
+}
