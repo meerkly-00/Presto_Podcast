@@ -1,0 +1,73 @@
+```xml
+<script>
+  <intro>Bonjour, on est le mardi premier décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : la suite politique en Espagne, le dossier du serment au roi au Québec, la croissance économique canadienne, le bâillon sur le projet de loi C-trente-neuf, et un mot sur la tech et l'intelligence artificielle.</intro>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    On commence au Québec, où la Cour d'appel a temporairement rétabli le caractère facultatif du serment au roi. Selon Radio-Canada, les députés pourront faire leur entrée à l'Assemblée nationale ce mardi sans devoir jurer fidélité à Charles trois. Cette décision d'urgence ne tranche pas le fond du litige, elle permet seulement une suspension temporaire pendant que les tribunaux se penchent sur la légitimité de la loi quatre.
+
+    Ce dossier continue par ailleurs de provoquer des remous ailleurs au pays. Selon Radio-Canada, le premier ministre manitobain Wab Kinew maintient ses critiques à l'égard de la loi vingt et un sur la laïcité, qu'il qualifie, je le cite : "racisme législatif". Fin de citation. Cette sortie survient malgré les réactions négatives qu'elle a suscitées depuis la décision de la Cour suprême la semaine dernière.
+
+    À Ottawa, le gouvernement Carney a mis fin au débat sur le projet de loi C-trente-neuf, qui vise à accélérer la construction de projets dits d'intérêt national. Selon Radio-Canada, les libéraux ont limité le temps de débat malgré les appels des partis d'opposition et de l'Assemblée des Premières Nations, qui réclamaient un examen plus approfondi de ce texte législatif. L'opposition dénonce un bâillon. Selon Les Affaires, la Fédération des travailleurs et travailleuses du Québec a aussi réagi à la fin précipitée de ce débat.
+
+    En matière de justice sociale, l'enquête publique de la coroner sur les décès de personnes en situation d'itinérance a débuté lundi à Montréal. Selon La Presse, la coroner Stéphanie Gamache a ouvert les audiences en affirmant, je le cite : "Nous pourrions toutes et tous subir une épreuve ayant le potentiel de nous entraîner vers l'itinérance." Fin de citation. Le Devoir précise que cette enquête porte sur cinq décès de personnes sans-abri survenus en l'espace de quelques mois dans la métropole.
+
+    Du côté des affaires canadiennes, Air Canada s'est engagée à assurer des communications bilingues après la controverse entourant une vidéo unilingue anglaise. Selon CBC, le commissaire aux langues officielles a conclu une entente de conformité avec le transporteur, après que son ancien président-directeur général eut omis de livrer un message de condoléances bilingue à la suite d'un accident mortel survenu en mars.
+
+    En Ontario, un groupe municipal et des représentants du personnel infirmier s'opposent à un projet de loi de Doug Ford qui faciliterait la prise de contrôle provinciale des conseils de santé locaux. Selon Global News, la province propose des modifications à la loi sur la protection et la promotion de la santé.
+  </chapitre>
+
+  <chapitre titre="International">
+    À l'international, l'onde de choc politique en Espagne continue de se propager en Europe. Selon l'Associated Press, le premier ministre sortant Pedro Sanchez a démissionné de son poste de chef du Parti socialiste après sa défaite électorale de dimanche. Selon CBC, l'analyste souligne que ce résultat montre que le tabou entourant l'extrême droite n'existe plus en Europe de l'Ouest. Le chef du Parti populaire victorieux, Alberto Núñez Feijóo, a déclaré que l'Espagne avait voté pour un changement décisif, mais selon BBC, c'est le parti Vox, dirigé par Santiago Abascal, qui détient désormais les clés de ce changement puisqu'une coalition est nécessaire pour gouverner.
+
+    Selon Reuters, Vox réclame déjà des mesures d'expulsion en vue des négociations de coalition à venir avec le Parti populaire. L'Economist fait valoir, de son côté, que la défaite de Sanchez s'explique par une politique du logement jugée inadéquate : le dirigeant socialiste aurait accueilli des immigrants sans permettre la construction de logements pour les loger.
+
+    Toujours en Europe, la Suède a aussi connu un développement politique notable. Selon Reuters, le premier ministre suédois reste au pouvoir en s'appuyant de nouveau sur l'extrême droite.
+
+    Au Moyen-Orient, le président américain Donald Trump a réuni son Conseil de paix pour faire avancer son plan concernant Gaza. Selon Radio-Canada, ce conseil est chargé de superviser le cessez-le-feu qu'il avait négocié. En parallèle, l'Economist souligne que le premier ministre israélien Benyamin Netanyahou demeure déterminé à rester au pouvoir, étant prêt, selon le magazine, à brandir la menace d'un nouveau conflit avec l'Iran pour y parvenir.
+
+    Dans ce contexte régional tendu, les rebelles houthis du Yémen ont revendiqué une attaque de drone ayant touché une installation gazière privée dans le sud de l'Arabie saoudite, selon Al Jazeera.
+
+    Ailleurs dans le monde, un juge fédéral américain a temporairement suspendu l'exécution par peloton d'exécution de Nidal Hasan, l'ancien major de l'armée américaine reconnu coupable d'avoir tué treize personnes lors d'une fusillade à Fort Hood, au Texas, en deux mille neuf. Selon CBC, Hasan prévoit déposer une requête d'habeas corpus invoquant une influence indue dans l'approbation de son exécution. Selon Global News, cette décision constitue un revers pour l'administration, après que le président Trump eut approuvé l'exécution en octobre; le département de la Justice a interjeté appel.
+
+    En Estonie, les autorités ont fermé pour au moins six mois leurs postes-frontières routiers et piétonniers avec la Russie, invoquant des préoccupations de sécurité nationale, selon BBC. La mesure pose un dilemme pour les familles séparées par cette fermeture.
+
+    Selon BBC, l'ancien président philippin Rodrigo Duterte a plaidé non coupable à l'ouverture de son procès pour crimes contre l'humanité, devant la Cour pénale internationale. Il fait face à trois chefs d'accusation de meurtre et de tentative de meurtre liés à sa campagne antidrogue.
+
+    Un séisme de magnitude six virgule huit a secoué le sud du Mexique, sans dommages signalés dans l'immédiat, selon l'Associated Press.
+
+    Enfin, selon CBC, deux essais cliniques pivots testant des traitements et des médicaments préventifs contre le virus Ebola Bundibugyo, en République démocratique du Congo, pourraient livrer des résultats dans aussi peu que trois semaines.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où l'économie canadienne a affiché une performance plus forte que prévu au troisième trimestre. Selon Bloomberg, confirmé par Reuters et le Wall Street Journal, le produit intérieur brut du Canada a progressé de deux virgule deux pour cent, porté par les dépenses gouvernementales et les dépenses des entreprises. Selon BNN Bloomberg, des économistes estiment que ce chiffre ouvre la voie à une hausse de taux directeur de la Banque du Canada.
+
+    Du côté des entreprises canadiennes, le fabricant torontois de vitamines et suppléments Jamieson Wellness, une entreprise vieille de cent quatre ans, a été vendu au conglomérat japonais Kirin Holdings, basé à Tokyo. Selon CBC, l'entreprise emploie environ trois cent cinquante personnes à son usine principale de Windsor, en Ontario.
+
+    Toujours selon BNN Bloomberg, un rapport évalue qu'un essor du secteur du gaz naturel liquéfié pourrait générer un apport annuel de dix-neuf milliards de dollars au produit intérieur brut canadien.
+
+    Sur les marchés américains, Wall Street a clôturé le mois de novembre sur une note positive malgré un mois difficile, selon Reuters. Selon BNN Bloomberg, de nouveaux gains dans les titres technologiques ont permis à Wall Street d'enregistrer sa première séquence de deux jours de hausse consécutive en trois semaines. En Asie, selon Bloomberg, les actions étaient en voie de progresser alors que le rallye technologique se poursuit, les contrats à terme sur le Nasdaq ayant eux aussi avancé.
+
+    Du côté chinois, l'Economist rapporte que les purges menées par Xi Jinping inquiètent les responsables du pays et laissent perplexes les observateurs étrangers, les rumeurs se multipliant après la destitution du chef du parti à Shanghai. Par ailleurs, selon Bloomberg, l'activité manufacturière chinoise ralentit, ravivant des craintes déflationnistes.
+
+    En Europe, l'entreprise italienne Eni prévoit construire le plus important projet flottant de gaz naturel liquéfié au monde, dans une course pour diversifier les approvisionnements énergétiques, selon le Financial Times.
+
+    Sur le plan des fusions et acquisitions, le Wall Street Journal rapporte que SpaceX et Tesla se rapprochent d'une fusion. Les deux entreprises sont dirigées par Elon Musk.
+
+    Enfin, selon le Wall Street Journal, des interrogations persistent sur ce qui adviendrait de l'économie américaine si l'essor de l'intelligence artificielle venait à s'essouffler.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, un mystérieux document sur la cybersécurité sème la panique dans le milieu de l'intelligence artificielle. Selon The Verge, un ingénieur logiciel d'Anthropic a publié dimanche un message énigmatique faisant référence à un "groupe d'étude sur les incidents cryptographiques", composé de chercheurs d'institutions comme Stanford, le MIT et IBM Research. Leur mandat porterait sur une percée majeure dans les méthodes de chiffrement actuelles. Très peu de détails ont été rendus publics, mais la nouvelle a provoqué une vague de spéculation chez les commentateurs du milieu de l'intelligence artificielle tout au long du week-end.
+
+    En matière de commerce international, la Chine a annoncé de nouvelles restrictions sur l'exportation de robots et de technologies robotiques connexes, qui entreront en vigueur d'ici la fin de l'année. Selon Ars Technica, le ministère chinois du Commerce invoque des motifs de sécurité nationale pour encadrer l'exportation de robots à pattes ou à roues de plus de soixante-cinq kilogrammes, ainsi que certains composants comme les articulations robotiques intégrées. Ars Technica souligne que des entreprises américaines comme Tesla, qui développe son robot humanoïde Optimus avec plusieurs composants fabriqués en Chine, pourraient être particulièrement touchées par ces nouvelles restrictions.
+
+    Dans l'industrie du jeu vidéo, Valve a annulé l'édition de février de son événement promotionnel Steam Next Fest. Selon Ars Technica, l'entreprise invoque une augmentation substantielle du nombre de jeux soumis pour diffusion sur Steam, ce qui allonge considérablement les délais de son processus de révision habituel. Plusieurs développeurs indépendants se plaignaient déjà que ce processus, censé prendre de trois à cinq jours ouvrables, s'étire désormais sur plusieurs semaines. Valve attribue en partie cette situation à l'augmentation des démonstrations générées avec l'aide de l'intelligence artificielle.
+
+    Apple, de son côté, a lancé ses premiers produits de la gamme caritative RED depuis trois ans, incluant une version de l'Apple Watch Series douze. Selon Ars Technica, cette initiative permet de recueillir des fonds pour la lutte contre le VIH-sida par l'entremise du Fonds mondial.
+
+    Enfin, un mot sur l'intelligence artificielle au Québec. Selon le Journal de Montréal, les artistes Andrée Watters et Sylvain Cossette dénoncent des vidéos troublantes les mettant en scène, créées à leur insu à l'aide de l'intelligence artificielle. Watters a affirmé, je le cite : "Tu sens qu'on vole ton identité et ton image." Fin de citation.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du mardi premier décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
