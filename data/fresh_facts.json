@@ -1,46 +1,50 @@
 {
-  "generated_at": "2026-12-01T03:33:45.779786+00:00",
+  "generated_at": "2026-12-02T11:35:09.774137+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Cyberattaque IA au gouvernement fédéral canadien",
-      "fait": "Le gouvernement fédéral du Canada a détecté une activité non autorisée sur ses réseaux numériques au cours des dernières semaines, avec des pirates utilisant des outils assistés par l'IA. D'après CBC et Global News, le gouvernement dit qu'il pourrait devoir mettre hors ligne certaines pages web et services en attendant l'application de correctifs de sécurité."
+      "sujet": "Décès de Warren Buffett",
+      "fait": "Le milliardaire investisseur Warren Buffett est décédé à l'âge de 96 ans. Selon la BBC, il était le septième homme le plus riche du monde selon Forbes et avait promis de donner la majorité de sa fortune."
     },
     {
-      "sujet": "Montréal réduit la hausse des taxes municipales",
-      "fait": "La mairesse de Montréal, Soraya Martinez Ferrada, a réduit la hausse des taxes municipales proposée de 9,8 % à 6,5 % pour le secteur résidentiel après une forte contestation. Selon Radio-Canada et Global News, le financement du fonds de maintien des infrastructures passe de 5,1 % à 1,8 % de la hausse des taxes."
+      "sujet": "Arme spatiale chinoise testée",
+      "fait": "La Chine a testé une nouvelle arme basée dans l'espace, selon le Pentagone. Les États-Unis affirment que la Chine développe des armes qui menacent les intérêts de sécurité nationale américains."
     },
     {
-      "sujet": "Estonie ferme ses frontières avec la Russie",
-      "fait": "L'Estonie a fermé les cinq points de passage frontaliers avec la Russie, coupant l'une des rares routes terrestres restantes disponibles pour les Russes. Selon Al Jazeera, cette décision réduit considérablement les options de transit terrestre."
+      "sujet": "Encryption et risques IA",
+      "fait": "Selon Global News, les méthodes de chiffrement traditionnelles considérées comme virtuellement impossibles à craquer pourraient devenir vulnérables aux attaques cybernétiques IA avancées plus tôt que prévu, selon les experts."
     },
     {
-      "sujet": "Exécution du tireur de Fort Hood suspendue",
-      "fait": "Un juge américain a suspendu l'exécution prévue pour le 3 décembre de Nidal Hasan, qui était programmée par fusillade. Selon la BBC, Hasan a tué 13 soldats désarmés lors d'une attaque en 2009."
+      "sujet": "Audience Nvidia Jensen Huang",
+      "fait": "Jensen Huang de Nvidia a nié partager des secrets d'entreprise lors d'une audition au Congrès de 12 heures, selon Al Jazeera. Les législateurs ont exprimé de la frustration face à ses réponses, d'après l'Associated Press."
     },
     {
-      "sujet": "Californie fait face à des tempêtes hivernales menaçantes",
-      "fait": "Los Angeles se prépare à une puissante tempête hivernale avec risques de crues éclair, quelques jours après un séisme puissant et des vagues de marée record. D'après la BBC, la situation météorologique pose des risques menaçant la vie des habitants."
+      "sujet": "Stratégie arctique américaine",
+      "fait": "Les États-Unis envisagent une nouvelle stratégie arctique qui pousserait les alliés à augmenter les dépenses de sécurité dans la région, selon un projet obtenu par la BBC. Cela concerne le Canada, le Royaume-Uni et d'autres pays."
     },
     {
-      "sujet": "Plaidoyer de culpabilité dans affaire Gaudreau",
-      "fait": "Sean Higgins a plaidé coupable à deux chefs d'accusation d'homicide involontaire pour avoir tué les frères Gaudreau en Nouvelle-Jersey. Selon CBC et Le Devoir, il encourt jusqu'à 20 ans de prison, soit 10 ans pour chacune des victimes."
+      "sujet": "Crise à la Commission accès information",
+      "fait": "Une firme externe confirme l'ampleur de la crise à la Commission d'accès à l'information au Québec, selon Radio-Canada. La moitié des employés sondés envisagent de quitter l'organisation en raison du climat de travail."
     },
     {
-      "sujet": "Palestine confrontée à peine capitale en Israël",
-      "fait": "Israël demande la peine de mort pour le Palestinien Qadri Samara, accusé du meurtre d'un colon israélien. D'après Al Jazeera, il s'agit du premier Palestinien à faire face à cette peine sous une nouvelle loi israélienne."
+      "sujet": "Coûts policiers Mondiaux cyclisme",
+      "fait": "Les policiers du SPVM ont fourni près de 100 000 heures supplémentaires pour les Mondiaux de cyclisme, selon Radio-Canada. La facture s'élève à au moins 12,2 millions de dollars, avec comptabilisation toujours en cours."
     },
     {
-      "sujet": "Réseau de crimes à louer en Ontario",
-      "fait": "Onze personnes ont été arrêtées en lien avec un présumé réseau de crimes à louer en Ontario. Selon CBC, les autorités policières enquêtent sur cette organisation criminelle."
+      "sujet": "Immigration cibles PQ entreprises",
+      "fait": "Le milieu des affaires québécois dénonce une «incompréhension» de la part du gouvernement concernant les cibles d'immigration du PQ, selon Radio-Canada."
     },
     {
-      "sujet": "Retrait d'événements aquatiques au Canada",
-      "fait": "World Aquatics a retiré deux épreuves de Coupe mondiale 2027 du Canada en raison des restrictions canadiennes envers les athlètes russes et biélorusses. D'après CBC, le premier ministre Mark Carney a déclaré que World Aquatics devrait avoir honte de cette décision."
+      "sujet": "Travailleurs nord-coréens au Canada",
+      "fait": "Une maison en Colombie-Britannique soupçonnée d'héberger une «ferme d'ordinateurs» nord-coréenne a été perquisitionnée par la GRC, selon CBC. Des enquêtes sur plus d'un an ont révélé la présence d'opérateurs informatiques nord-coréens créant des entreprises canadiennes frauduleuses."
     },
     {
-      "sujet": "Statut du serment au roi au Québec",
-      "fait": "La Cour d'appel du Québec a suspendu la décision de la Cour supérieure, rendant à nouveau le serment au roi facultatif pour les élus de l'Assemblée nationale. Selon La Presse, cette décision survient après plusieurs semaines de débat sur cette question."
+      "sujet": "Visite d'État Kim Jong Un Chine",
+      "fait": "La Corée du Nord et la Chine ont promis des liens plus étroits lors de la première visite d'État de Kim Jong Un, selon la BBC. Trump a cherché à rencontrer Kim, qui a jusqu'à présent rejeté ses avances."
+    },
+    {
+      "sujet": "Accord diesel Trump-Poutine échoue",
+      "fait": "Selon le Financial Times, l'accord diesel entre Trump et Poutine est «mort dans l'eau» alors que le dernier navire-citerne change de direction."
     }
   ]
 }
