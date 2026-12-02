@@ -23,6 +23,17 @@
       <link>https://www.prestopodcast.online</link>
     </image>
     <item>
+      <title>Presto — édition du 2 décembre 2026</title>
+      <description>Au menu : International, Actualité québécoise et canadienne, Économie et marchés, Tech, Sport</description>
+      <pubDate>Wed, 02 Dec 2026 11:01:38 +0000</pubDate>
+      <guid isPermaLink="false">https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-02/2026-12-02.mp3</guid>
+      <enclosure url="https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-02/2026-12-02.mp3" type="audio/mpeg" length="8175282"/>
+      <itunes:duration>743</itunes:duration>
+      <itunes:summary>Au menu : International, Actualité québécoise et canadienne, Économie et marchés, Tech, Sport</itunes:summary>
+      <itunes:episode>193</itunes:episode>
+      <itunes:image href="https://www.prestopodcast.online/artwork-v2.jpg"/>
+    </item>
+    <item>
       <title>Presto — édition du 1 décembre 2026</title>
       <description>Au menu : Actualité québécoise et canadienne, International, Économie et marchés, Tech</description>
       <pubDate>Tue, 01 Dec 2026 00:05:01 +0000</pubDate>

@@ -1,0 +1,81 @@
+```xml
+<script>
+  <intro>Bonjour, on est le mercredi deux décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : la mort de Warren Buffett et les hommages qui affluent, le piratage de données du gouvernement canadien confirmé par Mark Carney, la tempête hivernale qui frappe Gaza, les suites politiques de la loi vingt et un au Québec, et les marchés secoués par l'audition de Jensen Huang au Congrès américain.</intro>
+
+  <chapitre titre="International">
+    On commence par une nouvelle qui a marqué la soirée d'hier : l'investisseur Warren Buffett est mort à l'âge de quatre-vingt-seize ans. Selon CBC, Berkshire Hathaway a confirmé le décès mardi. Selon l'agence Reuters, les hommages affluent de partout, incluant ceux d'anciens présidents américains comme Barack Obama et Bill Clinton, selon BBC. Al Jazeera rapporte que sa fortune, évaluée à cent soixante milliards de dollars américains, sera distribuée par ses trois enfants à des fondations familiales d'ici deux mille trente-quatre. The Economist le qualifie de plus grand investisseur de l'histoire américaine, soulignant qu'il a amassé cette fortune avant de promettre d'en redonner la majeure partie.
+
+    Toujours à l'international, le gouvernement canadien a été victime d'un piratage informatique. Selon Reuters, le premier ministre Mark Carney a confirmé que des pirates ont eu accès à certaines données du gouvernement canadien. Les détails sur l'ampleur de l'intrusion n'ont pas été précisés par le bureau du premier ministre pour l'instant.
+
+    Du côté du Moyen-Orient, Al Jazeera rapporte qu'une tempête hivernale expose la fragilité des abris à Gaza, où au moins vingt mille tentes sont inondées, ce qui fait craindre une épidémie de méningite chez les personnes déplacées, dont les tentes sont recouvertes de bâches déchirées.
+
+    En Ukraine, BBC rapporte que les frappes russes font craindre une crise sanitaire cachée liée à l'amiante. Selon les Nations unies, environ soixante-dix pour cent des toits en Ukraine contiennent ce matériau cancérigène, maintenant libéré par les bombardements.
+
+    Du côté militaire, le Pentagone affirme, selon BBC, que la Chine a testé une nouvelle arme spatiale qui menace les intérêts de sécurité nationale des États-Unis. Washington précise avoir lui-même testé des armes dans l'espace par le passé.
+
+    Sur le plan diplomatique, les États-Unis envisageraient une nouvelle stratégie arctique. Selon un projet de document obtenu par BBC, cette stratégie pousserait des alliés, dont le Canada et le Royaume-Uni, à augmenter leurs dépenses de sécurité dans la région.
+
+    Enfin, Reuters rapporte en exclusivité que le Brésil envisagerait une entente commerciale bilatérale avec le Canada, rompant ainsi avec le bloc du Mercosur, selon des sources proches du dossier.
+
+    En Californie, CBC rapporte qu'une tempête majeure a causé des inondations et des glissements de terrain mardi dans le sud de l'État, laissant une personne portée disparue et présumée morte après avoir été emportée par les eaux.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, le débat autour de la loi vingt et un continue d'alimenter les chroniques. Le Devoir qualifie dans ses pages la décision de la Cour suprême de « victoire accidentelle », rappelant que la loi sur la laïcité de l'État et la clause de souveraineté parlementaire ont survécu, du moins pour cette fois. La Presse souligne de son côté que la défense des droits est devenue une question nationale pour certains observateurs.
+
+    Toujours en politique provinciale, les cibles d'immigration du Parti québécois inquiètent le milieu des affaires. Selon Radio-Canada, des entreprises dénoncent un manque de compréhension de la part du gouvernement à ce sujet.
+
+    À Montréal, le dossier de la hausse de taxe foncière continue de faire des vagues à l'hôtel de ville. Selon Global News, un troisième élu a quitté la formation Ensemble Montréal, alors que la grogne persiste autour de la hausse révisée de six virgule cinq pour cent de la taxe foncière.
+
+    Toujours au chapitre des finances publiques, Le Devoir publie une réflexion appelant à davantage de rigueur et de transparence budgétaire pour éviter les mauvaises surprises dans les prochains énoncés économiques.
+
+    Du côté des organismes publics, Radio-Canada rapporte qu'une firme externe confirme l'ampleur de la crise à la Commission d'accès à l'information : la moitié des employés sondés songeraient à quitter l'organisation en raison du climat de travail.
+
+    Autre facture salée pour la métropole : Radio-Canada rapporte que les Mondiaux de cyclisme ont nécessité près de cent mille heures supplémentaires pour les policiers du Service de police de la Ville de Montréal, une facture qui s'élève à au moins douze virgule deux millions de dollars, et dont la comptabilisation n'est pas terminée.
+
+    Ailleurs au pays, CBC s'est penché sur la difficulté de résoudre les invasions de domicile à Toronto. Si le taux de résolution des homicides dépasse quatre-vingts pour cent, celui des invasions de domicile tourne autour de trente pour cent seulement, selon les données policières citées par le réseau.
+
+    Toujours selon CBC, la GRC a perquisitionné une résidence en Colombie-Britannique soupçonnée d'héberger une « ferme d'ordinateurs portables » liée à des travailleurs nord-coréens. L'enquête de CBC révèle que ce type d'opération a permis à des travailleurs informatiques nord-coréens de créer de fausses entreprises canadiennes et de s'infiltrer dans le secteur privé et gouvernemental depuis plus d'un an.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où l'attention a surtout été dominée hier par l'audition du grand patron de Nvidia devant le Congrès américain. Selon The Verge, Jensen Huang a entamé une semaine chargée sur la colline du Capitole dans la controverse, assailli de questions sur le respect des contrôles d'exportation de puces d'intelligence artificielle par son entreprise et sur des enjeux de sécurité nationale liés à ses relations d'affaires. Selon Bloomberg, les actions américaines ont reculé après que les critiques de élus envers Huang eurent ébranlé les marchés. Le Wall Street Journal nuance toutefois : selon ce média, les rendements obligataires ont bondi pendant que les actions progressaient en séance, un portrait plus contrasté de la journée.
+
+    Toujours selon Reuters, la Maison-Blanche a confirmé que le secrétaire au Commerce, Howard Lutnick, témoignera devant un comité sénatorial au sujet des exportations de puces Nvidia.
+
+    Du côté des matières premières, Bloomberg rapporte que l'or maintient son recul, les solides données sur l'emploi américain ayant renforcé les paris sur une hausse de taux par la Réserve fédérale. En parallèle, Reuters précise que les prix du pétrole ont progressé d'environ un pour cent après des attaques contre des navires dans le détroit d'Ormuz.
+
+    Sur le plan canadien, BNN Bloomberg rapporte que les grandes banques du pays devraient terminer l'année sur une note plus faible, dans un contexte d'incertitude commerciale et de défis liés aux taux d'intérêt. Toujours selon BNN Bloomberg, une étude de Deloitte estime que l'élimination des barrières commerciales internes pourrait faire grimper le produit intérieur brut réel du Canada de deux virgule quatre pour cent d'ici deux mille quarante.
+
+    Du côté des transactions d'entreprises, BNN Bloomberg rapporte que Seaspan a conclu une entente pour acquérir Ontario Shipyards.
+
+    Pour la suite des choses, Reuters rapporte que les grandes maisons de courtage s'attendent à ce que l'indice S&P 500 poursuive sa progression en deux mille vingt-sept, tandis que, toujours selon Reuters, plusieurs investisseurs anticipent que la géopolitique sera le principal moteur des marchés l'an prochain.
+
+    Enfin, un dossier à suivre en matière de cybersécurité financière : selon Global News, des experts avertissent que les méthodes de chiffrement traditionnelles, longtemps jugées pratiquement impossibles à percer, pourraient devenir vulnérables à des cyberattaques appuyées par l'intelligence artificielle plus rapidement que prévu. Ces experts soulignent l'absence actuelle de réglementation encadrant ce risque spécifique pour des secteurs sensibles comme les banques.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, une loi majeure sur les infrastructures énergétiques américaines a été adoptée. Selon The Verge, la Chambre des représentants a entériné le projet de loi baptisé Bipartisan American Affordability and Jobs Act, que le président Donald Trump devrait signer sous peu. Le texte vise à accélérer la construction de projets énergétiques, incluant ceux destinés aux centres de données d'intelligence artificielle, et à limiter la hausse des factures d'électricité. En contrepartie, des opposants, cités par The Verge, dénoncent ce qu'ils qualifient du recul le plus important des règles environnementales depuis des décennies, tout en reconnaissant que certains éléments du projet de loi sont positifs.
+
+    Toujours en matière d'aviation, Ars Technica rapporte que l'Administration fédérale de l'aviation américaine affirme avoir identifié la cause du gel complet du trafic aérien survenu le treize novembre dernier. Selon le témoignage de l'administrateur Bryan Bedford devant le Congrès, le problème provenait d'une installation et d'une configuration défectueuses d'un routeur, un enchaînement qu'il compare à une attaque par déni de service auto-infligée. Ars Technica souligne toutefois que l'agence ne s'est pas engagée à revoir sa surveillance des sous-traitants privés responsables de certaines composantes du système.
+
+    En Europe, Ars Technica rapporte que la jeune entreprise allemande Isar Aerospace, qui a réalisé le premier lancement orbital entièrement commercial du continent il y a trois mois, développe maintenant une fusée beaucoup plus imposante, capable de transporter cinquante tonnes métriques vers l'orbite terrestre basse.
+
+    En science appliquée, Ars Technica relaie une étude publiée dans Nature selon laquelle une équipe dirigée par l'ingénieur environnemental Paulo Monteiro, de l'Université de la Californie à Berkeley, propose de fabriquer le ciment en quelques secondes à l'aide de micro-ondes plutôt qu'en plusieurs heures de cuisson au four. Le ciment représente environ sept virgule cinq pour cent des émissions humaines de dioxyde de carbone, selon l'étude.
+
+    Nature souligne par ailleurs que la multiplication des prépublications scientifiques non révisées par les pairs soulève un débat dans la communauté : certains chercheurs soutiennent que ces manuscrits publiés en ligne avant évaluation représentent l'avenir de la diffusion scientifique.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Au hockey, Global News rapporte que les Oilers d'Edmonton ont battu les Sabres de Buffalo quatre à trois en tirs de barrage mardi, Connor McDavid signant un but et une aide en temps réglementaire avant de marquer le but victorieux en fusillade. Le gardien Devon Levi, qui a jadis évolué à Buffalo, a aussi contribué à la victoire.
+
+    Toujours au hockey, Sportsnet rapporte que la saga entourant le défenseur Simon Edvinsson a pris fin : après des mois sans contrat en attendant une transaction, il a signé une offre hostile avec Seattle. Detroit dispose maintenant de sept jours pour égaler l'offre.
+
+    Au basketball, Sportsnet rapporte que l'entraîneur-chef des Raptors de Toronto, Darko Rajakovic, a pris la défense de Scottie Barnes après une disparité dans les lancers francs accordés. Barnes a inscrit trente-neuf points mardi, mais n'a obtenu que trois visites à la ligne des lancers francs, dans une défaite contre les Rockets.
+
+    Au baseball, Sportsnet rapporte que les Blue Jays de Toronto ont acquis le lanceur droitier Carson Seymour des Giants, alors que le marché des transactions s'active avant un éventuel arrêt de travail dans la ligue majeure.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du mercredi deux décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
