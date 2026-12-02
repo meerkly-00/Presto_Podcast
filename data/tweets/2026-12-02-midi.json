@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "kind": "poll",
+  "text": "Ce matin → Le gouvernement canadien confirme un piratage informatique, sans préciser l'ampleur ni les données touchées.\n\nNouveau développement → Selon les experts cités par Global News, les méthodes de chiffrement\n\nFace aux risques de cyberattaques, le gouvernement devrait-il?",
+  "poll": {
+    "options": [
+      "Renforcer les défenses",
+      "Communiquer plus sur les",
+      "Accélérer les",
+      "Consulter publiquement"
+    ],
+    "duration_minutes": 1440
+  }
+}
