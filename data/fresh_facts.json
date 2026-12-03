@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-02T11:35:09.774137+00:00",
+  "generated_at": "2026-12-03T15:37:24.944123+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Décès de Warren Buffett",
-      "fait": "Le milliardaire investisseur Warren Buffett est décédé à l'âge de 96 ans. Selon la BBC, il était le septième homme le plus riche du monde selon Forbes et avait promis de donner la majorité de sa fortune."
+      "sujet": "Intégrité publique au Québec",
+      "fait": "Le protecteur du citoyen rapporte une explosion de 138 % des demandes en matière d'intégrité publique en deux ans. Un directeur général d'un centre de services scolaire a privilégié la rénovation complète du siège social au lieu de travaux essentiels, retardant la réfection de cinq écoles. (Selon La Presse)"
     },
     {
-      "sujet": "Arme spatiale chinoise testée",
-      "fait": "La Chine a testé une nouvelle arme basée dans l'espace, selon le Pentagone. Les États-Unis affirment que la Chine développe des armes qui menacent les intérêts de sécurité nationale américains."
+      "sujet": "Conservation du saumon atlantique",
+      "fait": "La ministre Thompson annonce la création d'un fonds de 60 millions de dollars pour soutenir la conservation du saumon de l'Atlantique dans le Canada atlantique et au Québec. (Selon Les Affaires)"
     },
     {
-      "sujet": "Encryption et risques IA",
-      "fait": "Selon Global News, les méthodes de chiffrement traditionnelles considérées comme virtuellement impossibles à craquer pourraient devenir vulnérables aux attaques cybernétiques IA avancées plus tôt que prévu, selon les experts."
+      "sujet": "Plan de carboneutralité canadien",
+      "fait": "Le gouvernement Carney présente un plan misantropisant sur des investissements massifs en énergie propre pour atteindre la carboneutralité en 2050, annoncé le même jour que l'adoption du projet de loi C-39 à la Chambre des communes. (Selon La Presse)"
     },
     {
-      "sujet": "Audience Nvidia Jensen Huang",
-      "fait": "Jensen Huang de Nvidia a nié partager des secrets d'entreprise lors d'une audition au Congrès de 12 heures, selon Al Jazeera. Les législateurs ont exprimé de la frustration face à ses réponses, d'après l'Associated Press."
+      "sujet": "Sécurité cryptographique et IA",
+      "fait": "Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare et Oracle annoncent leur soutien à une guidance gouvernementale pour migrer vers des systèmes de cryptographie post-quantique suite à des découvertes de risques de sécurité liés à l'IA. (Selon The Verge)"
     },
     {
-      "sujet": "Stratégie arctique américaine",
-      "fait": "Les États-Unis envisagent une nouvelle stratégie arctique qui pousserait les alliés à augmenter les dépenses de sécurité dans la région, selon un projet obtenu par la BBC. Cela concerne le Canada, le Royaume-Uni et d'autres pays."
+      "sujet": "Prix du Bitcoin et cryptographie",
+      "fait": "Le prix du Bitcoin chute à environ 52 000 dollars, son plus bas niveau depuis septembre 2024, suite aux avertissements concernant les risques de cryptographie liés à l'IA. (Selon The Verge)"
     },
     {
-      "sujet": "Crise à la Commission accès information",
-      "fait": "Une firme externe confirme l'ampleur de la crise à la Commission d'accès à l'information au Québec, selon Radio-Canada. La moitié des employés sondés envisagent de quitter l'organisation en raison du climat de travail."
+      "sujet": "Rappel automobile Ford",
+      "fait": "Ford procède au rappel de 704 152 véhicules (270 179 Ford Escape 2020-2022 et 433 973 Ford Bronco Sport 2021-2024) suite à des fuites d'échappement ayant causé deux décès par empoisonnement au monoxyde de carbone. (Selon Ars Technica)"
     },
     {
-      "sujet": "Coûts policiers Mondiaux cyclisme",
-      "fait": "Les policiers du SPVM ont fourni près de 100 000 heures supplémentaires pour les Mondiaux de cyclisme, selon Radio-Canada. La facture s'élève à au moins 12,2 millions de dollars, avec comptabilisation toujours en cours."
+      "sujet": "Réserves pétrolières américaines",
+      "fait": "Les réserves de pétrole brut des États-Unis atteignent 270,5 millions de barils, le niveau le plus bas en plus de 40 ans. (Selon Al Jazeera)"
     },
     {
-      "sujet": "Immigration cibles PQ entreprises",
-      "fait": "Le milieu des affaires québécois dénonce une «incompréhension» de la part du gouvernement concernant les cibles d'immigration du PQ, selon Radio-Canada."
+      "sujet": "Augmentation des prix alimentaires Canada",
+      "fait": "Le rapport sur les prix alimentaires au Canada pour 2027 prévoit qu'une famille moyenne de quatre personnes dépensera 17 826 dollars en épicerie, soit une augmentation de 602,83 dollars. (Selon Global News)"
     },
     {
-      "sujet": "Travailleurs nord-coréens au Canada",
-      "fait": "Une maison en Colombie-Britannique soupçonnée d'héberger une «ferme d'ordinateurs» nord-coréenne a été perquisitionnée par la GRC, selon CBC. Des enquêtes sur plus d'un an ont révélé la présence d'opérateurs informatiques nord-coréens créant des entreprises canadiennes frauduleuses."
+      "sujet": "Lunettes AR de Snap",
+      "fait": "Snap annonce le début de la livraison de ses lunettes AR Specs au prix de 2 195 dollars, avec une disponibilité limitée en magasin à Los Angeles et une capacité de projection en couleur avec commande vocale. (Selon The Verge)"
     },
     {
-      "sujet": "Visite d'État Kim Jong Un Chine",
-      "fait": "La Corée du Nord et la Chine ont promis des liens plus étroits lors de la première visite d'État de Kim Jong Un, selon la BBC. Trump a cherché à rencontrer Kim, qui a jusqu'à présent rejeté ses avances."
+      "sujet": "Réduction d'effectifs Flock Safety",
+      "fait": "Flock Safety, entreprise de surveillance assistée par IA, procède à une réduction de 28 % de ses effectifs (plus de 350 emplois) face à un ralentissement de croissance et à une réaction négative du public concernant ses technologies. (Selon Ars Technica)"
     },
     {
-      "sujet": "Accord diesel Trump-Poutine échoue",
-      "fait": "Selon le Financial Times, l'accord diesel entre Trump et Poutine est «mort dans l'eau» alors que le dernier navire-citerne change de direction."
+      "sujet": "Acquisition Hershey Built",
+      "fait": "Hershey annonce l'acquisition du fabricant de barres protéinées Built pour 2,8 milliards de dollars. (Selon Reuters)"
     }
   ]
 }
