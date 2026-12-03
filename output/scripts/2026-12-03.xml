@@ -1,0 +1,81 @@
+```xml
+<script>
+  <intro>Bonjour, on est le jeudi trois décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : une alerte de cybersécurité majeure lancée par les géants de la tech, les suites de l'affaire Jensen Huang à Nvidia, les attaques meurtrières en Ukraine, l'actualité politique québécoise et un mot d'économie.</intro>
+
+  <chapitre titre="Tech">
+    On commence par la tech, et une alerte de sécurité jugée urgente par l'ensemble de l'industrie. Selon The Verge, une coalition de géants technologiques américains, formée d'Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle, a publié mercredi soir une déclaration commune appelant les organisations à adopter le plus rapidement possible des normes de chiffrement avancées.
+
+    Cette déclaration fait suite à un avertissement de l'Agence de sécurité nationale américaine, la NSA, concernant ce que l'agence appelle des "découvertes récentes" représentant, je le cite en anglais : "a significant threat to cryptographic systems." Fin de citation. Selon CBC, un dirigeant a écrit en ligne, toujours en anglais : "Do not ignore this. Do not underestimate it." Fin de citation.
+
+    Selon la BBC, cette alerte vise à renforcer les protections face aux menaces émergentes liées à l'intelligence artificielle, notamment la crainte que des systèmes de chiffrement jugés jusqu'ici robustes puissent être cassés plus rapidement que prévu. La nature exacte de la menace n'a pas été précisée publiquement par la NSA.
+
+    Toujours dans la tech, l'audition de Jensen Huang devant le Congrès américain continue de faire des vagues. Selon The Verge, c'est plutôt l'avocat général de Nvidia, Tim Teter, qui a livré mercredi des réponses plus substantielles que celles obtenues lors des onze heures d'interrogatoire de Huang lui-même. Ces réponses ont toutefois soulevé davantage de questions sur l'impact de Nvidia sur la sécurité nationale américaine, notamment sur la relation entre Huang et une dirigeante soupçonnée d'espionnage pour le compte de la Chine.
+
+    Selon la BBC, le représentant démocrate Gregory Meeks a révélé que cette dirigeante, Alice Huang, ancienne patronne de l'entreprise singapourienne Megaspeed, avait elle-même demandé un emploi chez Nvidia à Jensen Huang. Par ailleurs, CBC rapporte que cette affaire ravive un vieux cliché du monde de l'espionnage, certains observateurs estimant que les allégations contre Alice Huang demeurent non prouvées et que ce type de récit nuit à la compréhension réelle de l'espionnage étranger.
+
+    En parallèle, Ars Technica rapporte que le Pentagone a confirmé mercredi un essai chinois d'arme spatiale survenu fin octobre en orbite basse. Selon Reuters, cité par Ars Technica, il s'agirait d'un système capable d'attaquer un autre satellite au moyen d'un missile ou d'un projectile. Un responsable du Pentagone a affirmé que cet essai démontre que l'espace est désormais largement reconnu comme un domaine de confrontation militaire. Cet essai survient après que l'armée américaine a elle-même admis, en septembre, avoir déployé ses propres armes spatiales.
+
+    Enfin, Ars Technica rapporte qu'Amazon et Blue Origin ont annoncé jeudi une entente pour le lancement de plus de cinq mille satellites à large bande de nouvelle génération, répartis sur cent vingt vols de la fusée New Glenn. Les lancements doivent débuter en deux mille vingt-neuf. Cette commande s'ajoute aux réservations déjà existantes d'Amazon, qui totalisaient un peu plus de cent vols avant cette annonce.
+  </chapitre>
+
+  <chapitre titre="International">
+    À l'international, la guerre en Ukraine continue de frapper durement la population civile. Selon CBC, des frappes de missiles et de drones en plein jour ont fait au moins vingt et une personnes mortes mercredi à travers le pays, endommageant l'ambassade d'Allemagne et l'opéra historique de Kyiv. Le président ukrainien Volodymyr Zelensky a dénoncé, je le cite : "a despicable act of Russian terror." Fin de citation.
+
+    Selon la BBC, le volume de drones et de missiles a dépassé les capacités des défenses antiaériennes, causant des dégâts dans un centre commercial de Kyiv et faisant craindre une escalade dans la fréquence de ces attaques.
+
+    Ailleurs, selon CBC, confirmé par Al Jazeera, le gouvernement du Népal a officiellement déclaré mortes près de quatre mille personnes portées disparues depuis les inondations dévastatrices du mois d'août. Cette déclaration permet aux familles de demander des certificats de décès ainsi que des compensations financières. Le Népal avait auparavant recensé plus de cinq mille cinq cents personnes disparues.
+
+    En France, selon l'Associated Press, la pauvreté atteint des niveaux records à l'approche de l'élection présidentielle, des millions de personnes étant touchées.
+
+    Du côté du Moyen-Orient, Al Jazeera rapporte que l'Iran cherche à resserrer ses liens économiques avec ses voisins par l'entremise du groupe régional ECO, dans le but de contourner les perturbations du commerce maritime causées par les restrictions américaines.
+
+    Aux États-Unis, selon l'Associated Press, Nidal Hasan, l'ancien major de l'armée reconnu coupable d'avoir tué treize personnes en deux mille neuf à Fort Hood, au Texas, a demandé mercredi à la Cour suprême de suspendre temporairement son exécution, prévue samedi par l'armée, le temps de contester sa sentence devant les tribunaux.
+
+    Toujours aux États-Unis, Ars Technica rapporte que des scientifiques indépendants de l'Iowa ont confirmé mercredi les conclusions de l'agence de protection de l'environnement américaine, voulant que la détonation militaire de plusieurs tonnes d'azoture de plomb dégradé, la semaine dernière, n'ait pas généré le panache toxique redouté. Les relevés d'air effectués pendant trente heures consécutives après l'explosion n'ont détecté aucune trace de plomb.
+
+    Finalement, selon la BBC, l'épisode El Niño actuel est le plus puissant depuis le début des relevés en dix-neuf cent cinquante, selon l'agence météorologique des Nations unies, et pousse les températures mondiales à de nouveaux sommets.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, le nouveau premier ministre Paul Saint-Pierre Plamondon a livré son discours d'ouverture de la quarante-quatrième législature. Selon Radio-Canada, il a tendu la main aux oppositions et a annoncé vouloir mettre sur pied un mécanisme permanent de consultation préalable avec les Premières Nations.
+
+    Toujours en politique québécoise, Global News rapporte que la commissaire à la langue française renouvelle son appel pour des restrictions touchant les universités anglophones de la province. Ces propositions suscitent des inquiétudes au sein de la communauté anglophone du Québec, dont certains membres font valoir que ces institutions font déjà face à des défis importants.
+
+    Dans le dossier du serment au roi, Global News rapporte que l'avocat Lawrence David, qui milite pour le rétablissement de l'obligation du serment, a dû commenter des paroles jugées offensantes dans des chansons qu'il a interprétées il y a une vingtaine d'années sous le nom d'artiste Rugged Intellect. Il a affirmé que ce passé ne représente pas, je le cite : "who I am." Fin de citation.
+
+    Du côté économique, Le Journal de Montréal rapporte que près de cinq cents employés seront mis à pied à la suite de la fermeture de l'usine Cargill de Chambly.
+
+    Sur le plan social, Radio-Canada s'est penchée sur les guichets automatiques de cryptomonnaie, par lesquels des centaines de millions de dollars soutirés à des victimes de fraude sont achemineurs vers l'étranger.
+
+    Également à noter, Radio-Canada rapporte que Nathalie Provost, survivante de la tuerie de Polytechnique et aujourd'hui membre du gouvernement Carney à Ottawa, se dit encore loin d'être complètement satisfaite de l'état du contrôle des armes à feu au pays, à l'approche du anniversaire de la tragédie.
+
+    Enfin, selon Radio-Canada, une entente commerciale intérimaire entre le Canada et les États-Unis pourrait être annoncée prochainement, bien qu'une source au fait des négociations ait précisé que cette issue demeure, je le cite : "loin d'être certain." Fin de citation.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie. BNN Bloomberg rapporte que le chef conservateur Pierre Poilievre a affirmé que le régime fiscal canadien actuel freine la croissance économique du pays.
+
+    Toujours selon BNN Bloomberg, le dollar canadien pourrait rebondir, les dépenses budgétaires fédérales venant améliorer les perspectives de croissance du pays selon plusieurs analystes cités.
+
+    Du côté des entreprises, BNN Bloomberg rapporte que Telus vend sa division de retraite et d'avantages sociaux pour environ sept cent vingt-cinq millions de dollars.
+
+    Sur le plan de la consommation, Le Devoir rapporte que les prix alimentaires devraient augmenter de un virgule cinq à trois virgule cinq pour cent au pays en deux mille vingt-sept, selon le nouveau rapport canadien sur les prix alimentaires.
+
+    À l'international, The Economist se penche sur l'avenir de l'Organisation des pays exportateurs de pétrole, l'OPEP, après le départ des Émirats arabes unis plus tôt cette année. L'Irak remettrait maintenant en question la pertinence du cartel, selon la publication.
+
+    Toujours selon The Economist, l'Union européenne tente de réduire sa dépendance économique envers la Chine en diversifiant ses chaînes d'approvisionnement, un exercice que la publication qualifie de particulièrement difficile à réaliser dans les faits.
+
+    Enfin, un mot sur l'héritage de Warren Buffett, dont le décès a été confirmé mardi. The Economist souligne, par la voix de l'économiste Mohamed El-Erian, que la réussite de l'investisseur reposait sur la discipline et l'humilité, mais aussi sur un modèle d'affaires particulier que d'autres tenteront de reproduire sans y parvenir, selon lui.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Au hockey, Global News rapporte que les Jets de Winnipeg se sont inclinés six à cinq en tirs de barrage contre l'Utah, dans un match mouvementé où Adam Lowry a marqué deux buts.
+
+    Toujours selon Global News, le Canadien de Montréal a perdu deux à un contre le Lightning de Tampa Bay, une équipe pourtant décimée par les blessures. Le gardien Andrei Vasilevskiy a réalisé vingt et un arrêts pour assurer la victoire.
+
+    Du côté du basketball, Sportsnet rapporte que les Raptors de Toronto, considérablement affaiblis par les absences, ont tout de même fait ressortir le meilleur de Victor Wembanyama lors d'une défaite disputée mercredi.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du jeudi trois décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
