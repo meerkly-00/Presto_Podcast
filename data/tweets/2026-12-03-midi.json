@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "kind": "poll",
+  "text": "Ce matin → 8 géants de la tech alertent sur des risques de sécurité liés à l'IA et au chiffrement.\n\nNouveau : Le Bitcoin chute à 52 000 $ (plus bas depuis sept.\n\nFace aux risques de sécurité informatique liés à l'IA, les gouvernements devraient-ils ?",
+  "poll": {
+    "options": [
+      "Accélérer la migration",
+      "Renforcer la",
+      "Laisser le secteur privé",
+      "Ralentir le déploiement"
+    ],
+    "duration_minutes": 1440
+  }
+}
