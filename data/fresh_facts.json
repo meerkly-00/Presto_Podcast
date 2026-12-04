@@ -1,50 +1,34 @@
 {
-  "generated_at": "2026-12-03T15:37:24.944123+00:00",
+  "generated_at": "2026-12-04T08:52:12.255005+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Intégrité publique au Québec",
-      "fait": "Le protecteur du citoyen rapporte une explosion de 138 % des demandes en matière d'intégrité publique en deux ans. Un directeur général d'un centre de services scolaire a privilégié la rénovation complète du siège social au lieu de travaux essentiels, retardant la réfection de cinq écoles. (Selon La Presse)"
+      "sujet": "Nombre de milliardaires mondiaux",
+      "fait": "Le nombre de milliardaires dans le monde a dépassé les 3 000 pour la première fois, selon un rapport annuel de la banque suisse UBS. Ces milliardaires contrôlent collectivement près de 20 trillions de dollars."
     },
     {
-      "sujet": "Conservation du saumon atlantique",
-      "fait": "La ministre Thompson annonce la création d'un fonds de 60 millions de dollars pour soutenir la conservation du saumon de l'Atlantique dans le Canada atlantique et au Québec. (Selon Les Affaires)"
+      "sujet": "Craintes IA et chiffrement",
+      "fait": "Les investisseurs se tournent vers des actifs quantiques sûrs en raison des craintes que l'IA puisse casser le chiffrement, selon Reuters."
     },
     {
-      "sujet": "Plan de carboneutralité canadien",
-      "fait": "Le gouvernement Carney présente un plan misantropisant sur des investissements massifs en énergie propre pour atteindre la carboneutralité en 2050, annoncé le même jour que l'adoption du projet de loi C-39 à la Chambre des communes. (Selon La Presse)"
+      "sujet": "Audition Jensen Huang Sénat",
+      "fait": "Le PDG de Nvidia, Jensen Huang, a fait face à un interrogatoire intense du Sénat américain portant sur la contrebande de puces IA vers la Chine, selon la BBC et l'Associated Press."
     },
     {
-      "sujet": "Sécurité cryptographique et IA",
-      "fait": "Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare et Oracle annoncent leur soutien à une guidance gouvernementale pour migrer vers des systèmes de cryptographie post-quantique suite à des découvertes de risques de sécurité liés à l'IA. (Selon The Verge)"
+      "sujet": "Marchés actions et crypto",
+      "fait": "Les marchés boursiers asiatiques ont baissé et le bitcoin a prolongé sa chute en raison des craintes liées au chiffrement et aux préoccupations concernant les revenus de l'IA, selon Reuters et le Wall Street Journal."
     },
     {
-      "sujet": "Prix du Bitcoin et cryptographie",
-      "fait": "Le prix du Bitcoin chute à environ 52 000 dollars, son plus bas niveau depuis septembre 2024, suite aux avertissements concernant les risques de cryptographie liés à l'IA. (Selon The Verge)"
+      "sujet": "Retour Edmundo González Venezuela",
+      "fait": "Le leader de l'opposition en exil Edmundo González, considéré par beaucoup comme le vrai vainqueur de l'élection disputée de 2024, est retourné au Venezuela, selon la BBC."
     },
     {
-      "sujet": "Rappel automobile Ford",
-      "fait": "Ford procède au rappel de 704 152 véhicules (270 179 Ford Escape 2020-2022 et 433 973 Ford Bronco Sport 2021-2024) suite à des fuites d'échappement ayant causé deux décès par empoisonnement au monoxyde de carbone. (Selon Ars Technica)"
+      "sujet": "Banque de la défense Canada",
+      "fait": "Une future banque de la défense, dirigée par le Canada et dont le siège sera situé au Canada, devrait être opérationnelle à la fin de l'été 2027, selon Le Devoir."
     },
     {
-      "sujet": "Réserves pétrolières américaines",
-      "fait": "Les réserves de pétrole brut des États-Unis atteignent 270,5 millions de barils, le niveau le plus bas en plus de 40 ans. (Selon Al Jazeera)"
-    },
-    {
-      "sujet": "Augmentation des prix alimentaires Canada",
-      "fait": "Le rapport sur les prix alimentaires au Canada pour 2027 prévoit qu'une famille moyenne de quatre personnes dépensera 17 826 dollars en épicerie, soit une augmentation de 602,83 dollars. (Selon Global News)"
-    },
-    {
-      "sujet": "Lunettes AR de Snap",
-      "fait": "Snap annonce le début de la livraison de ses lunettes AR Specs au prix de 2 195 dollars, avec une disponibilité limitée en magasin à Los Angeles et une capacité de projection en couleur avec commande vocale. (Selon The Verge)"
-    },
-    {
-      "sujet": "Réduction d'effectifs Flock Safety",
-      "fait": "Flock Safety, entreprise de surveillance assistée par IA, procède à une réduction de 28 % de ses effectifs (plus de 350 emplois) face à un ralentissement de croissance et à une réaction négative du public concernant ses technologies. (Selon Ars Technica)"
-    },
-    {
-      "sujet": "Acquisition Hershey Built",
-      "fait": "Hershey annonce l'acquisition du fabricant de barres protéinées Built pour 2,8 milliards de dollars. (Selon Reuters)"
+      "sujet": "Procès corruption Hong Kong",
+      "fait": "Un tribunal de Hong Kong a condamné l'ex-mari et la belle-famille de l'influenceuse Abby Choi pour son meurtre et démembrement, suite à un différend financier, selon Al Jazeera et la BBC."
     }
   ]
 }
