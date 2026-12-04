@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-04",
+  "kind": "poll",
+  "text": "Ce matin → Jensen Huang comparaît devant le Sénat sur l'export de puces vers la Chine. Nouveauté : Trump souligne les emplois créés par le boom de l'IA en Arizona, en pleine controverse Nvidia.\n\nComment encadrer l'export de technologies d'IA sensibles?",
+  "poll": {
+    "options": [
+      "Restrictions strictes",
+      "Autorisations au cas par",
+      "Commerce libre avec",
+      "Accord international sur"
+    ],
+    "duration_minutes": 1440
+  }
+}
