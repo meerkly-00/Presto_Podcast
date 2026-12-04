@@ -23,6 +23,17 @@
       <link>https://www.prestopodcast.online</link>
     </image>
     <item>
+      <title>Presto — édition du 4 décembre 2026</title>
+      <description>Au menu : Tech et marchés : la panique de la cryptographie, Jensen Huang face au Congrès américain, International, Actualité québécoise et canadienne, Économie et marchés, Tech, Sport</description>
+      <pubDate>Fri, 04 Dec 2026 11:01:19 +0000</pubDate>
+      <guid isPermaLink="false">https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-04/2026-12-04.mp3</guid>
+      <enclosure url="https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-04/2026-12-04.mp3" type="audio/mpeg" length="9082630"/>
+      <itunes:duration>848</itunes:duration>
+      <itunes:summary>Au menu : Tech et marchés : la panique de la cryptographie, Jensen Huang face au Congrès américain, International, Actualité québécoise et canadienne, Économie et marchés, Tech, Sport</itunes:summary>
+      <itunes:episode>195</itunes:episode>
+      <itunes:image href="https://www.prestopodcast.online/artwork-v2.jpg"/>
+    </item>
+    <item>
       <title>Presto — édition du 3 décembre 2026</title>
       <description>Au menu : Tech, International, Actualité québécoise et canadienne, Économie et marchés, Sport</description>
       <pubDate>Thu, 03 Dec 2026 11:01:37 +0000</pubDate>
