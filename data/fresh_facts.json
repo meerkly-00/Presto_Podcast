@@ -1,50 +1,46 @@
 {
-  "generated_at": "2026-12-05T03:21:30.606344+00:00",
+  "generated_at": "2026-12-05T21:09:05.084075+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Rappel de produit alimentaire",
-      "fait": "Rappel de Hing Naturel Biologique de marque Amrit en raison de la présence non déclarée de blé. Selon Les Affaires."
+      "sujet": "Exécution militaire aux États-Unis",
+      "fait": "Nidal Hasan, auteur de la fusillade de Fort Hood en 2009 qui a tué 13 personnes, a été exécuté par peloton d'exécution le 5 décembre 2026. Selon la BBC et Radio-Canada, c'est la première exécution militaire américaine depuis 1961."
     },
     {
-      "sujet": "Budget municipal de Montréal",
-      "fait": "Les élus de Montréal votent contre le retrait du budget 2027 qui comprend une hausse de taxes de 6,5%. Selon Radio-Canada."
+      "sujet": "Pertes russes en Ukraine",
+      "fait": "La cheffe des services secrets britanniques (MI6), Blaise Metreweli, a déclaré que plus de 600 000 soldats russes ont été tués en Ukraine depuis le début de l'invasion. Selon Radio-Canada et Le Devoir, ce chiffre dépasse d'environ 100 000 hommes l'estimation précédente de septembre."
     },
     {
-      "sujet": "F-16 abattu près du détroit d'Ormuz",
-      "fait": "Un avion de chasse F-16 américain s'est abattu près du détroit d'Ormuz ; le pilote a été secouru. Trump affirme que le pilote est en bon état. Selon Al Jazeera et BBC World."
+      "sujet": "Arme spatiale chinoise testée",
+      "fait": "Le commandant de l'US Pacific Command, l'amiral Samuel Paparo, a confirmé que la Chine a mené le premier test jamais réalisé d'une arme basée dans l'espace. Selon Ars Technica, Paparo a déclaré avoir été surpris par l'audace du déploiement."
     },
     {
-      "sujet": "Témoignage à la CPI contre Duterte",
-      "fait": "Un ancien enquêteur de l'ONU a déclaré à la CPI qu'il ne croyait pas aux dénégations de Rodrigo Duterte concernant l'existence d'escadrons de la mort. Selon Al Jazeera."
+      "sujet": "Faiblesses en cryptographie internet",
+      "fait": "OpenAI et Anthropic ont publié une déclaration conjointe révélant qu'elles ont identifié séparément des faiblesses dans la cryptographie internet. Selon The Verge, les deux entreprises ont immédiatement divulgué ces failles au gouvernement américain."
     },
     {
-      "sujet": "Attaque contre mine d'or au Pakistan",
-      "fait": "Des militants ont attaqué la mine d'or Barrick au Pakistan et pris des otages étrangers. Selon Reuters."
+      "sujet": "Attaque contre mine au Pakistan",
+      "fait": "Huit personnes, dont trois étrangers, ont été tuées lors d'une attaque contre le projet minier Reko Diq en Balouchistan. Selon la BBC, des dizaines d'autres ont été pris en otage durant l'attaque."
     },
     {
-      "sujet": "Chamberlain et données de maison intelligente",
-      "fait": "Chamberlain Group modifie ses conditions d'utilisation au 6 janvier 2027 pour accorder un accès permanent à toutes les données, y compris vidéo, des appareils MyQ et prévoit d'utiliser les vidéos pour entraîner l'IA. Selon The Verge."
+      "sujet": "Prix Charlemagne attribué à Carney",
+      "fait": "Le premier ministre canadien Mark Carney a été annoncé comme lauréat du Prix Charlemagne 2027 pour ses efforts en faveur de l'unité européenne et des liens Canada-UE. Selon Global News et CBC, ce prix honore les contributions significatives à l'unité continentale."
     },
     {
-      "sujet": "TSMC construit cinquième usine en Arizona",
-      "fait": "TSMC a posé la première pierre de sa cinquième usine de fabrication de puces en Arizona ; Trump et des dirigeants tech y ont assisté. L'usine produira des puces en processus 3 nanomètres. Selon The Verge."
+      "sujet": "ChatGPT logs du tireur rendu public",
+      "fait": "Un juge fédéral américain a rejeté la demande d'OpenAI de maintenir confidentiels les communications ChatGPT avec Jesse Van Rootselaar, auteur de la fusillade de Tumbler Ridge. Selon CBC, les logs seront rendus publics avec des redactions limitées."
     },
     {
-      "sujet": "John Bolton emprisonné pour documents",
-      "fait": "John Bolton, ancien conseiller à la sécurité nationale de Trump, a été condamné à six mois de prison pour mauvaise manipulation de documents classifiés. Selon BBC World."
+      "sujet": "Reboot de Fortnite lancé",
+      "fait": "Epic Games a lancé 'Fortnite Infinite', sa nouvelle ère du jeu. Selon The Verge, cette version permet aux vainqueurs d'une partie de réapparaître dans un autre match en direct avec l'équipement de la partie précédente."
     },
     {
-      "sujet": "Meta supprime comptes de sextorsion",
-      "fait": "Meta a supprimé 1,8 million de comptes liés à la sextorsion au Nigeria et en Côte d'Ivoire. Des dizaines de personnes ont été arrêtées ou condamnées, avec des victimes identifiées au Canada. Selon Le Devoir."
+      "sujet": "Jet américain abattu dans le Golfe",
+      "fait": "Un pilote américain a été secouru après qu'un chasseur américain a été abattu dans le Détroit d'Hormuz. Selon la BBC, Donald Trump a déclaré que le pilote 'est en bon état' sans préciser les circonstances exactes."
     },
     {
-      "sujet": "Actions Nvidia en baisse",
-      "fait": "Le cours de Nvidia chute fortement en raison de préoccupations liées à l'IA, effaçant les gains hebdomadaires de Wall Street. Selon Financial Times et AP News."
-    },
-    {
-      "sujet": "Hackers chinois utilisent l'IA",
-      "fait": "Des hackers liés à la Chine ont utilisé l'IA pour pénétrer dans des agences américaines, selon le New York Times. Selon Reuters."
+      "sujet": "Cellule de crise québécoise contre féminicides",
+      "fait": "Le gouvernement péquiste a annoncé la création d'une cellule d'urgence pour lutter contre les féminicides. Selon Le Devoir, plus de 20 féminicides présumés ont été recensés au Québec depuis le début de 2026."
     }
   ]
 }
