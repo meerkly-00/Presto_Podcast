@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-05",
+  "kind": "poll",
+  "text": "Ce matin → Un chasseur américain abattu dans le détroit d'Ormuz, le pilote secouru.\n\nNouveau : cinq pétroliers ont aussi été touchés en tentant de traverser le détroit.\n\nComment devraient réagir les États-Unis à ces incidents dans le détroit d'Ormuz?",
+  "poll": {
+    "options": [
+      "Renforcer la présence",
+      "Lancer une enquête avant",
+      "Chercher une solution",
+      "Augmenter la protection"
+    ],
+    "duration_minutes": 1440
+  }
+}
