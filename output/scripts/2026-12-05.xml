@@ -1,0 +1,93 @@
+```xml
+<script>
+  <intro>Bonjour, on est le samedi cinq décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : un avion de chasse américain abattu dans le détroit d'Ormuz, les suites de l'audition de Jensen Huang au Sénat américain, l'économie et les marchés secoués par Nvidia, un dossier sur le jeu en ligne chez les jeunes Québécois, et un peu de tech et de sport.</intro>
+
+  <chapitre titre="International">
+    On commence à l'international. Selon la BBC, un avion de chasse américain a été abattu dans le détroit d'Ormuz. Le président Donald Trump a affirmé que le pilote va bien, je le cite : "is in great shape". Fin de citation. Selon la BBC toujours, personne ne sait exactement ce qui est arrivé à l'appareil.
+
+    Ailleurs, la BBC rapporte qu'une attaque armée contre une mine au Pakistan a fait cinq morts et que des otages étrangers, dont des Australiens et des Sud-Africains, ont été capturés sur le site du projet minier Reko Diq, dans la province du Baloutchistan.
+
+    Du côté des nominations à Washington, la BBC rapporte que l'ambassadeur américain à l'ONU, Mike Waltz, a été nommé nouveau porte-parole de la Maison-Blanche. Waltz avait auparavant été conseiller à la sécurité nationale, poste qu'il avait quitté après avoir ajouté par erreur un journaliste à une conversation sensible sur l'application Signal.
+
+    Toujours selon CBC, l'auteur de la fusillade de Fort Hood, Nidal Hasan, a tenté une ultime démarche judiciaire pour bloquer son exécution après le refus de la Cour suprême américaine. Son exécution par peloton d'exécution, prévue aujourd'hui, serait la première dans l'armée américaine depuis mille neuf cent soixante et un.
+
+    Selon CBC également, l'ancien conseiller à la sécurité nationale devenu critique de Donald Trump, John Bolton, a été condamné à six mois de prison fédérale pour avoir conservé illégalement des informations classifiées en vue de rédiger ses mémoires.
+
+    Toujours selon CBC, la Russie continue de relayer un enregistrement présenté comme un appel entre les dirigeants britannique et français, que même des blogueurs prorusses jugent manifestement truqué. Des experts cités par CBC estiment que le Kremlin pousse cette thèse pour déstabiliser l'OTAN et maintenir l'Europe à l'écart des négociations.
+
+    Au Liban, Al Jazeera rapporte que les manifestations se poursuivent alors que le gouvernement cherche à désarmer le Hezbollah, soutenu par l'Iran. La question de savoir si cette tentative pourrait déboucher sur un affrontement direct entre l'armée libanaise et le groupe reste posée.
+
+    En Europe, Radio-Canada note que la chute du gouvernement Sanchez en Espagne marque, selon plusieurs analystes, la fin d'une période pour la gauche européenne. Le Devoir, de son côté, revient sur la progression du parti de Jean-Luc Mélenchon en France, qui se démarque à cinq mois de l'élection présidentielle par une organisation électorale particulièrement structurée.
+  </chapitre>
+
+  <chapitre titre="Jensen Huang et Nvidia">
+    On reste sur un dossier qui occupe Presto depuis plusieurs jours : les suites de l'audition de Jensen Huang au Congrès américain. Selon la BBC, des transcriptions récemment publiées de son témoignage à huis clos montrent que le patron de Nvidia a répondu "je ne m'en souviens pas" ou "je ne sais pas" plus de deux cent cinquante fois pendant près de douze heures d'audition devant le Sénat.
+
+    Selon Ars Technica, des sénateurs ont accusé Jensen Huang de s'être contredit à plusieurs reprises durant les trois heures d'audition devant le comité bancaire du Sénat. Il a défendu son maintien à la tête de Nvidia en soutenant que son leadership ne représente aucun risque pour la sécurité nationale américaine, malgré des preuves de contrebande de puces vers la Chine et des soupçons qu'il aurait entretenu une liaison avec une espionne chinoise cherchant à faire passer des puces en contrebande. Plusieurs sénateurs lui ont rappelé qu'il pourrait être poursuivi pour parjure.
+
+    Le Journal de Montréal rapporte que Nvidia affirme de son côté avoir identifié d'importantes faiblesses dans ses procédures de contrôle interne.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où les retombées de ce dossier Nvidia se font sentir sur les marchés. Selon BNN Bloomberg, de fortes baisses des actions de Nvidia et d'autres titres liés à l'intelligence artificielle ont effacé les gains de la semaine sur les marchés américains. Reuters rapporte aussi que les actions ont reculé en raison d'un retard dans le dépôt réglementaire de Nvidia.
+
+    Reuters indique par ailleurs que les perspectives de taux d'intérêt de la Réserve fédérale américaine devraient mettre à l'épreuve la remontée encore fragile des actions américaines dans la semaine qui vient.
+
+    Du côté de l'emploi, le Financial Times rapporte que l'économie américaine a perdu de façon inattendue six mille emplois en novembre.
+
+    Toujours sur les marchés, Reuters rapporte que le rendement obligataire à cinq ans d'Oracle a atteint un sommet record, les contrats d'assurance contre le défaut de l'entreprise s'élargissant aussi à un niveau jamais vu. Le Financial Times évoque de son côté une multiplication de menaces pesant sur le dollar américain, sans toutefois préciser lesquelles de façon chiffrée.
+
+    Bonne nouvelle pour l'économie mondiale : selon Reuters, l'Organisation de coopération et de développement économiques a relevé ses prévisions de croissance mondiale, l'économie résistant mieux que prévu au choc énergétique récent.
+
+    En lien avec l'environnement, BNN Bloomberg rapporte que les pays réunis en discussions internationales ont de nouveau reporté une décision sur une redevance mondiale visant les émissions du transport maritime. Toujours selon BNN Bloomberg, la croissance des énergies renouvelables se poursuit à l'échelle mondiale malgré l'échec des pourparlers climatiques de l'ONU.
+
+    Enfin, le Financial Times consacre un texte à l'héritage de Warren Buffett pour les investisseurs, le qualifiant d'exemple unique en son genre, quelques jours après l'annonce de son décès.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, La Presse publie un dossier approfondi sur le jeu en ligne chez les jeunes. Selon le journal, un Montréalais sur cinq âgé de dix-huit à vingt-quatre ans a joué en ligne au cours de la dernière année. La Presse rapporte qu'au moins treize suicides sont directement liés au jeu en ligne au Québec depuis deux mille vingt. Les centres de traitement de la dépendance admettent de plus en plus de joueurs en ligne, certains écrasés sous les dettes et bombardés quotidiennement de publicités de casinos virtuels.
+
+    Toujours au Québec, Radio-Canada rapporte que l'opposition aux éoliennes s'intensifie, des groupes citoyens estimant que le modèle actuel de développement laisse trop peu de place à la participation du public.
+
+    À Ottawa, CBC se demande si le projet de loi C-trente-neuf constitue un test de la confiance que les Canadiens ont placée en Mark Carney. Selon CBC, l'inquiétude soulevée par ce projet de loi à l'approche de son adoption à la Chambre des communes pourrait être un signe que le premier ministre teste les limites de sa marge de manoeuvre politique. Du côté de La Presse, une chronique qualifie l'objectif de carboneutralité associé à ce projet de loi de mirage, rappelant que le chef du Bloc québécois, Yves-François Blanchet, a lui-même reconnu le caractère inhabituel de la consigne de vote de son parti sur ce dossier.
+
+    À l'approche du six décembre, jour de commémoration de la tuerie de Polytechnique de mille neuf cent quatre-vingt-neuf, Le Devoir rapporte que l'organisme PolySeSouvient attribue la note d'échec au gouvernement Carney, déplorant des promesses rompues en matière de contrôle des armes à feu.
+
+    Du côté de la sécurité publique, Global News rapporte qu'une alerte Amber a été annulée à Hamilton après que deux jeunes filles ont été retrouvées saines et sauves. Elles avaient été emmenées d'un centre commercial par leur mère, qui n'en avait pas la garde.
+
+    En Colombie-Britannique, CBC rapporte qu'un homme de Cumberland a été condamné à la prison à vie, sans possibilité de libération conditionnelle avant treize ans, pour avoir tué un cycliste lors d'un délit de fuite près de l'île de Vancouver en février deux mille vingt-quatre.
+
+    Du côté bancaire, CBC rapporte que les grandes banques canadiennes affirment renforcer leurs défenses en cybersécurité face à la montée des risques de piratage liés à l'intelligence artificielle.
+
+    Une étude de l'Université du Michigan, relayée par CBC, suggère que les personnes en relation avec un agent conversationnel peuvent se sentir aussi connectées à leur partenaire numérique que dans une relation humaine, tout en étant plus susceptibles de se sentir seules dans la vraie vie.
+
+    Enfin, une note plus légère : Radio-Canada rapporte que le groupe TALK représentera le Canada à l'Eurovision, après un scrutin ayant recueilli six cent mille votes.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, The Verge rapporte que l'entreprise Chamberlain, derrière la grande majorité des ouvre-portes de garage aux États-Unis par l'entremise de ses marques LiftMaster, MyQ et Chamberlain, modifie ses conditions d'utilisation à compter de janvier deux mille vingt-sept. Selon The Verge, l'entreprise s'octroierait un accès permanent et quasi illimité aux données, incluant la vidéo, captées par ses appareils domestiques intelligents, dans le but notamment d'entraîner des systèmes d'intelligence artificielle.
+
+    En Californie, Ars Technica rapporte qu'une nouvelle loi entrera en vigueur en janvier deux mille vingt-sept, donnant aux résidents le droit d'exiger de parler à un agent humain plutôt qu'à un robot conversationnel. La demande devra être satisfaite dans les quinze minutes, ou le rendez-vous devra être fixé dans le jour ouvrable suivant. La loi s'applique aux grandes entreprises dont les revenus annuels dépassent cinq cents millions de dollars, et interdit aussi à une entreprise de faire passer un robot conversationnel pour un être humain.
+
+    Du côté des infrastructures, The Verge rapporte que le fabricant taïwanais TSMC a inauguré la construction de sa cinquième usine de fabrication de puces en Arizona. Le président Donald Trump s'est joint à des dirigeants de l'industrie, dont l'ancien patron d'Apple Tim Cook, la patronne d'AMD Lisa Su, et les dirigeants de Broadcom et de Qualcomm, lors de la cérémonie à Phoenix. Selon The Verge, Tim Cook a affirmé qu'Apple est le plus important client de TSMC Arizona.
+
+    Au Québec, un professeur de l'Université de Montréal, David Krueger, cité par Le Devoir, craint que l'intelligence artificielle ne finisse par éliminer les humains et propose que les États freinent la production de puces capables d'entraîner de nouveaux modèles.
+
+    Enfin, Ars Technica rapporte des difficultés financières chez Foundation Future Industries, une jeune entreprise de robotique militaire basée à Los Angeles et soutenue par Eric Trump. Selon des sources citées par CNBC et relayées par Ars Technica, l'entreprise a manqué des versements de paie, et son chef de la direction fait l'objet d'une poursuite pour congédiement injustifié de la part d'un cofondateur, qui l'accuse d'avoir caché aux investisseurs un prêt d'entreprise utilisé pour l'achat d'une résidence de luxe.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Au hockey, Global News rapporte que les Sabres de Buffalo ont battu les Canucks de Vancouver six à quatre vendredi, Zach Benson signant deux buts, dont un filet désert, en plus de deux passes. Selon Sportsnet, la saison difficile des Canucks a été résumée par cette défaite.
+
+    À Toronto, Sportsnet rapporte que le directeur général des Maple Leafs, John Chayka, a assuré que William Nylander ne sera pas échangé malgré sa période de disette offensive qui dure depuis un mois.
+
+    Du côté des Oilers d'Edmonton, Sportsnet note que la profondeur de l'équipe mise sur la défense en attendant que Connor McDavid et Leon Draisaitl prennent le relais offensif.
+
+    En curling, Sportsnet rapporte que l'équipe de Brad Jacobs continue de dominer celle de Bruce Mouat, une tendance observée depuis les Jeux olympiques d'hiver de Milano Cortina, qui s'est confirmée vendredi lors du tournoi Goldline Open.
+
+    Enfin, en cricket, Al Jazeera rapporte que le Sud-Africain Lhuan-dre Pretorius, âgé de vingt ans, est devenu le plus jeune joueur à réussir un siècle dans les trois formats du cricket, soit le test, le vingt20 et les one-day internationals.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du samedi cinq décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
