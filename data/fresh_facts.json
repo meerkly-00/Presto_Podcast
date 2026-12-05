@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-04T21:22:59.711136+00:00",
+  "generated_at": "2026-12-05T03:21:30.606344+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Emploi Canada novembre",
-      "fait": "Le taux de chômage canadien est tombé à 6,4 % en novembre contre 6,7 % en octobre, avec la création de 24 000 emplois selon Statistique Canada. D'après Radio-Canada, les économistes estiment que ces résultats pourraient justifier une deuxième hausse consécutive des taux d'intérêt de la Banque du Canada la semaine suivante."
+      "sujet": "Rappel de produit alimentaire",
+      "fait": "Rappel de Hing Naturel Biologique de marque Amrit en raison de la présence non déclarée de blé. Selon Les Affaires."
     },
     {
-      "sujet": "Audience Nvidia CEO Sénat",
-      "fait": "Le PDG de Nvidia Jensen Huang a comparu devant la Commission bancaire du Sénat américain pour une audience de trois heures où les sénateurs l'ont accusé de se contredire sur des questions de sécurité nationale concernant l'exportation de puces vers la Chine, selon Ars Technica."
+      "sujet": "Budget municipal de Montréal",
+      "fait": "Les élus de Montréal votent contre le retrait du budget 2027 qui comprend une hausse de taxes de 6,5%. Selon Radio-Canada."
     },
     {
-      "sujet": "Variante COVID-19 Canada",
-      "fait": "Un nouveau variant PJ.2.1 (appelé 'perijove') se propage au Canada et aux États-Unis, avec une augmentation de l'activité liée à la COVID-19 signalée par les autorités sanitaires, selon La Presse et Global News."
+      "sujet": "F-16 abattu près du détroit d'Ormuz",
+      "fait": "Un avion de chasse F-16 américain s'est abattu près du détroit d'Ormuz ; le pilote a été secouru. Trump affirme que le pilote est en bon état. Selon Al Jazeera et BBC World."
     },
     {
-      "sujet": "John Bolton documents classifiés",
-      "fait": "John Bolton, ancien conseiller à la sécurité nationale de Trump, a été condamné à six mois de prison pour avoir retenu et partagé des documents relatifs à la défense nationale, rapporte la BBC World."
+      "sujet": "Témoignage à la CPI contre Duterte",
+      "fait": "Un ancien enquêteur de l'ONU a déclaré à la CPI qu'il ne croyait pas aux dénégations de Rodrigo Duterte concernant l'existence d'escadrons de la mort. Selon Al Jazeera."
     },
     {
-      "sujet": "Exécution Nidal Hasan militaire",
-      "fait": "La Cour suprême américaine a refusé de bloquer l'exécution du major Nidal Hasan, prévue pour le 5 décembre par peloton d'exécution. Ce sera la première exécution militaire depuis 1961, selon CBC World."
+      "sujet": "Attaque contre mine d'or au Pakistan",
+      "fait": "Des militants ont attaqué la mine d'or Barrick au Pakistan et pris des otages étrangers. Selon Reuters."
     },
     {
-      "sujet": "Christine Lagarde WEF",
-      "fait": "Christine Lagarde, présidente sortante de la BCE, a été sélectionnée pour diriger le Forum économique mondial et assumera vraisemblablement son nouveau rôle en mars 2027, d'après Al Jazeera."
+      "sujet": "Chamberlain et données de maison intelligente",
+      "fait": "Chamberlain Group modifie ses conditions d'utilisation au 6 janvier 2027 pour accorder un accès permanent à toutes les données, y compris vidéo, des appareils MyQ et prévoit d'utiliser les vidéos pour entraîner l'IA. Selon The Verge."
     },
     {
-      "sujet": "Chrome certificats HTTPS",
-      "fait": "Google a annoncé que son navigateur Chrome cessera de faire confiance aux certificats HTTPS utilisant les clés ECDSA P-256 à partir du 15 mars 2027, selon Ars Technica. Environ 27,5 % des nouveaux certificats TLS émis en novembre 2026 utilisaient cette norme."
+      "sujet": "TSMC construit cinquième usine en Arizona",
+      "fait": "TSMC a posé la première pierre de sa cinquième usine de fabrication de puces en Arizona ; Trump et des dirigeants tech y ont assisté. L'usine produira des puces en processus 3 nanomètres. Selon The Verge."
     },
     {
-      "sujet": "Incitatifs véhicules électriques 2027",
-      "fait": "Le gouvernement fédéral canadien maintient les montants des incitatifs du Programme pour l'abordabilité des véhicules électriques pour l'année 2027, selon Les Affaires."
+      "sujet": "John Bolton emprisonné pour documents",
+      "fait": "John Bolton, ancien conseiller à la sécurité nationale de Trump, a été condamné à six mois de prison pour mauvaise manipulation de documents classifiés. Selon BBC World."
     },
     {
-      "sujet": "Startup robotique Foundation Future",
-      "fait": "Foundation Future Industries, startup de robotique humanoid soutenue par Eric Trump, fait face à une crise existentielle après avoir manqué plusieurs périodes de paie et licencié son co-fondateur Mike LeBlanc qui avait demandé le remboursement d'un prêt utilisé pour l'achat d'une maison de 4,6 millions de dollars, rapporte Ars Technica."
+      "sujet": "Meta supprime comptes de sextorsion",
+      "fait": "Meta a supprimé 1,8 million de comptes liés à la sextorsion au Nigeria et en Côte d'Ivoire. Des dizaines de personnes ont été arrêtées ou condamnées, avec des victimes identifiées au Canada. Selon Le Devoir."
     },
     {
-      "sujet": "GMF rendez-vous collectifs Québec",
-      "fait": "Selon la vérificatrice générale du Québec, un rendez-vous en inscription collective coûte deux fois plus cher et entraîne des problèmes d'accès et de continuité des soins, rapporte Radio-Canada."
+      "sujet": "Actions Nvidia en baisse",
+      "fait": "Le cours de Nvidia chute fortement en raison de préoccupations liées à l'IA, effaçant les gains hebdomadaires de Wall Street. Selon Financial Times et AP News."
     },
     {
-      "sujet": "Gel salaires élus Québec",
-      "fait": "Le premier ministre québécois Paul St-Pierre Plamondon a ouvert la porte à une 'phase II' de son projet de loi gelant le salaire des élus et de certains hauts dirigeants, selon La Presse."
+      "sujet": "Hackers chinois utilisent l'IA",
+      "fait": "Des hackers liés à la Chine ont utilisé l'IA pour pénétrer dans des agences américaines, selon le New York Times. Selon Reuters."
     }
   ]
 }
