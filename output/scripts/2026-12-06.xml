@@ -1,0 +1,77 @@
+```xml
+<script>
+  <intro>Bonjour, on est le dimanche six décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : l'international, avec la situation au Moyen-Orient et plusieurs développements militaires, l'actualité québécoise et canadienne, l'économie, et un dossier tech sur une faille de cryptographie qui continue de faire des vagues.</intro>
+
+  <chapitre titre="International">
+    On commence à l'international, où plusieurs dossiers sécuritaires évoluent rapidement. Selon la BBC, l'armée israélienne affirme avoir tué le chef militaire du Hamas, Nafiz Sabih, dans une frappe survenue cette nuit à Gaza. L'armée affirme avoir agi, je le cite : "to remove the threat he posed". Fin de citation.
+
+    Du côté du détroit d'Ormuz, la situation entourant l'avion de chasse américain abattu continue de se préciser. Selon CBC, le commandement militaire iranien affirme maintenant que l'appareil F-seize a été abattu par un tir ami provenant d'un autre F-seize, une version basée sur les données de ses propres systèmes de défense aérienne. Toujours selon CBC, le pilote américain a été secouru rapidement par un drone maritime américain et se trouve en bon état. Al Jazeera rapporte que l'Iran affirme de son côté avoir saisi ce drone maritime ayant servi au sauvetage, et a diffusé une vidéo qu'elle présente comme preuve.
+
+    Au Liban, des tensions politiques internes s'intensifient. Selon Al Jazeera, le président Joseph Aoun a demandé le calme après plusieurs jours de manifestations pro-Hezbollah, alors que le groupe appelle à des manifestations à durée indéterminée.
+
+    Aux États-Unis, l'armée américaine a procédé samedi à une exécution rarissime. Selon la BBC, confirmé aussi par CBC, l'ancien major Nidal Malik Hasan a été exécuté par peloton d'exécution à Fort Hood, au Texas, la même base où il avait tué treize personnes en deux mille neuf en représailles aux guerres américaines en Irak et en Afghanistan. CBC précise qu'il s'agit de la première exécution militaire américaine depuis dix-neuf cent soixante et un.
+
+    Au Venezuela, Le Devoir rapporte que le convoi de l'opposante María Corina Machado a été attaqué à coups de pierres par des dizaines de partisans chavistes rassemblés pour empêcher la célébration d'une messe.
+
+    Ailleurs, un drame a touché la communauté chinoise de New York. Selon l'Associated Press, un chef cuisinier immigrant chinois est mort après une attaque survenue dans le métro new-yorkais. Un adolescent de douze ans fait partie des personnes accusées.
+
+    Au Pakistan, Reuters et CBC rapportent qu'un groupe de militants séparatistes a attaqué la mine d'or et de cuivre Reko Diq, exploitée par l'entreprise canadienne Barrick Mining, dans la province du Baloutchistan. Au moins huit personnes ont été tuées et des dizaines d'otages, dont des ressortissants étrangers, auraient été pris.
+
+    En Australie, des milliers de personnes se sont rassemblées à la plage de Bondi, à Sydney, pour souligner le premier anniversaire d'une fusillade meurtrière survenue lors d'une célébration de Hanouka, rapporte la BBC.
+
+    Toujours en Australie, la BBC rapporte la mort d'un surfeur dans une attaque de requin survenue à la plage Handkerchief, en Nouvelle-Galles du Sud. Les restes de l'homme dans la vingtaine ont été retrouvés lors d'une opération de recherche et de sauvetage.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Canada, une distinction internationale a été annoncée pour le premier ministre. Selon CBC, Mark Carney recevra en deux mille vingt-sept le prestigieux prix Charlemagne, une récompense qui honore les personnes ayant contribué de façon significative à l'unité européenne, alors qu'il pousse pour un resserrement des liens entre le Canada et l'Union européenne.
+
+    Au Québec, c'est aujourd'hui le trente-septième anniversaire de l'attentat de Polytechnique. La Presse rappelle que quatorze femmes avaient été assassinées le six décembre mille neuf cent quatre-vingt-neuf dans cette tuerie survenue à Polytechnique Montréal.
+
+    En politique provinciale, le Parti québécois continue de faire l'objet de critiques sur son début de mandat. Selon Radio-Canada, la députée solidaire Ruba Ghazal a qualifié de chaotique le début de mandat du PQ, estimant que le coût de la vie et l'environnement ont été écartés des priorités du gouvernement.
+
+    Du côté de l'immigration, Le Devoir rapporte que des centaines de manifestants se sont rassemblés à Montréal pour réclamer des réponses claires sur l'avenir du Programme de l'expérience québécoise, le PEQ. Les organisateurs, qui se décrivent comme des orphelins du programme, demandent une réouverture.
+
+    En Colombie-Britannique, la situation de deux orques piégées continue de préoccuper. Selon Le Devoir, le biologiste Jared Towers, qui travaille avec la Première Nation Metlakatla et le ministère des Pêches, affirme que l'état de santé de la femelle Cordero, âgée de vingt et un ans, et de son fils Twilight, âgé de sept ans, continue de se dégrader. Il a expliqué, je le cite : "nous avons multiplié les tentatives en utilisant différentes approches, mais aucune n'a fonctionné". Fin de citation. Selon lui, les orques refusent de nager sous un pont pour regagner l'océan en raison d'une peur qui semble les retenir.
+
+    Un mot aussi sur un fait divers étonnant impliquant un Canadien. Selon CBC, Roland Marcotte, un homme de soixante-neuf ans originaire de Peachland, en Colombie-Britannique, a survécu à une attaque de crocodile survenue début décembre au Mexique. Il attend actuellement une chirurgie dans un hôpital de Cozumel pour des blessures à la main.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où les suites de l'audition de Jensen Huang au Congrès continuent d'occuper l'actualité. Selon le Wall Street Journal, le patron de Nvidia a fait face à des questions difficiles de la part des élus américains, dans la continuité des révélations des derniers jours sur l'exportation illégale de puces vers la Chine.
+
+    Du côté de la défense, un autre développement d'envergure a été confirmé en fin de semaine. Selon Ars Technica, l'amiral Samuel Paparo, commandant du commandement américain du Pacifique, a confirmé que la Chine a procédé récemment au premier essai connu d'une arme spatiale de ce type. Il a affirmé, je le cite : "I was surprised by the brazenness of China's employment of a weapon from space, the first ever". Fin de citation. Selon lui, cet essai pose un défi auquel les États-Unis doivent maintenant répondre.
+
+    En entreprise, The Economist souligne que le Congrès américain a connu, la semaine dernière, un rare sursaut d'assertivité face à l'exécutif, une dynamique qui s'inscrit dans la foulée des auditions sur l'intelligence artificielle et la sécurité nationale.
+
+    Du côté des nouvelles personnelles touchant le monde des affaires, Reuters rapporte que le père d'Elon Musk, Errol Musk, a été hospitalisé à Rome après un soupçon de mini accident vasculaire cérébral.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, le dossier de la faille de cryptographie internet continue de faire des vagues. The Verge rappelle qu'OpenAI et Anthropic ont publié une déclaration conjointe affirmant avoir identifié séparément des faiblesses dans la cryptographie qui soutient la sécurité d'Internet. Les deux entreprises précisent que ces failles sont intégrées dans les mathématiques mêmes des systèmes cryptographiques actuels, et confirment qu'elles sont les entreprises d'intelligence artificielle de pointe mentionnées dans l'annonce du deux décembre de l'agence de sécurité nationale américaine, qui recommandait d'accélérer la transition vers des standards de cryptographie post-quantique.
+
+    Toujours du côté de la tech, un lancement d'une nouvelle sorte inquiète les experts en matière d'environnement et de sécurité. Selon CBC, la Commission fédérale des communications des États-Unis a autorisé SpaceX à mettre en orbite jusqu'à un million de satellites servant de centres de données, en plus des quelque dix mille satellites déjà en orbite. Plusieurs experts cités par CBC jugent ce projet irréalisable, soulignant les menaces qu'il poserait pour les observatoires professionnels et les risques accrus de collisions dans l'espace.
+
+    Dans un tout autre registre, une controverse éclabousse un lieu culturel new-yorkais. Selon The Verge, l'espace artistique à but non lucratif Pioneer Works, situé à Red Hook, à Brooklyn, a dû s'excuser après avoir accueilli la fête de Noël de l'entreprise Palantir. Plusieurs artistes ont dénoncé publiquement l'organisme, qui a dû annuler son festival littéraire Press Play. Un garde de sécurité a par ailleurs été arrêté pour avoir agressé un journaliste qui couvrait les manifestations devant l'événement.
+
+    Du côté de la recherche sur les réseaux sociaux, Ars Technica rapporte que l'algorithme de TikTok dirigerait vers les adolescents des contenus liés à l'anxiété corporelle, selon un rapport du Centre pour contrer les préjudices numériques. Le rapport souligne que la plateforme inonderait les garçons adolescents de contenus liés à la tendance dite du "looksmaxxing", associée à l'amélioration physique extrême, ainsi que de contenus d'automutilation. Les chercheurs pointent la responsabilité des plateformes elles-mêmes plutôt que celle des figures les plus visibles de cette tendance.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Au hockey, Sportsnet rapporte que les Maple Leafs de Toronto sont restés sur leur appétit après une défaite en prolongation contre les Hurricanes de la Caroline, la meilleure équipe de la ligue actuellement.
+
+    À Ottawa, Global News rapporte que les Sénateurs ont blanchi quatre à zéro le Lightning de Tampa Bay, le gardien Linus Ullmark signant son premier jeu blanc de la saison avec vingt-sept arrêts.
+
+    À Calgary, c'est une soirée à oublier pour les Flames. Selon Sportsnet, l'entraîneur de Washington, Spencer Carbery, a été expulsé lors d'une défaite de dix à trois des Flames contre les Capitals. Global News précise qu'Alex Ovechkin a mis fin à une séquette de vingt et un matchs sans but en inscrivant son deuxième but de la saison.
+
+    À Montréal, le défenseur Arber Xhekaj a été nommée première étoile du match alors que le Canadien a mis fin à une série de six défaites consécutives face aux Panthers de la Floride, rapporte Sportsnet.
+
+    Toujours à Montréal, Le Devoir rapporte que l'équipe féminine la Victoire a finalement reçu sa bannière de championne à la Place Bell, six mois après avoir remporté le titre. Marie-Philip Poulin a reçu la plus chaleureuse ovation de la soirée.
+
+    En soccer, Sportsnet rapporte que l'équipe féminine canadienne a remporté le championnat Concacaf, une victoire qui met fin à une attente de seize ans.
+
+    En arts martiaux mixtes, Al Jazeera rapporte que le Néo-Zélandais d'origine nigériane Israel Adesanya s'est incliné face au Russe Roman Kopylov lors de son retour à l'UFC, à Riyad.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du dimanche six décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```

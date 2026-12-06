@@ -23,6 +23,17 @@
       <link>https://www.prestopodcast.online</link>
     </image>
     <item>
+      <title>Presto — édition du 6 décembre 2026</title>
+      <description>Au menu : International, Actualité québécoise et canadienne, Économie et marchés, Tech, Sport</description>
+      <pubDate>Sun, 06 Dec 2026 11:01:23 +0000</pubDate>
+      <guid isPermaLink="false">https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-06/2026-12-06.mp3</guid>
+      <enclosure url="https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-06/2026-12-06.mp3" type="audio/mpeg" length="7469817"/>
+      <itunes:duration>696</itunes:duration>
+      <itunes:summary>Au menu : International, Actualité québécoise et canadienne, Économie et marchés, Tech, Sport</itunes:summary>
+      <itunes:episode>197</itunes:episode>
+      <itunes:image href="https://www.prestopodcast.online/artwork-v2.jpg"/>
+    </item>
+    <item>
       <title>Presto — édition du 5 décembre 2026</title>
       <description>Au menu : International, Jensen Huang et Nvidia, Économie et marchés, Actualité québécoise et canadienne, Tech, Sport</description>
       <pubDate>Sat, 05 Dec 2026 11:01:15 +0000</pubDate>
