@@ -1,50 +1,46 @@
 {
-  "generated_at": "2026-12-06T02:58:57.037640+00:00",
+  "generated_at": "2026-12-06T21:05:31.625368+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Cryptographie internet compromise",
-      "fait": "OpenAI et Anthropic ont identifié séparément des failles dans la cryptographie fondant la sécurité internet et les ont divulgées au gouvernement américain. Selon The Verge, ces faiblesses sont intégrées aux mathématiques des systèmes cryptographiques actuels."
+      "sujet": "Formation gouvernement israélien",
+      "fait": "Gadi Eisenkot, leader du parti centriste Yashar, a annoncé dimanche avoir formé un gouvernement destiné à succéder à celui de Benjamin Nétanyahou. Selon Radio-Canada, ce gouvernement minoritaire d'urgence sera soumis à un vote de confiance au Parlement et Eisenkot entend l'élargir une fois en fonction."
     },
     {
-      "sujet": "Arme spatiale chinoise test",
-      "fait": "L'amiral Samuel Paparo, commandant du US Pacific Command, a confirmé samedi que la Chine a testé pour la première fois une arme basée dans l'espace. Selon Ars Technica, Paparo a déclaré être surpris par l'audace du déploiement de cette arme."
+      "sujet": "Responsabilité Birmanie génocide",
+      "fait": "Selon Al Jazeera, la Birmanie a été finalement tenue responsable de génocide, avec un verdict historique de la Cour internationale de Justice."
     },
     {
-      "sujet": "Exécution militaire américaine",
-      "fait": "Nidal Hasan, auteur de la fusillade de Fort Hood en 2009 qui a tué 13 personnes, a été exécuté par peloton d'exécution samedi au Texas. Selon Radio-Canada, c'est la première exécution d'un militaire américain en plus de 80 ans."
+      "sujet": "Attaque Houthis Arabie Saoudite",
+      "fait": "D'après Al Jazeera, les Houthis soutenus par l'Iran ont frappé par drone une tour emblématique de Riyad, capitale saoudienne, suite à une frappe de la coalition sur Sanaa."
     },
     {
-      "sujet": "Avion de combat abattu Hormuz",
-      "fait": "Un pilote d'un chasseur américain a été secouru après que son avion a été abattu dans le détroit d'Ormuz. Selon la BBC, Donald Trump a déclaré que le pilote était en bon état."
+      "sujet": "Retraite Chuck Schumer",
+      "fait": "Selon la BBC, Chuck Schumer, leader démocrate au Sénat et futur chef de la majorité sénatoriale, a annoncé qu'il ne se présentera pas à la réélection en 2028. Il a remporté son premier mandat en 1974."
     },
     {
-      "sujet": "Projet de loi C-39 Sénat Canada",
-      "fait": "Le projet de loi C-39, adopté à la Chambre des communes, doit être approuvé par le Sénat. Selon Radio-Canada, ce projet de loi controversé suscite des craintes."
+      "sujet": "Incident sécurité Interac",
+      "fait": "D'après CBC, Interac a détecté et contenu un incident de sécurité des données assisté par l'IA samedi. Les services clients comme les virements électroniques et la vérification n'ont pas été affectés."
     },
     {
-      "sujet": "Cellule crise féminicides Québec",
-      "fait": "Le Québec a créé une cellule de crise pour combattre les féminicides. Selon Radio-Canada, plus de 20 féminicides présumés ont été recensés au Québec depuis le début de l'année."
+      "sujet": "YouTube dénétise musique IA",
+      "fait": "Selon The Verge, YouTube dénétise la musique entièrement générée par l'IA sur ses plateformes et lance un nouvel outil de détection d'imitation vocale pour identifier les imitateurs d'artistes utilisant l'IA."
     },
     {
-      "sujet": "Attaque contre opposante Venezuela",
-      "fait": "Le convoi de l'opposante Machado a été attaqué à coups de pierres par des chavistes qui s'opposaient à une célébration religieuse. Selon Le Devoir, des dizaines de chavistes étaient rassemblés."
+      "sujet": "Absent cérémonie Polytechnique",
+      "fait": "D'après La Presse, le premier ministre Mark Carney sera absent de la cérémonie commémorative de la tuerie de Polytechnique dimanche soir à Montréal. Il s'agit de la première absence d'un premier ministre canadien depuis 2017."
     },
     {
-      "sujet": "Attaque mine Pakistan Balochistan",
-      "fait": "Huit personnes, dont trois étrangers, ont été tuées dans une attaque armée contre le projet minier de Reko Diq en Balouchistan. Selon la BBC, des douzaines d'autres ont été pris en otage."
+      "sujet": "Décès inventeur CD optique",
+      "fait": "Selon The Verge, James T. Russell, qui a conçu l'idée de remplacer l'aiguille du phonographe par un faisceau de lumière en 1964 et a breveté sa technologie en 1970, est décédé. Il n'a jamais réussi à commercialiser son invention."
     },
     {
-      "sujet": "Combat DRC rebellion Uvira",
-      "fait": "Des combats renouvelés en République démocratique du Congo forcent des familles à fuir leurs maisons vers la Birmanie voisine. Selon Al Jazeera, les craintes d'une nouvelle prise de contrôle par des rebelles augmentent à mesure que les combats se rapprochent d'Uvira."
+      "sujet": "Stratégie Apple agents IA",
+      "fait": "D'après The Verge, Apple envisagerait de créer un App Store dédié aux agents IA, selon le journaliste Mark Gurman, afin d'intégrer Siri avec des services tiers tout en conservant son modèle d'App Store traditionnel."
     },
     {
-      "sujet": "Blessés Hezbollah Liban",
-      "fait": "Plus de 80 militaires et personnels de sécurité libanais ont été blessés lors d'affrontements lors de manifestations pro-Hezbollah. Selon Al Jazeera, une grenade a blessé les forces de sécurité."
-    },
-    {
-      "sujet": "Coalition gouvernement Israël militaire",
-      "fait": "Les dirigeants ultra-orthodoxes israéliens discutent de la proposition de coalition d'Eisenkot concernant les exemptions de service militaire. Selon Al Jazeera, les pourparlers continuent alors qu'Eisenkot fait face à une deadline pour former un nouveau gouvernement."
+      "sujet": "Aggression armée Longueuil",
+      "fait": "Selon Le Devoir, trois personnes âgées de 17, 18 et 20 ans ont été grièvement blessées lors d'une agression armée samedi soir vers 23h20 à Longueuil, en Montérégie. Leur état s'était stabilisé mais elles demeuraient sous observation à l'hôpital dimanche matin."
     }
   ]
 }
