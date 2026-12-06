@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-06",
+  "kind": "poll",
+  "text": "Ce matin → Un chef du Hamas tué dans une frappe israélienne à Gaza.\n\nNouveau développement : l'armée américaine révèle que le\n\nSelon toi, les incidents militaires accidentels comme celui-ci devraient mener à des changements dans les protocoles de communication entre appareils?",
+  "poll": {
+    "options": [
+      "Oui, c'est prioritaire",
+      "Oui, mais graduel",
+      "À évaluer cas par cas",
+      "Non, pas nécessaire"
+    ],
+    "duration_minutes": 1440
+  }
+}
