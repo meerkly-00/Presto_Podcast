@@ -1,46 +1,42 @@
 {
-  "generated_at": "2026-12-06T21:05:31.625368+00:00",
+  "generated_at": "2026-12-07T03:00:24.046326+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Formation gouvernement israélien",
-      "fait": "Gadi Eisenkot, leader du parti centriste Yashar, a annoncé dimanche avoir formé un gouvernement destiné à succéder à celui de Benjamin Nétanyahou. Selon Radio-Canada, ce gouvernement minoritaire d'urgence sera soumis à un vote de confiance au Parlement et Eisenkot entend l'élargir une fois en fonction."
+      "sujet": "Israël : formation d'un gouvernement",
+      "fait": "Gadi Eisenkot a annoncé dimanche être en mesure de former un gouvernement minoritaire pour succéder à Benjamin Netanyahu. Selon Radio-Canada et Al Jazeera, le Knesset doit voter cette semaine sur cette nouvelle coalition."
     },
     {
-      "sujet": "Responsabilité Birmanie génocide",
-      "fait": "Selon Al Jazeera, la Birmanie a été finalement tenue responsable de génocide, avec un verdict historique de la Cour internationale de Justice."
+      "sujet": "Canada : politique fiscale québécoise",
+      "fait": "Le Parti québécois prépare un projet de loi pour abolir la mesure de baisse de taxe de la CAQ sur certains aliments en épicerie, annonce le premier ministre Paul St-Pierre Plamondon à Tout le monde en parle. D'après La Presse, le projet sera présenté lundi."
     },
     {
-      "sujet": "Attaque Houthis Arabie Saoudite",
-      "fait": "D'après Al Jazeera, les Houthis soutenus par l'Iran ont frappé par drone une tour emblématique de Riyad, capitale saoudienne, suite à une frappe de la coalition sur Sanaa."
+      "sujet": "Canada : absent cérémonie Polytechnique",
+      "fait": "Mark Carney n'a pas assisté à la cérémonie de commémoration de l'attaque de Polytechnique le 6 décembre. Selon Le Devoir et Radio-Canada, c'est la première fois depuis 2017 qu'un premier ministre canadien manque cet événement."
     },
     {
-      "sujet": "Retraite Chuck Schumer",
-      "fait": "Selon la BBC, Chuck Schumer, leader démocrate au Sénat et futur chef de la majorité sénatoriale, a annoncé qu'il ne se présentera pas à la réélection en 2028. Il a remporté son premier mandat en 1974."
+      "sujet": "Canada : incident de sécurité Interac",
+      "fait": "Interac a détecté un incident de sécurité assisté par l'IA samedi et l'a contenu, rapporte CBC. Les services de débit, transfert électronique et vérification n'ont pas été affectés."
     },
     {
-      "sujet": "Incident sécurité Interac",
-      "fait": "D'après CBC, Interac a détecté et contenu un incident de sécurité des données assisté par l'IA samedi. Les services clients comme les virements électroniques et la vérification n'ont pas été affectés."
+      "sujet": "États-Unis : incident F-16 Moyen-Orient",
+      "fait": "L'armée américaine confirme qu'un F-16 a été abattu par erreur par un autre avion américain près du détroit d'Ormuz. D'après BBC World et Radio-Canada, le pilote a effectué une éjection d'urgence et a été secouru."
     },
     {
-      "sujet": "YouTube dénétise musique IA",
-      "fait": "Selon The Verge, YouTube dénétise la musique entièrement générée par l'IA sur ses plateformes et lance un nouvel outil de détection d'imitation vocale pour identifier les imitateurs d'artistes utilisant l'IA."
+      "sujet": "Palestine-Israël : chef militaire Hamas",
+      "fait": "Le chef militaire du Hamas a été tué dans une frappe israélienne. Selon Le Devoir, c'est le cinquième chef militaire du mouvement tué depuis le début de la guerre."
     },
     {
-      "sujet": "Absent cérémonie Polytechnique",
-      "fait": "D'après La Presse, le premier ministre Mark Carney sera absent de la cérémonie commémorative de la tuerie de Polytechnique dimanche soir à Montréal. Il s'agit de la première absence d'un premier ministre canadien depuis 2017."
+      "sujet": "États-Unis : frappes de bateaux Caraïbes",
+      "fait": "Le bilan des décès des frappes de bateaux lancées par l'administration Trump depuis septembre 2025 dépasse 250 personnes. Selon Al Jazeera, une nouvelle frappe a tué deux personnes en Caraïbes."
     },
     {
-      "sujet": "Décès inventeur CD optique",
-      "fait": "Selon The Verge, James T. Russell, qui a conçu l'idée de remplacer l'aiguille du phonographe par un faisceau de lumière en 1964 et a breveté sa technologie en 1970, est décédé. Il n'a jamais réussi à commercialiser son invention."
+      "sujet": "Trump : financement projets Washington",
+      "fait": "L'administration Trump a utilisé 300 millions de dollars provenant du règlement TikTok pour financer des projets à Washington, notamment un projet d'arche et de salles de bal de la Maison-Blanche. D'après The Verge citant le New York Times, ces fonds ont été placés dans un compte bancaire du Service des parcs nationaux."
     },
     {
-      "sujet": "Stratégie Apple agents IA",
-      "fait": "D'après The Verge, Apple envisagerait de créer un App Store dédié aux agents IA, selon le journaliste Mark Gurman, afin d'intégrer Siri avec des services tiers tout en conservant son modèle d'App Store traditionnel."
-    },
-    {
-      "sujet": "Aggression armée Longueuil",
-      "fait": "Selon Le Devoir, trois personnes âgées de 17, 18 et 20 ans ont été grièvement blessées lors d'une agression armée samedi soir vers 23h20 à Longueuil, en Montérégie. Leur état s'était stabilisé mais elles demeuraient sous observation à l'hôpital dimanche matin."
+      "sujet": "Israël : politique gouvernementale",
+      "fait": "Gadi Eisenkot a formé un gouvernement d'urgence minoritaire qu'il cherchera à élargir par la suite après quatre semaines de négociations. Selon Radio-Canada, cette transition intervient après quatre années sous le gouvernement le plus à droite de l'histoire israélienne."
     }
   ]
 }
