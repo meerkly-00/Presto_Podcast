@@ -1,0 +1,79 @@
+```xml
+<script>
+  <intro>Bonjour, on est le lundi sept décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : la formation d'un nouveau gouvernement en Israël, l'incident du chasseur américain près du détroit d'Ormuz, l'actualité politique québécoise avec des élections partielles et le dossier SAAQclic, puis l'économie et la tech.</longueur>
+
+  <chapitre titre="International">
+    On commence à l'international, où la situation politique en Israël a connu un développement majeur dans la nuit. Selon la BBC, l'ancien chef militaire Gadi Eisenkot affirme avoir formé un gouvernement pour remplacer Benjamin Netanyahou au poste de premier ministre. Selon l'Associated Press, cette annonce doit maintenant être approuvée par le parlement. Eisenkot a affirmé, je le cite : "emergency government". Fin de citation. Al Jazeera rapporte que cette coalition fragile pourrait inclure des généraux rivaux, des centristes ainsi que des leaders arabes et harédis.
+
+    En parallèle, le conflit à Gaza continue malgré un cessez-le-feu annoncé. Selon Al Jazeera, une frappe aérienne israélienne a tué au moins deux Palestiniens, et la défense civile de Gaza a récupéré les corps.
+
+    Du côté du détroit d'Ormuz, un développement vient nuancer la nouvelle qui circulait depuis vendredi. Selon Reuters et confirmé par CBC, le chasseur F-16 américain abattu près du détroit n'a pas été la cible d'un tir ennemi : il s'agirait d'un incident de tir ami. Un autre avion américain aurait visé l'appareil par erreur de ciblage, selon l'armée américaine. Le pilote s'est éjecté et a été récupéré par un bateau-drone, toujours selon la même source.
+
+    Ailleurs dans la région, selon l'Associated Press, un gratte-ciel de la capitale saoudienne a été touché par les rebelles houthis soutenus par l'Iran, dans un contexte de tensions régionales croissantes.
+
+    En Europe, selon la BBC, le président ukrainien Volodymyr Zelensky a averti le Royaume-Uni que la Russie, je le cite : "hates you". Fin de citation. Il a prévenu que la Russie allait intensifier ses attaques hybrides et cibler les marchés financiers. Toujours sur ce front, CBC rapporte qu'à Kyiv, des écoliers continuent d'étudier dans des salles de classe souterraines, l'électricité étant coupée de façon récurrente à mesure que la Russie intensifie ses attaques.
+
+    En Norvège, selon Reuters, le gouvernement a obtenu l'appui nécessaire pour faire adopter son budget, évitant ainsi un effondrement de la coalition au pouvoir, selon des médias norvégiens.
+
+    En Thaïlande, Al Jazeera rapporte que le parlement a entamé un débat de non-confiance contre le gouvernement du premier ministre Anutin Charnvirakul.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    On passe au Québec et au Canada, où plusieurs dossiers politiques retiennent l'attention ce matin.
+
+    Selon Radio-Canada, des élections partielles se déroulent aujourd'hui dans six circonscriptions fédérales au pays, dont trois au Québec. Il s'agit d'une première en vingt-quatre ans qu'autant de scrutins partiels aient lieu la même journée.
+
+    Toujours selon Radio-Canada, une enquête du commissaire au lobbyisme révèle que des failles dans la loi ont permis à l'entreprise SAP d'influencer l'appel d'offres du projet SAAQclic en toute impunité.
+
+    Du côté des Premières Nations, Radio-Canada rapporte que les chefs se réunissent cette semaine après une année jugée tumultueuse, avec à l'ordre du jour les grands projets, l'eau potable, la Loi sur les Indiens et la protection de l'enfance.
+
+    Le Devoir rapporte que le premier ministre Mark Carney était absent de la cérémonie de commémoration de l'attaque de Polytechnique, contrairement à son prédécesseur Justin Trudeau qui y participait chaque année.
+
+    À Montréal, La Presse rapporte que le colmatage automatisé des nids-de-poule reprendra cet hiver après une année de rues abîmées, mais que la Ville maintient des conditions qui favorisent une seule entreprise, malgré des drapeaux rouges levés par le Bureau de l'inspecteur général.
+
+    Toujours selon Le Devoir, les pharmaciens cherchent à abaisser les attentes du public concernant l'élargissement de leurs pouvoirs, à l'approche de son entrée en vigueur prévue le neuf décembre.
+
+    Par ailleurs, Global News rapporte qu'un cas concernant l'épouse d'un combattant du groupe armé État islamique se déroule devant un tribunal fédéral canadien sous un secret inhabituel, les autorités affirmant qu'elle ferait partie d'un escadron de kamikazes.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où l'attention des marchés se tourne vers deux rendez-vous attendus cette semaine : les résultats trimestriels de Nvidia et la réunion de la Réserve fédérale américaine. Selon Reuters, les actions ont reculé lundi, la prudence dominant avant ces deux échéances.
+
+    Selon Bloomberg, les marchés asiatiques pourraient suivre la tendance baissière observée aux États-Unis, dans un contexte de craintes persistantes liées à l'intelligence artificielle.
+
+    Un développement structurel majeur est aussi à noter : selon le Financial Times et Bloomberg, Wall Street a lancé lundi une nouvelle ère de négociation quasi continue, permettant des transactions sur vingt-trois heures par jour. Selon la BBC, cette mesure permet désormais aux investisseurs des grands centres financiers asiatiques d'échanger des actions américaines plus facilement durant leurs propres heures de travail. Reuters ajoute que cette décision met davantage de pression sur les bourses concurrentes.
+
+    Du côté du pétrole, Reuters rapporte que les prix ont grimpé de près de deux pour cent, en raison de préoccupations liées à l'approvisionnement et à des attaques contre des pétroliers.
+
+    Toujours en lien avec l'intelligence artificielle, le Wall Street Journal rapporte qu'OpenAI n'a pas atteint certains de ses objectifs internes. Selon Bloomberg, un régulateur financier indien affirme par ailleurs que les menaces que pose l'intelligence artificielle aux marchés deviennent bien réelles.
+
+    En Asie, selon l'Associated Press, le fabricant sud-coréen de batteries LG Energy Solution a repris sa production à la suite d'une cyberattaque.
+
+    Du côté bancaire, Reuters rapporte que Standard Chartered a rétabli ses services bancaires numériques dans certains pays après une panne.
+
+    Au Canada, BNN Bloomberg se penche sur un paradoxe du marché du travail : les jeunes Canadiens peinent à trouver un emploi alors que les travailleurs plus âgés demeurent en poste plus longtemps.
+
+    Enfin, un article du Wall Street Journal souligne que les travailleurs expérimentés tirent leur épingle du jeu dans l'économie américaine marquée par l'intelligence artificielle.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, The Verge rapporte que le New York Times affirme que l'administration Trump aurait utilisé environ trois cents millions de dollars provenant du règlement avec TikTok pour financer des projets de réaménagement à Washington, dont un arc commémoratif et une salle de bal à la Maison-Blanche. Selon le Times, ce type de règlement est normalement versé au Trésor américain ou directement aux parties lésées. Un porte-parole du département de la Justice a indiqué au Times que les fonds avaient plutôt été déposés dans un compte du Service des parcs nationaux, mis en place spécifiquement pour recueillir des dons anonymes destinés à ces projets.
+
+    Toujours selon The Verge, Apple envisagerait de créer une forme de boutique d'applications dédiée aux agents d'intelligence artificielle, dans le cadre de ses efforts pour transformer Siri en assistant pleinement autonome. Selon des informations de Bloomberg relayées par The Verge, l'entreprise pourrait aller plus loin en intégrant directement un agent d'intelligence artificielle à ses applications.
+
+    Dans la revue Nature, un article souligne que des chercheurs utilisent désormais des grands modèles de langage pour créer des logiciels scientifiques ouverts, incluant des versions gratuites d'outils commerciaux existants.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Au hockey, Global News et Sportsnet rapportent que les Sénateurs d'Ottawa ont battu les Canadiens de Montréal deux à un dimanche soir, dans un match physique entre rivaux de la division Atlantique. Dylan Cozens et Stephen Halliday ont marqué à trente-neuf secondes d'intervalle en troisième période pour sceller la victoire. Sportsnet souligne que les problèmes offensifs des Canadiens se poursuivent, l'équipe ayant dû jouer de façon presque parfaite pour rester dans le match avant de payer pour ses seules erreurs.
+
+    Toujours selon Sportsnet, les Oilers d'Edmonton ont signé une autre remontée victorieuse, misant cette fois sur la profondeur de leur formation après avoir accordé un recul de deux buts à zéro, un scénario qui s'est répété pour la troisième fois en quatre matchs.
+
+    En curling, Sportsnet rapporte que Rachel Homan n'a pas réussi à compléter une remontée en finale de l'Omnium, s'inclinant devant l'équipe japonaise d'Ikue Kitazawa malgré une bonne semaine.
+
+    En football universitaire américain, TVA Sports rapporte que trois joueurs québécois participeront aux éliminatoires de la NCAA.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du lundi sept décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
