@@ -1,0 +1,77 @@
+```xml
+<script>
+  <intro>Bonjour, on est le mardi huit décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : les suites judiciaires et politiques du dossier Nvidia, qui continuent de secouer les marchés, la rupture spectaculaire des négociations de fusion entre Tesla et SpaceX, les élections partielles fédérales d'hier, la tension persistante entre Québec et Ottawa, et la situation qui évolue toujours au Moyen-Orient et en Israël.</intro>
+
+  <chapitre titre="Économie et marchés">
+On commence par l'économie, où le dossier Nvidia continue de dominer l'attention des marchés. Selon la BBC, les actions de l'entreprise ont encore reculé après un nouveau délai dans le dépôt de ses résultats financiers trimestriels. Nvidia affirme avoir trouvé ce qu'elle appelle des faiblesses importantes dans ses contrôles internes de reddition de comptes, en lien avec l'affaire impliquant son chef de la direction Jensen Huang. Plus tôt, le Financial Times rapportait que le titre avait déjà chuté de six pour cent après l'annonce initiale de ce délai.
+
+Selon Global News, des transcriptions de témoignage obtenues dans le cadre de l'enquête du Congrès confirment qu'un avocat principal de Nvidia a reconnu l'existence d'une entente non publique avec la Chine portant sur une technologie clé de l'entreprise. Cette publication survient à quelques jours du retour prévu de Jensen Huang devant le Congrès américain pour une nouvelle série de questions. Selon Reuters, un avocat de Nvidia a par ailleurs affirmé que l'entreprise Megaspeed n'avait soulevé aucun signal d'alarme lors de l'examen de sa clientèle.
+
+Les retombées judiciaires s'accumulent aussi. Reuters rapporte qu'un investisseur de Nvidia poursuit maintenant le conseil d'administration de l'entreprise, lui reprochant les dommages causés par la décision de réembaucher Jensen Huang.
+
+Sur les marchés, BNN Bloomberg rapporte que les actions de Nvidia et d'autres titres liés à l'intelligence artificielle ont tiré Wall Street vers le bas lundi, pendant que le titre de Tesla a chuté de dix pour cent. Bloomberg précise que le Nasdaq 100 a reculé de deux pour cent, porté vers le bas par ce recul du secteur technologique. Selon Reuters, les rendements obligataires américains et le dollar américain se sont aussi repliés, les investisseurs restant prudents avant la réunion de la Réserve fédérale cette semaine.
+
+Du côté canadien, BNN Bloomberg rapporte que la Banque du Canada devrait largement augmenter son taux directeur pour une deuxième fois d'affilée cette semaine.
+
+Autre nouvelle d'envergure sur les marchés américains : selon l'Associated Press, Tesla et SpaceX ont mis fin à leurs négociations en vue d'une fusion qui aurait été, selon l'agence, la plus importante de l'histoire, les deux parties n'étant pas parvenues à s'entendre sur un prix. Reuters note que cette rupture soulève maintenant des questions sur la crédibilité des projets Cybercab et Optimus de Tesla, et relance les interrogations sur l'ensemble de l'empire d'affaires d'Elon Musk.
+
+Enfin, le Wall Street Journal soutient que l'indicateur boursier le plus populaire du marché serait trompeur, et que les actions resteraient trop chères malgré les récents reculs. De son côté, Bloomberg rapporte que Bitcoin, qualifié de simple à-côté par rapport à ce que l'agence appelle le nouveau casino de Wall Street, poursuit sa dégradation dans la foulée de ces turbulences plus larges sur les marchés.
+  </chapitre>
+
+  <chapitre titre="International">
+Du côté international, la situation reste tendue dans le détroit d'Ormuz. Selon Al Jazeera, le chef de la diplomatie iranienne réclame une entente qu'il qualifie de paix réelle, tout en avertissant que son pays est prêt à riposter fermement. Toujours selon Al Jazeera, un missile aurait été intercepté au-dessus de Riyad. Ars Technica rapporte par ailleurs que l'Iran affirme avoir capturé un bateau-drone américain qui avait participé au sauvetage du pilote du chasseur F-seize abattu plus tôt cette semaine près du détroit. Selon le commandement central américain, cité par Ars Technica, l'appareil avait été atteint par erreur par un autre avion américain.
+
+En Israël, la situation politique continue d'évoluer. Selon la BBC, l'ancien chef militaire Gadi Eisenkot négocie actuellement un élargissement de sa coalition en vue d'un vote de confiance qui pourrait le porter au poste de premier ministre, aux dépens de Benjamin Netanyahou. La BBC précise que ce plan reste un pari risqué : le Parlement, divisé, doit approuver ce nouveau gouvernement dans les sept prochains jours. CBC rapporte que les Palestiniens de Gaza se montrent prudents face à cette possible transition politique, exprimant peu d'espoir après l'annonce.
+
+Aux États-Unis, selon Al Jazeera, Donald Trump menace de couper l'aide militaire à l'Ukraine dans le cadre d'un différend budgétaire avec les démocrates, qui envisageraient de leur côté de retenir le financement de la guerre en Iran dans les prochaines négociations budgétaires. Toujours selon Reuters, le président ukrainien Volodymyr Zelensky presse les États-Unis de faire preuve de fermeté dans leur appui à son pays.
+
+Autre développement politique américain : Al Jazeera rapporte que le sénateur démocrate Chuck Schumer, âgé de soixante-seize ans, a annoncé son départ à la retraite pour deux mille vingt-huit, quelques semaines après avoir contribué, selon le média, à une victoire électorale majeure aux élections législatives.
+
+Un mot sur un fait divers qui a suscité une vive réaction internationale : selon CBC, un homme de quarante-deux ans est mort après avoir été agressé dans le métro de New York fin novembre. L'Associated Press rapporte qu'un adolescent de dix-sept ans a depuis été inculpé de meurtre dans cette affaire, aux côtés de deux autres jeunes suspects.
+
+Ailleurs, Al Jazeera rapporte que plus de cent États ont signé une déclaration lors d'une conférence en Jordanie s'engageant à respecter les règles de la guerre. Le Myanmar et Israël ne figurent pas parmi les cent trente-trois signataires.
+
+Enfin, du côté insolite, l'Associated Press et la BBC rapportent qu'une femme condamnée pour meurtre a échangé ses vêtements avec sa fille pour tenter de s'évader d'une prison près de Bruxelles, où elle purgeait une peine de trente ans pour le meurtre de son ex-mari en deux mille dix-neuf.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+Au Canada, des élections partielles fédérales se sont tenues hier dans six circonscriptions à travers le pays. Selon Radio-Canada, trois d'entre elles se trouvaient au Québec, soit Laurier-Sainte-Marie, Rosemont-La Petite-Patrie et Saint-Hyacinthe-Bagot-Acton. Les trois autres étaient Brantford-Brant-Sud et Scarborough-Nord en Ontario, ainsi que Yorkton-Melville en Saskatchewan.
+
+Les relations entre Québec et Ottawa restent tendues. Selon La Presse, le premier ministre Paul St-Pierre Plamondon cherche maintenant à bâtir un front commun avec les autres provinces pour contester le projet de loi C-trente-neuf, qu'il estime présenté par Mark Carney et qui aurait, selon lui, l'effet d'un bulldozer. Cette sortie survient après une nouvelle guerre de mots entre les deux hommes.
+
+Toujours sur le thème des tensions interprovinciales, CBC rapporte que Paul St-Pierre Plamondon s'est engagé à défendre sa province après que le premier ministre du Manitoba, Wab Kinew, a refusé de retirer ses propos qualifiant de racisme législatif la loi québécoise interdisant à certains employés de l'État de porter des signes religieux au travail.
+
+Dans le dossier SAAQclic, Radio-Canada rapporte que les oppositions à Québec pressent le gouvernement de moderniser la loi sur le lobbyisme. Le commissaire au lobbyisme affirme avoir déposé un projet de loi clés en main aux élus.
+
+En matière environnementale, La Presse rapporte que la Ville de Montréal a mis en demeure l'entreprise American Iron and Metal, qui a redémarré ses usines de déchiquetage malgré une interdiction municipale. L'entreprise invoque la crainte que des résidus contaminés accumulés sur son site ne s'enflamment. La Ville exige l'arrêt immédiat des opérations et un plan de traitement des résidus dans un délai de vingt-quatre heures.
+
+Dans un autre dossier troublant, La Presse rapporte que des organismes communautaires pressent le gouvernement du Québec de réévaluer son soutien financier au refuge La Sortie, après une enquête du journal révélant des actes de prosélytisme dans ce centre d'hébergement pour femmes vulnérables, lié à l'église évangélique Catch the Fire de Pierrefonds.
+
+Du côté judiciaire, La Presse rapporte qu'une juge a vivement critiqué un haut gradé du Service de police de la Ville de Montréal pour son comportement jugé inacceptable lors d'une arrestation, sans toutefois ordonner l'arrêt des procédures dans ce dossier de trafic de cocaïne. Le Devoir rapporte par ailleurs l'ouverture d'un mégaprocès à Montréal visant des coaccusés liés au clan Rizzuto, où la Couronne évoque une guerre entre clans rivaux de la mafia et des primes pouvant atteindre cent mille dollars sur certaines têtes.
+
+Du côté fédéral toujours, Radio-Canada rapporte que Parcs Canada recevra quarante millions de dollars de plus pour conserver ses gardes de parc, une annonce qui survient alors que l'organisme prévoyait par ailleurs réduire ses effectifs de cinq cents postes.
+
+Enfin, un mot sur une controverse qui a fait sourciller au Québec : Le Devoir rapporte que l'astronaute Chris Hadfield a tenu à réfuter publiquement les propos de l'attaquant des Blues de Saint-Louis Dylan Holloway, qui a affirmé ne pas croire que les astronautes ont marché sur la Lune.
+  </chapitre>
+
+  <chapitre titre="Tech">
+Du côté de la tech, Ars Technica rapporte une affaire troublante dans l'État américain de l'Arkansas : des fichiers récupérés révèlent des années de trafic d'influence dans l'examen du barreau de l'État. Selon le média, une enquête a établi qu'au moins huit sessions de cet examen ont été manipulées entre deux mille vingt et deux mille vingt-cinq, certains candidats voyant des points retirés ou ajoutés, et dans un cas, le candidat ayant obtenu le meilleur score a vu sa note abaissée au point de perdre cette première place.
+
+En santé, Ars Technica rapporte que le médicament expérimental contre l'obésité retatrutide, développé par le géant pharmaceutique Eli Lilly, a surpassé son propre médicament concurrent, le tirzepatide, lors d'un essai clinique de phase trois. Selon Lilly, les participants obèses ont perdu en moyenne vingt-neuf pour cent de leur poids corporel après quatre-vingts semaines de traitement, contre vingt-trois virgule cinq pour cent pour le médicament déjà commercialisé.
+
+Dans le domaine spatial, CBC et The Verge rapportent que le télescope spatial Nancy Grace Roman de la NASA a dévoilé ses premières images, un peu plus de trois mois après son lancement en orbite. Parmi les images publiées figurent une vue à dix gigapixels du centre de la Voie lactée et un premier portrait panoramique à haute résolution de la galaxie Fornax A.
+
+En Californie, Ars Technica rapporte que le régulateur des télécommunications de l'État a ordonné aux fournisseurs de services sans fil de publier des cartes précises de la force de leur signal, incluant la couverture à l'intérieur des bâtiments et des véhicules. Les grands transporteurs AT&T, Verizon et T-Mobile, de même que le lobby CTIA, s'opposent à cette mesure, qui doit entrer en vigueur en janvier deux mille vingt-huit.
+
+Enfin, The Verge rapporte que les acheteurs de la console portable de jeu Predator Atlas huit d'Acer, qui devait coûter mille trois cents dollars chez Best Buy, doivent maintenant composer avec une hausse de prix. Selon un porte-parole de l'entreprise, le premier lot destiné à Best Buy s'est écoulé plus rapidement que prévu, et le nouvel inventaire se vend désormais à mille quatre cent quarante-neuf dollars.
+  </chapitre>
+
+  <chapitre titre="Sport">
+Rapidement en sport. Selon Sportsnet, l'espoir des Canucks de Vancouver Braeden Cootes a vécu tout un lundi : il a été rappelé dans la Ligue nationale de hockey et nommé au sein de l'équipe canadienne junior. Toujours selon Sportsnet, les dépisteurs semblent impressionnés par le défenseur du Canadien de Montréal David Reinbacher, malgré la possibilité qu'il soit renvoyé dans les ligues mineures.
+
+Du côté des transactions, Global News rapporte que les Jets de Winnipeg ont placé le nouvel arrivant Ilya Lyubushkin au ballottage pour mettre fin à son contrat, à peine une semaine après l'avoir acquis.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du huit décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
