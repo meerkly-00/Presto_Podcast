@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "kind": "poll",
+  "text": "Ce matin → Six élections partielles au Canada. Nouveauté : le NPD conserve Rosemont–La Petite-Patrie avec Pierre Céré, l'ancienne circonscription d'Alexandre Boulerice.\n\nSelon toi, les résultats des élections partielles reflètent surtout quoi ?",
+  "poll": {
+    "options": [
+      "L'appui aux",
+      "Le rejet des",
+      "Le manque d'intérêt pour",
+      "Des enjeux locaux"
+    ],
+    "duration_minutes": 1440
+  }
+}
