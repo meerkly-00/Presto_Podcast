@@ -1,54 +1,50 @@
 {
-  "generated_at": "2026-12-08T02:47:35.902619+00:00",
+  "generated_at": "2026-12-08T23:55:07.757279+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Élections partielles fédérales canadiennes",
-      "fait": "Six élections partielles ont lieu au Canada : trois circonscriptions au Québec (Laurier–Sainte-Marie, Rosemont–La Petite-Patrie, Saint-Hyacinthe–Bagot–Acton), deux en Ontario (Brantford–Brant-Sud, Scarborough-Nord) et une en Saskatchewan (Yorkton–Melville). Selon Radio-Canada et La Presse, le scrutin se déroule le 8 décembre 2026."
+      "sujet": "Négociations MLB et syndicat",
+      "fait": "La Major League Baseball et son syndicat de joueurs reprennent les négociations jeudi pour la première fois depuis le lock-out imposé par les propriétaires la semaine précédente, marquant la 10e interruption de travail du sport. Selon CBC World."
     },
     {
-      "sujet": "Télescope spatial Nancy Grace Roman",
-      "fait": "La NASA a publié les sept premières images du télescope Nancy Grace Roman, lancé en août 2026. D'après Ars Technica, le télescope devrait atteindre son point d'observation final au point de Lagrange Terre-Soleil L2 en début janvier et commencer ses opérations scientifiques régulières."
+      "sujet": "Santé mentale des jeunes au Québec",
+      "fait": "Le Parti libéral du Québec demande la création d'une Commission spéciale sur la santé mentale des jeunes, envisageant d'ouvrir le débat sur l'âge du consentement aux soins fixé à 14 ans, sans nécessairement le modifier. Selon La Presse."
     },
     {
-      "sujet": "Montréal coupes budgétaires programmées",
-      "fait": "L'administration Soraya Martinez Ferrada avertit que des coupes de programmes « extrêmement intenses » sont prévues en 2027, selon La Presse. Cette annonce intervient après une hausse des taxes foncières pour 2027."
+      "sujet": "Panne Bell et Telus",
+      "fait": "Les services de Bell et Telus sont en cours de rétablissement après une panne. Selon Les Affaires."
     },
     {
-      "sujet": "Parcs Canada financement supplémentaire",
-      "fait": "Le gouvernement fédéral octroyera 40 millions de dollars supplémentaires à Parcs Canada pour conserver ses gardes de parcs, selon Radio-Canada. Cette annonce intervient après que Parcs Canada a annoncé son intention de réduire ses effectifs de 500 postes."
+      "sujet": "Lululemon abandonne les chaussures",
+      "fait": "Lululemon réduit sa prévision de revenus annuels et prévoit de sortir du secteur des chaussures en raison d'une demande faible pour ses leggings de base. L'entreprise ne prévoit pas de retour à la croissance avant après l'exercice 2027. Selon Global News et Reuters Business."
     },
     {
-      "sujet": "Nvidia audition parlementaire américaine",
-      "fait": "Le président-directeur général de Nvidia, Jensen Huang, comparaîtra jeudi devant une commission du Congrès américain, selon Les Affaires. L'avocat général de Nvidia, Tim Teter, a témoigné que l'entreprise informatique Megaspeed n'a levé aucun signal d'alarme lors de son examen, selon Al Jazeera."
+      "sujet": "Pluriparenté devant la Cour d'appel",
+      "fait": "La Cour d'appel du Québec entend un débat sur le nombre de parents qu'un enfant peut avoir légalement. Le Québec s'oppose au concept de pluriparenté et souhaite reconnaître deux parents légaux, pas plus. Selon Radio-Canada."
     },
     {
-      "sujet": "Médicament anti-obésité retatrutide",
-      "fait": "Le médicament retatrutide d'Eli Lilly a surpassé la tirzepatide en essai comparatif direct. Selon Ars Technica, les patients ayant pris la retatrutide ont perdu en moyenne 29 % de leur poids corporel (77 livres) sur 80 semaines, comparativement à 23,5 % pour la tirzepatide."
+      "sujet": "C-39 et clause dérogatoire",
+      "fait": "Paul St-Pierre Plamondon échoue à convaincre ses homologues des provinces de faire front commun pour contester le projet de loi C-39 et pour protéger le recours à la clause dérogatoire. Selon La Presse."
     },
     {
-      "sujet": "Scanner d'examen du barreau falsifié en Arkansas",
-      "fait": "Une enquête en Arkansas révèle que au moins huit administrations de l'examen du barreau ont été manipulées entre 2020 et 2025, selon Ars Technica. Des points ont été atterrés ou donnés à certains candidats, et des formulaires Scantron ont été altérés, ce qui a permis à des candidats non qualifiés de réussir."
+      "sujet": "Microsoft revient sur migration Outlook",
+      "fait": "Microsoft a annulé sa décision de migration forcée des utilisateurs vers le nouvel Outlook en 2027. Les utilisateurs peuvent continuer à utiliser l'Outlook classique, et les administrateurs IT peuvent choisir de migrer leurs utilisateurs, ceux-ci pouvant refuser. Selon Ars Technica."
     },
     {
-      "sujet": "Californie cartes couverture réseau cellulaire",
-      "fait": "La Commission californienne des services publics (CPUC) a ordonné aux fournisseurs de services sans fil de publier des cartes détaillées de la force du signal, selon Ars Technica. La règle entrera en vigueur en janvier 2028 et doit montrer où les clients peuvent attendre un service fiable à l'intérieur, dans les véhicules et à l'extérieur."
+      "sujet": "Anthropic bloque Claude sur cryptographie",
+      "fait": "Anthropic a mis à jour sa politique d'utilisation pour empêcher Claude de développer de nouvelles méthodes pour casser la cryptographie, suite aux avancées récentes montrant que ses modèles IA trouvaient des failles. Les protections s'appliquent à Claude Opus 5.5, Fable 5.2 et Mythos 5.2. Selon The Verge."
     },
     {
-      "sujet": "Lego pièces imprimées en 3D",
-      "fait": "Lego commence à produire des briques contenant de petits mécanismes fonctionnels imprimés en 3D avec fusion laser. D'après The Verge, la nouvelle tour d'horloge Lego à 250 dollars contient un engrenage fonctionnelle qui tourne à des vitesses différentes quand on tourne un cadran."
+      "sujet": "Dollar canadien en baisse trimestrielle",
+      "fait": "Le dollar canadien se dirige vers la plus longue série de pertes trimestrielles depuis 1992. Selon Bloomberg."
     },
     {
-      "sujet": "Outbreak de mpox à Toronto",
-      "fait": "L'agence de santé publique de Toronto a déclaré une épidémie de mpox et exhorte la vaccination, selon Reuters. L'annonce intervient le 7 décembre 2026."
+      "sujet": "Président UCP démissionne en protestation",
+      "fait": "Rob Smith, président du Parti conservateur unie (UCP) de l'Alberta, démissionne en protestation après que Danielle Smith ait déclaré « l'unité » lors de la convention du parti, suite aux élections du conseil où l'ardoise « Team Unity » a remporté tous les sièges. Selon CBC."
     },
     {
-      "sujet": "Augmentation prix manette Acer Predator Atlas",
-      "fait": "Le premier envoi du Acer Predator Atlas 8 destiné à Best Buy s'est vendu au prix de 1 299 $, mais le nouvel inventaire est au prix de 1 449 $, selon The Verge. Cela représente une augmentation de 150 $ pour la majorité des acheteurs."
-    },
-    {
-      "sujet": "Agence cyber Canada avertit Thomson Reuters",
-      "fait": "L'agence canadienne de cybersécurité a averti Thomson Reuters en 2024 d'une possible cyberattaque par la Chine, selon Reuters. Cette information a été révélée le 7 décembre 2026."
+      "sujet": "Skydance envisage concurrence YouTube",
+      "fait": "Le co-PDG de Skydance, Ynon Kreiz, affirme que l'entreprise fusionnée (incluant les films, séries et chaînes TV de Paramount et Warner Bros.) se classe au deuxième rang après YouTube en termes de portée d'audience et pourrait rivaliser avec YouTube. Selon The Verge."
     }
   ]
 }
