@@ -1,0 +1,91 @@
+```xml
+<script>
+  <intro>Bonjour, on est le jeudi dix décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : la crise politique en Israël à l'approche d'un vote de confiance décisif, la Réserve fédérale américaine et la Banque du Canada qui relèvent toutes deux leurs taux, les tensions commerciales entre Ottawa et Washington, et un survol de l'actualité québécoise et de la tech.</chapitre>
+
+  <chapitre titre="International">
+    On commence par Israël, où un vote de confiance crucial doit avoir lieu aujourd'hui au parlement. Selon CBC, un gouvernement minoritaire proposé par l'ancien chef militaire Gadi Eisenkot fait face à des menaces de la part du premier ministre sortant, Benjamin Netanyahou. Des ententes de dernière minute rendent l'adoption du vote probable, mais soulignent aussi la fragilité potentielle d'une coalition déjà étirée entre des lignes idéologiques très différentes, selon le média.
+
+    La BBC rapporte que Gadi Eisenkot a élargi sa coalition à la veille du vote, avec une entente conclue avec un parti ultra-orthodoxe. Le chef de l'opposition a besoin d'une majorité simple pour succéder à Benjamin Netanyahou. Le Devoir précise que ce dernier refuse de jeter l'éponge et a exhorté ses partisans à manifester devant le parlement.
+
+    Du côté de l'Iran, Al Jazeera rapporte que le secrétaire d'État américain Marco Rubio affirme que la pression économique contre Téhéran va se poursuivre pour ce qu'il qualifie d'avenir prévisible. La BBC rapporte par ailleurs que l'Iran fait face à des fermetures publiques en raison d'une éclosion de grippe et de pénuries de gaz. Les dirigeants iraniens ont averti la population que l'hiver sera plus difficile en raison des attaques américaines contre les infrastructures gazières du pays, selon le média.
+
+    Toujours au Moyen-Orient, Reuters rapporte qu'un trafiquant de pétrole iranien visé par des sanctions, autrefois condamné à mort, est maintenant de retour en affaires à Londres.
+
+    En Ukraine, la BBC rapporte que Marco Rubio a qualifié le président ukrainien Volodymyr Zelensky d'ingrat, après que ce dernier a accusé l'administration Trump de ne pas vouloir que l'Ukraine gagne sa guerre contre la Russie.
+
+    Ailleurs, CBC rapporte que le directeur du FBI, Kash Patel, s'est rendu en Russie au cours des derniers jours. Le procureur général américain Todd Blanche a décrit cette visite comme des discussions avec ses homologues des forces de l'ordre russes, sans en dire davantage sur les motifs exacts.
+
+    En Colombie, Reuters rapporte que le président du pays affirme avoir été la cible d'une attaque qui a fait un mort.
+
+    En République démocratique du Congo, Al Jazeera rapporte que des experts des Nations unies ont documenté l'implication de contractants militaires étrangers dans des opérations aux côtés des forces congolaises dans l'est du pays.
+
+    Enfin, Al Jazeera rapporte que le premier ministre canadien Mark Carney évitera un rassemblement à Toronto en l'honneur du premier ministre indien Narendra Modi. Cette visite marque un réchauffement des relations entre les deux pays en vue d'un nouvel accord commercial, alors que plusieurs membres de la communauté sikhe du Canada s'y opposent, selon le média.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où la Réserve fédérale américaine a confirmé la hausse de taux attendue. Selon Reuters, la Fed a relevé ses taux d'intérêt et signale que d'autres hausses pourraient suivre. Kevin Warsh, le président de la banque centrale américaine, affirme que l'inflation demeure trop élevée. Selon la BBC, cette décision survient après que le président américain Donald Trump a qualifié les taux d'intérêt élevés d'une politique qu'il juge, je le cite, "very unfair". Fin de citation. Il a soutenu que des taux plus bas aideraient le gouvernement à rembourser sa dette.
+
+    Selon Bloomberg, Donald Trump accuse la Fed de tenter de, je le cite, "kill" l'économie américaine avec cette hausse de taux. Fin de citation. Toujours selon le Financial Times, une conseillère de Donald Trump, Natalie Harp, aurait envoyé des courriels à des responsables de la Fed pour exiger une baisse de taux.
+
+    En réaction, Bloomberg rapporte que les contrats à terme sur actions américaines sont en hausse après cette décision, portées notamment par les gains de Nvidia.
+
+    Au Canada, Reuters rapporte que la Banque du Canada a elle aussi relevé ses taux, précisant qu'elle est bien placée pour gérer les risques. Selon BNN Bloomberg, les propriétaires avec hypothèque à taux variable vont ressentir la pression de cette deuxième hausse de la banque centrale. Les Affaires rapporte que la Banque Laurentienne du Canada a augmenté son taux préférentiel en conséquence. Au Journal de Montréal, l'animateur Stéphan Bureau commente la situation économique en affirmant, je le cite, "On a été accros à notre dope". Fin de citation.
+
+    Du côté des résultats d'entreprises, Reuters rapporte que les investisseurs de Lululemon se préparent à un redressement prolongé malgré la feuille de route de la nouvelle direction. Selon BNN Bloomberg, le nouveau chef de la direction de l'entreprise affirme qu'il reste du vrai travail à faire, alors que la marque abandonne sa division de chaussures et que ses profits ont reculé.
+
+    En matière bancaire, BNN Bloomberg rapporte que la CIBC prévoit un rendement des capitaux propres plus élevé et s'attend à des économies en misant sur un modèle d'affaires axé sur les conseils financiers. Bloomberg rapporte par ailleurs que JPMorgan a mis sur pied un laboratoire d'intelligence artificielle pour entraîner ce que la banque appelle des modèles fondamentaux destinés aux marchés financiers.
+
+    Sur le commerce international, Radio-Canada rapporte qu'il ne faut pas s'attendre à une entente commerciale entre le Canada et les États-Unis avant deux mille vingt-sept, selon Marco Rubio. Ottawa tente de persuader Washington de lever ou de réduire les droits de douane dans différents secteurs, précise le média.
+
+    Toujours sur ce dossier, CBC rapporte que l'administration Trump a notifié l'Organisation mondiale du commerce de son intention de bloquer les entreprises canadiennes de la vente de biens et services au gouvernement américain. Il s'agit d'une étape formelle vers cet objectif, confirme le média.
+
+    Enfin, The Economist se penche sur la question des métaux stratégiques, soulevant la possibilité que des entreprises russes visées par des sanctions continuent d'acheminer un alliage essentiel vers les États-Unis, la Chine n'étant peut-être pas la seule source à risque pour ces matériaux.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise">
+    Du côté du Québec, le débat sur l'immigration continue de faire des vagues. Selon La Presse, le lieutenant politique de Mark Carney au Québec et ministre des Travaux publics, Joël Lightbound, affirme qu'il faut de toute urgence dépolitiser ce débat, en invoquant l'avenir de la nation québécoise.
+
+    Sur la gouvernance municipale, Le Devoir rapporte que la Chambre de commerce du Montréal métropolitain demande une réforme de la gouvernance de la métropole, qu'elle juge d'une lourdeur sans commune mesure, et souhaite mettre fin à ce qu'elle appelle une culture de l'immobilisme.
+
+    En foresterie, La Presse rapporte que la quantité de bois accordée aux industriels forestiers en territoire public diminuera du quart pour la période allant de deux mille vingt-huit à deux mille trente-trois. Cette baisse a été annoncée par le Forestier en chef du Québec, qui précise qu'elle ne se traduira pas forcément par une diminution des volumes récoltés.
+
+    En environnement, Radio-Canada rapporte que la présidente-directrice générale de Recyc-Québec, Emmanuelle Géhin, a été limogée à la suite des ratés du programme Consignaction. Martin Létourneau la remplacera dès aujourd'hui à la tête de l'organisation.
+
+    Toujours selon Radio-Canada, des élèves autistes de l'École de l'Étincelle devront composer encore cinq ans avec un bâtiment que le média qualifie du plus vétuste du Québec, un édifice infesté par la vermine.
+
+    Sur le plan militaire, La Presse rapporte qu'un spécialiste canadien du contre-espionnage a plaidé coupable en cour martiale à Ottawa, à une série d'accusations liées au partage illégal de renseignements avec une entité étrangère liée aux services de renseignement ukrainiens.
+
+    En matière de logement, Le Devoir rapporte que Québec solidaire presse le gouvernement d'imposer une trêve hivernale sur toutes les formes d'expulsions de locataires, craignant qu'une trêve mal encadrée normalise les non-paiements de loyer.
+
+    Un fait divers à signaler : le Journal de Montréal rapporte qu'un sexagénaire a perdu la vie dans une violente collision avec une remorqueuse sur l'autoroote quinze.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, OpenAI a dévoilé de nouvelles mesures de sécurité. Selon The Verge, l'entreprise a détaillé de nouvelles interventions dans ChatGPT pour agir dans les conversations qui montrent, je le cite, "persistent and concerning interest in violence". Fin de citation. Ces mesures incluent des avertissements automatiques, la fin de certaines conversations et la suspension temporaire de comptes. Selon l'entreprise, les comptes avec ces protections activées ont envoyé quarante-trois pour cent moins de messages jugés à risque de nuire à autrui lors des essais.
+
+    The Verge précise que cette annonce survient au lendemain de rapports faisant état de documents judiciaires mis à jour dans les poursuites contre OpenAI concernant la fusillade de masse de Tumbler Ridge au Canada, qui a fait huit morts et au moins vingt-cinq blessés. Les familles des victimes accusent l'entreprise de ne pas avoir signalé le tireur soupçonné.
+
+    Justement sur ce dossier, CBC rapporte que les armes à feu utilisées lors de cette fusillade de masse avaient été achetées légalement. Cette information a été rendue publique après la levée d'une ordonnance de non-publication, obtenue à la suite d'une demande menée par les médias. Global News ajoute que de nouveaux détails émergent sur la saisie d'armes à feu chez la mère du tireur en deux mille vingt-trois, des armes qui avaient été saisies dans le cadre d'une enquête non criminelle avant d'être retournées à la famille.
+
+    Sur un tout autre registre, The Verge rapporte que le studio de jeu vidéo House House a retiré son jeu Untitled Goose Game du magasin Xbox, en lien avec le mouvement de boycott, désinvestissement et sanctions mené par des Palestiniens. Selon un porte-parole du studio cité par le média, Xbox a été désigné cible prioritaire par ce mouvement en avril deux mille vingt-cinq, en raison des liens de Microsoft avec Israël et l'armée israélienne.
+
+    En santé publique, Ars Technica rapporte que l'Académie américaine de pédiatrie recommande désormais qu'un plus grand nombre de nourrissons reçoivent une dose précoce et supplémentaire du vaccin contre la rougeole, alors que la maladie se propage aux États-Unis dans un contexte de sous-vaccination.
+
+    Du côté spatial, Ars Technica rapporte que la sonde Mars Odyssey de la NASA a épuisé son carburant cette semaine, mettant fin à une mission de vingt-cinq ans qui a établi un record de longévité pour un engin spatial. Selon Tiffany Morgan, responsable du programme d'exploration de Mars à la NASA, citée par le média, je le cite : "It has lasted over 25 years." Fin de citation. La sonde avait initialement été conçue pour durer deux ans et demi seulement.
+
+    Enfin, Ars Technica rapporte que Microsoft a enfin corrigé des années de plaintes concernant la fonction de recherche de Windows onze, avec une mise à jour qui rend permanents des changements testés depuis novembre.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Selon Sportsnet, la performance de cinquante-quatre points de Scottie Barnes des Raptors de Toronto se classe désormais parmi les dix meilleures de l'histoire de la franchise. Toujours selon Sportsnet, les Sénateurs d'Ottawa continuent leur remontée spectaculaire, que le média qualifie d'histoire presque invraisemblable.
+
+    En soccer, Al Jazeera rapporte que le Porto a créé la surprise en Ligue des champions, battant Liverpool deux à un à Anfield grâce à des buts de Pepe et Borja Sainz, après que Florian Wirtz eut donné l'avance aux Reds.
+
+    En football canadien, Global News rapporte que le directeur général des Blue Bombers de Winnipeg, Kyle Walters, confirme que l'organisation fait face à ce qu'il qualifie lui-même de décision majeure concernant l'avenir du quart-arrière Zach Collaros, joueur autonome à la fin de son contrat.
+
+    En arts martiaux mixtes, Sportsnet rapporte que le champion multidivision Alex Pereira arrive à un tournant de sa carrière à l'occasion de l'UFC trois cent trente-cinq, où il affrontera Sergei Pavlovich dans un combat principal sans titre en jeu, lui qui était l'une des plus grandes vedettes de l'organisation il y a à peine quatorze mois.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du jeudi dix décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
