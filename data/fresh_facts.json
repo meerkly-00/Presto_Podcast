@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-08T23:55:07.757279+00:00",
+  "generated_at": "2026-12-10T03:56:32.032401+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Négociations MLB et syndicat",
-      "fait": "La Major League Baseball et son syndicat de joueurs reprennent les négociations jeudi pour la première fois depuis le lock-out imposé par les propriétaires la semaine précédente, marquant la 10e interruption de travail du sport. Selon CBC World."
+      "sujet": "Frappes aériennes en Arabie saoudite",
+      "fait": "Les forces gouvernementales ont mené 133 frappes aériennes contre les Houthis à Sanaa en 24 heures, selon Al Jazeera."
     },
     {
-      "sujet": "Santé mentale des jeunes au Québec",
-      "fait": "Le Parti libéral du Québec demande la création d'une Commission spéciale sur la santé mentale des jeunes, envisageant d'ouvrir le débat sur l'âge du consentement aux soins fixé à 14 ans, sans nécessairement le modifier. Selon La Presse."
+      "sujet": "Réduction de salaire chez Nvidia",
+      "fait": "Jensen Huang, PDG de Nvidia, réduit son salaire à 1 dollar par an et perd 189 millions de dollars en actions non acquises, selon Reuters et Al Jazeera."
     },
     {
-      "sujet": "Panne Bell et Telus",
-      "fait": "Les services de Bell et Telus sont en cours de rétablissement après une panne. Selon Les Affaires."
+      "sujet": "Augmentation des taux directeurs",
+      "fait": "La Banque du Canada relève son taux directeur de 0,25 point de pourcentage à 2,75 %, sa deuxième hausse consécutive, selon Global News."
     },
     {
-      "sujet": "Lululemon abandonne les chaussures",
-      "fait": "Lululemon réduit sa prévision de revenus annuels et prévoit de sortir du secteur des chaussures en raison d'une demande faible pour ses leggings de base. L'entreprise ne prévoit pas de retour à la croissance avant après l'exercice 2027. Selon Global News et Reuters Business."
+      "sujet": "Suspension des travaux parlementaires",
+      "fait": "La Chambre des communes suspend ses travaux pour les vacances d'hiver après une session d'automne complète, selon La Presse."
     },
     {
-      "sujet": "Pluriparenté devant la Cour d'appel",
-      "fait": "La Cour d'appel du Québec entend un débat sur le nombre de parents qu'un enfant peut avoir légalement. Le Québec s'oppose au concept de pluriparenté et souhaite reconnaître deux parents légaux, pas plus. Selon Radio-Canada."
+      "sujet": "Interdiction d'un jeu vidéo en Irak",
+      "fait": "L'Irak interdit Grand Theft Auto VI, les détaillants encourrant des amendes jusqu'à 20 000 dollars, selon Al Jazeera."
     },
     {
-      "sujet": "C-39 et clause dérogatoire",
-      "fait": "Paul St-Pierre Plamondon échoue à convaincre ses homologues des provinces de faire front commun pour contester le projet de loi C-39 et pour protéger le recours à la clause dérogatoire. Selon La Presse."
+      "sujet": "Conformité d'exportation chez Nvidia",
+      "fait": "Nvidia signale qu'elle pourrait devoir payer des amendes substantielles liées à des livraisons vers Taïwan suite à un examen de conformité, selon Associated Press."
     },
     {
-      "sujet": "Microsoft revient sur migration Outlook",
-      "fait": "Microsoft a annulé sa décision de migration forcée des utilisateurs vers le nouvel Outlook en 2027. Les utilisateurs peuvent continuer à utiliser l'Outlook classique, et les administrateurs IT peuvent choisir de migrer leurs utilisateurs, ceux-ci pouvant refuser. Selon Ars Technica."
+      "sujet": "Augmentation des taux à Hong Kong",
+      "fait": "Hong Kong relève son taux d'intérêt en suivant la décision de la Réserve fédérale américaine, selon Bloomberg."
     },
     {
-      "sujet": "Anthropic bloque Claude sur cryptographie",
-      "fait": "Anthropic a mis à jour sa politique d'utilisation pour empêcher Claude de développer de nouvelles méthodes pour casser la cryptographie, suite aux avancées récentes montrant que ses modèles IA trouvaient des failles. Les protections s'appliquent à Claude Opus 5.5, Fable 5.2 et Mythos 5.2. Selon The Verge."
+      "sujet": "Cyberattaques sur systèmes de chômage",
+      "fait": "Au moins 17 États américains ont subi des cyberattaques IA visant leurs systèmes de chômage, 7 d'entre eux ayant mis leurs portails hors ligne, selon Associated Press."
     },
     {
-      "sujet": "Dollar canadien en baisse trimestrielle",
-      "fait": "Le dollar canadien se dirige vers la plus longue série de pertes trimestrielles depuis 1992. Selon Bloomberg."
+      "sujet": "Fin de mission Mars Odyssey",
+      "fait": "L'orbiteur Mars Odyssey de la NASA a épuisé son carburant après 25 ans de mission, dépassant largement sa durée prévue de 2,5 ans, selon Ars Technica."
     },
     {
-      "sujet": "Président UCP démissionne en protestation",
-      "fait": "Rob Smith, président du Parti conservateur unie (UCP) de l'Alberta, démissionne en protestation après que Danielle Smith ait déclaré « l'unité » lors de la convention du parti, suite aux élections du conseil où l'ardoise « Team Unity » a remporté tous les sièges. Selon CBC."
+      "sujet": "Négociations commerciales Canada-États-Unis",
+      "fait": "Le secrétaire d'État américain déclare ne pas s'attendre à un accord commercial avec le Canada avant 2027, selon Radio-Canada."
     },
     {
-      "sujet": "Skydance envisage concurrence YouTube",
-      "fait": "Le co-PDG de Skydance, Ynon Kreiz, affirme que l'entreprise fusionnée (incluant les films, séries et chaînes TV de Paramount et Warner Bros.) se classe au deuxième rang après YouTube en termes de portée d'audience et pourrait rivaliser avec YouTube. Selon The Verge."
+      "sujet": "Visite du directeur du FBI en Russie",
+      "fait": "Kash Patel, directeur du FBI, a effectué une visite non annoncée en Russie pour des discussions avec ses homologues en application de la loi, selon CBC."
     }
   ]
 }
