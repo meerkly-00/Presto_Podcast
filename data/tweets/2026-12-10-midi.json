@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "kind": "poll",
+  "text": "Ce matin → La Banque du Canada a relevé ses taux à 2,75 %.\n\nSelon toi, comment les hausses de taux devraient-elles être gérées?",
+  "poll": {
+    "options": [
+      "Priorité à contrôler",
+      "Priorité à réduire la",
+      "Équilibre entre les deux",
+      "Laisser les banques"
+    ],
+    "duration_minutes": 1440
+  }
+}
