@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-11",
+  "kind": "poll",
+  "text": "Ce matin → Les marchés asiatiques ont chuté jeudi suite aux craintes de financement de l'IA.\n\nLes fluctuations des marchés liées à l'IA doivent-elles influencer les décisions de financement des gouvernements?",
+  "poll": {
+    "options": [
+      "Oui, ajuster les",
+      "Non, maintenir le cap",
+      "Davantage d'études avant",
+      "Réduire le financement"
+    ],
+    "duration_minutes": 1440
+  }
+}
