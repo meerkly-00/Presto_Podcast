@@ -1,0 +1,83 @@
+```xml
+<script>
+  <intro>Bonjour, on est le vendredi onze décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : le changement de pouvoir en Israël, les marchés secoués par les craintes autour de l'intelligence artificielle, l'entente possible pour sauver l'usine Stellantis à Brampton, et un survol de l'actualité québécoise et de la tech.</intro>
+
+  <chapitre titre="International">
+    On commence par Israël, où la transition de pouvoir annoncée hier est maintenant confirmée. Selon l'Agence France-Presse, rapportée par Radio-Canada, Gadi Eisenkot est devenu le nouveau premier ministre d'Israël jeudi, mettant fin au long règne de Benyamin Nétanyahou. L'ex-chef d'état-major, âgé de soixante-six ans, devient le quinzième premier ministre du pays après avoir obtenu la confiance du Parlement pour sa coalition minoritaire, qui rassemble des partis allant de la gauche à la droite nationaliste, en passant par des ultraorthodoxes.
+
+    Nétanyahou, soixante-dix-sept ans, dirigeait le pays depuis mille neuf cent quatre-vingt-seize par intermittence, un record en Israël. Selon Radio-Canada, Eisenkot a reçu la confiance de la Knesset par cinquante-huit voix contre cinquante, grâce à l'appui de huit députés du parti arabe israélien Raam. Lors de son discours au Parlement, où il a été chahuté par des députés du camp de Nétanyahou, le nouveau premier ministre a dit, je le cite : "Israël a besoin d'un nouveau gouvernement pour ouvrir un nouveau chapitre dans son histoire." Fin de citation.
+
+    Selon la BBC, Eisenkot a mené la coalition la plus diversifiée de l'histoire du pays et a promis de changer la trajectoire du pays. Al Jazeera se penche maintenant sur ce que ce changement pourrait signifier pour les Palestiniens, une question que plusieurs observateurs posent alors que la guerre à Gaza continue de peser sur l'image internationale d'Israël. CBC rapporte d'ailleurs qu'à Gaza, un père de famille et ses quatre enfants ont survécu à l'effondrement d'un immeuble cette semaine, pendant que d'autres résidents n'ont pas eu cette chance.
+
+    Ailleurs au Moyen-Orient, Al Jazeera rapporte qu'un homme reconnu coupable d'avoir agressé l'écrivain Salman Rushdie a écopé de dix années supplémentaires de prison pour avoir agi au nom du Hezbollah, une organisation désignée comme terroriste par les États-Unis.
+
+    Du côté des États-Unis, la colère continue de monter au Congrès. Selon l'Associated Press, les excuses du chef de la direction de Nvidia, Jensen Huang, n'ont pas suffi à calmer l'ire des élus sur la colline du Capitole. Al Jazeera précise que des législateurs américains ont vivement critiqué Huang après une audience à huis clos de près de trois heures devant un comité.
+
+    Toujours aux États-Unis, CBC rapporte que des sénateurs, autant républicains que démocrates, ont vivement critiqué jeudi la posture plus musclée de l'administration américaine envers le Canada sur les questions militaires. Et selon CBC, un piratage survenu cet automne dans le portail de recrutement du FBI a compromis les renseignements personnels d'au moins cent mille personnes, incluant du personnel de la Maison-Blanche, des juges fédéraux et du personnel du Congrès. Un élu démocrate qualifie l'incident de négligence extrême et réclame que le directeur du FBI, Kash Patel, témoigne devant le Congrès.
+
+    Sur le plan diplomatique, Al Jazeera rapporte que les États-Unis et la Corée du Sud ont accepté de reprendre des négociations sur le nucléaire et le combustible pour sous-marins, six mois après le premier round de discussions à Séoul.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où les marchés ont connu une séance mouvementée. Selon Reuters, Wall Street a chuté d'environ trois pour cent, les craintes entourant l'intelligence artificielle ayant ébranlé le secteur technologique, dans un contexte où d'autres hausses de taux sont anticipées. Bloomberg confirme que les actions américaines ont reculé alors que les paris sur les décisions de la Réserve fédérale et les inquiétudes sur l'intelligence artificielle ont perturbé les transactions.
+
+    Selon le Wall Street Journal, cette déroute dans le secteur de l'intelligence artificielle aurait été déclenchée par la pause annoncée dans la construction de centres de données par l'entreprise Nscale. Bloomberg rapporte aussi que les actions asiatiques ont glissé vendredi, les craintes entourant l'intelligence artificielle continuant de faire plonger les titres technologiques.
+
+    Du côté des valeurs refuges, Reuters précise que les obligations ont profité de ce mouvement de prudence des investisseurs. Bloomberg note de son côté que l'or a maintenu son recul, les paris sur une hausse de taux étant alimentés par une inflation américaine tenace. Selon le Financial Times, l'inflation américaine s'est établie à trois virgule sept pour cent, les hausses de prix continuant de se propager dans l'économie.
+
+    Le Wall Street Journal rapporte par ailleurs que la courbe des taux du Trésor américain s'est aplatie, les marchés réagissant à la fois à l'inflation et à la hausse de taux de la Fed confirmée mercredi. Et toujours selon le Financial Times, les actions ont glissé et le dollar américain a grimpé après que la Fed a signalé que d'autres hausses de taux pourraient suivre.
+
+    Au Canada, BNN Bloomberg rapporte que le nouveau modèle de prévision de la Banque du Canada contribue à des hausses de taux plus marquées. Sur le commerce international, le Financial Times rapporte que le président américain Donald Trump affirme que les États-Unis et la Chine prolongeront leur trêve commerciale.
+
+    Du côté des entreprises, Reuters rapporte que la division de motos électriques de Harley-Davidson, LiveWire, a déposé son bilan. Le Financial Times rapporte de son côté que les effectifs de la firme comptable KPMG ont reculé pour la première fois depuis deux mille dix.
+
+    Et selon Global News et CBC, les gouvernements fédéral et ontarien finalisent une entente pour empêcher la vente de l'usine d'assemblage Stellantis à Brampton, en Ontario, et stopper une vente déjà annoncée au fabricant de véhicules blindés Roshel. Une annonce pourrait survenir dès vendredi matin, selon des sources citées par les deux médias.
+
+    Au Québec, Les Affaires rapporte que le gouvernement demande à ses entreprises de couper des postes, et que la réduction sur le prix de l'essence coûtera près d'un milliard de dollars au Trésor québécois. Toujours selon Les Affaires, Québec a annoncé une entente de principe avec la Fédération de la santé et des services sociaux dans le cadre des négociations pour le renouvellement des conventions collectives des services préhospitaliers d'urgence.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, Radio-Canada rapporte que le projet d'usine de Consignaction à Sorel-Tracy, destiné au recyclage du verre, est mis à l'arrêt. Le Parti libéral du Québec et le Parti conservateur réclamaient un recul sur ce projet.
+
+    Toujours au Québec, Le Devoir rapporte que le Parti québécois repousse d'un an l'atteinte de l'équilibre budgétaire et blâme Ottawa pour ce délai. La détaxe des biens usagés et l'abolition du Fonds de développement économique devront attendre, selon le média.
+
+    Du côté de l'immigration, Le Devoir se penche sur les options qui s'offrent à ceux que le média appelle les nouveaux orphelins du Programme de l'expérience québécoise, après l'abandon de la deuxième vague de réouverture du programme.
+
+    À Granby, La Presse rapporte que la mairesse Julie Bourdon se questionne sur l'obligation imposée par Québec d'installer des gicleurs au-dessus de la nouvelle piscine municipale et d'aménager une borne d'incendie privée en face d'une borne publique. Elle pointe un code du bâtiment qu'elle juge trop strict.
+
+    À Ottawa, La Presse rapporte que des membres du Comité sénatorial permanent des peuples autochtones menacent de voter contre le projet de loi C-trente-neuf du premier ministre Mark Carney sur les grands projets, si des amendements ne sont pas apportés pour respecter les droits des peuples autochtones.
+
+    Toujours à Ottawa, Radio-Canada rapporte que le Canada se dit très proche d'un accord commercial avec l'Inde, Ottawa souhaitant faire coïncider cette entente avec la visite du premier ministre indien.
+
+    À Montréal, La Presse rapporte que la Ville n'a finalement pas obtenu d'injonction pour forcer l'arrêt des activités de l'entreprise AIM sur son site, en raison de risques d'incendie au centre de recyclage. L'entreprise devra toutefois réduire quotidiennement de neuf cents tonnes la quantité de résidus combustibles présents sur son terrain.
+
+    En Alberta, CBC rapporte qu'à Coalhurst, deux frères âgés de six et dix ans sont morts jeudi après avoir été happés par un autobus scolaire. Le maire de la municipalité dit que la communauté est bouleversée.
+
+    Et dans la région de Gatineau, le Journal de Montréal rapporte qu'au moins trois cent soixante-dix personnes ont été victimes d'une vague de fraudes impliquant de faux policiers.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, Ars Technica rapporte qu'une vulnérabilité critique dans Windows fait l'objet d'une exploitation massive par des dizaines d'acteurs malveillants distincts, qui tentent, avec succès dans plusieurs cas, de pénétrer l'infrastructure infonuagique d'organisations pour voler leurs identifiants et installer des logiciels malveillants, dont des mineurs de cryptomonnaie. Microsoft a corrigé la faille mardi dans sa mise à jour mensuelle. La vulnérabilité touche le cadriciel ASP.NET de Microsoft IIS, inclus dans pratiquement toutes les versions de Windows, et affiche une sévérité de neuf virgule huit sur dix.
+
+    Toujours selon Ars Technica, le directeur des Instituts nationaux de la santé des États-Unis, Jay Bhattacharya, affirme que l'étude fédérale sur ce qu'on appelle le syndrome de La Havane a été manipulée par certaines parties de la communauté du renseignement américain pour jeter le doute sur les cas et en minimiser la gravité. Dans une entrevue rapportée par Politico, Bhattacharya qualifie cette manipulation d'un des moments les plus sombres de l'histoire de l'institution, et a annoncé une nouvelle enquête menée par des chercheurs externes.
+
+    Ars Technica rapporte aussi que l'entreprise de marchés prédictifs Polymarket poursuit l'État américain de l'Utah, soutenant que l'application de son interdiction du jeu viole les droits à la liberté d'expression garantis par le premier amendement.
+
+    Du côté des produits, Ars Technica rapporte qu'Amazon lancera des appareils mobiles dotés d'intelligence artificielle en deux mille vingt-sept. Selon le vice-président principal des appareils et services de l'entreprise, Panos Panay, cité par le balado Power On de Bloomberg, les capacités agentiques et le raisonnement approfondi déjà intégrés à l'assistant Alexa à la maison doivent maintenant se traduire dans des appareils de poche.
+
+    Au Game Awards, The Verge rapporte que le développeur du studio House House, Jake Strasser, a prononcé le message "Free Palestine" devant la foule après avoir remporté un prix, provoquant vingt-cinq secondes d'applaudissements. Il a ensuite demandé au public, incluant un million six cent mille spectateurs sur YouTube, de boycotter les produits de jeu de Microsoft. Toujours au gala, The Verge rapporte l'annonce de deux nouveaux titres de la franchise BioShock, dont un nouveau jeu intitulé Memento Mori et un remake de l'original prévu pour le début de deux mille vingt-huit.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Selon Sportsnet, les Canadiens de Montréal se sont inclinés quatre à trois en prolongation face aux Ducks d'Anaheim jeudi, Beckett Sennecke ayant inscrit le but gagnant à deux minutes quarante-six de la période supplémentaire.
+
+    À Ottawa, Global News rapporte que les Sénateurs ont prolongé leur série de victoires à quatre matchs consécutifs en battant les Golden Knights de Vegas cinq à deux, Andre Burakovsky ayant inscrit le but gagnant.
+
+    À Winnipeg, Global News rapporte que Kyle Connor a marqué deux fois pour porter son total à vingt-quatre et vingt-cinq buts cette saison, alors que les Jets ont vaincu les Blackhawks de Chicago cinq à deux pour une deuxième victoire consécutive.
+
+    Et selon Sportsnet, la Ligue nationale de hockey a haussé ses frais d'expansion lors de la réunion du conseil des gouverneurs jeudi, sans toutefois trancher sur l'ajout d'une trente-troisième équipe.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du vendredi onze décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
