@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-10T03:56:32.032401+00:00",
+  "generated_at": "2026-12-11T06:24:51.896296+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Frappes aériennes en Arabie saoudite",
-      "fait": "Les forces gouvernementales ont mené 133 frappes aériennes contre les Houthis à Sanaa en 24 heures, selon Al Jazeera."
+      "sujet": "Marchés boursiers et IA",
+      "fait": "Les marchés asiatiques ont connu une forte baisse suite aux préoccupations concernant le financement de l'IA. Selon Reuters et Bloomberg, les actions ont chuté tandis que les obligations et le dollar se sont renforcés."
     },
     {
-      "sujet": "Réduction de salaire chez Nvidia",
-      "fait": "Jensen Huang, PDG de Nvidia, réduit son salaire à 1 dollar par an et perd 189 millions de dollars en actions non acquises, selon Reuters et Al Jazeera."
+      "sujet": "Israël nouveau premier ministre",
+      "fait": "Gadi Eisenkot a remporté un vote pour devenir premier ministre d'Israël, délogeant Benjamin Netanyahou après 19 ans au pouvoir. Selon l'Associated Press et Radio-Canada, Eisenkot a obtenu la confiance de la Knesset par 58 voix contre 50, grâce aux 8 députés du parti arabe Raam."
     },
     {
-      "sujet": "Augmentation des taux directeurs",
-      "fait": "La Banque du Canada relève son taux directeur de 0,25 point de pourcentage à 2,75 %, sa deuxième hausse consécutive, selon Global News."
+      "sujet": "Prix Time Person of the Year",
+      "fait": "Dario Amodei a été nommé Time Person of the Year, selon la BBC World, dans un contexte d'inquiétudes croissantes concernant les avancées de l'IA."
     },
     {
-      "sujet": "Suspension des travaux parlementaires",
-      "fait": "La Chambre des communes suspend ses travaux pour les vacances d'hiver après une session d'automne complète, selon La Presse."
+      "sujet": "Incendie base militaire Alberta",
+      "fait": "Un incendie survenu en octobre à la base militaire CFB Wainwright en Alberta a coûté la vie à cinq soldats. Selon La Presse et CBC, des détails ont été publiés par la police militaire des Forces canadiennes et une enquête sera menée."
     },
     {
-      "sujet": "Interdiction d'un jeu vidéo en Irak",
-      "fait": "L'Irak interdit Grand Theft Auto VI, les détaillants encourrant des amendes jusqu'à 20 000 dollars, selon Al Jazeera."
+      "sujet": "Prix du pétrole chute",
+      "fait": "Le prix du pétrole a baissé suite à un vote à la Chambre des représentants américaine pour limiter la guerre contre l'Iran et à l'éviction de Netanyahou en Israël, selon Reuters."
     },
     {
-      "sujet": "Conformité d'exportation chez Nvidia",
-      "fait": "Nvidia signale qu'elle pourrait devoir payer des amendes substantielles liées à des livraisons vers Taïwan suite à un examen de conformité, selon Associated Press."
+      "sujet": "Relations Inde-Canada",
+      "fait": "Le premier ministre Modi visite le Canada, signalant une rupture nette avec les tensions de l'ère Trudeau, selon Al Jazeera, avec le PM Carney priorisant le commerce sur les crimes transnationaux allégués."
     },
     {
-      "sujet": "Augmentation des taux à Hong Kong",
-      "fait": "Hong Kong relève son taux d'intérêt en suivant la décision de la Réserve fédérale américaine, selon Bloomberg."
+      "sujet": "Données Google au Québec",
+      "fait": "Google a tenté de conclure un accord spécial avec le Québec concernant les centres de données et n'exclut pas d'aller ailleurs si la hausse tarifaire proposée est adoptée, selon Radio-Canada."
     },
     {
-      "sujet": "Cyberattaques sur systèmes de chômage",
-      "fait": "Au moins 17 États américains ont subi des cyberattaques IA visant leurs systèmes de chômage, 7 d'entre eux ayant mis leurs portails hors ligne, selon Associated Press."
+      "sujet": "Inflation américaine et taux",
+      "fait": "L'inflation américaine stubbornne alimente les anticipations de hausses de taux de la Fed, entraînant une baisse de l'or, selon Bloomberg."
     },
     {
-      "sujet": "Fin de mission Mars Odyssey",
-      "fait": "L'orbiteur Mars Odyssey de la NASA a épuisé son carburant après 25 ans de mission, dépassant largement sa durée prévue de 2,5 ans, selon Ars Technica."
+      "sujet": "Panneaux publicitaires Montréal",
+      "fait": "La Cour supérieure a jugé que le règlement de Rosemont-La Petite-Patrie interdisant les panneaux-réclames viole la liberté d'expression et est invalide, selon La Presse."
     },
     {
-      "sujet": "Négociations commerciales Canada-États-Unis",
-      "fait": "Le secrétaire d'État américain déclare ne pas s'attendre à un accord commercial avec le Canada avant 2027, selon Radio-Canada."
+      "sujet": "Usine Consignaction Sorel-Tracy",
+      "fait": "Le projet d'usine Consignaction à Sorel-Tracy a été mis en pause suite aux réclamations du Parti libéral du Québec et du Parti conservateur, selon Radio-Canada."
     },
     {
-      "sujet": "Visite du directeur du FBI en Russie",
-      "fait": "Kash Patel, directeur du FBI, a effectué une visite non annoncée en Russie pour des discussions avec ses homologues en application de la loi, selon CBC."
+      "sujet": "Décès Don McLean",
+      "fait": "Don McLean, auteur de la chanson 'American Pie', est décédé à l'âge de 81 ans, selon l'Associated Press."
     }
   ]
 }
