@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-12",
+  "kind": "poll",
+  "text": "Ce matin → Poutine et Zelensky ont discuté avec Trump de cessez-le-feu pendant Noël et le Nouvel An.\n\nSelon toi, ces cessez-le-feu de vacances peuvent-ils contribuer à une paix durable?",
+  "poll": {
+    "options": [
+      "Oui, c'est un premier pas",
+      "Non, c'est temporaire",
+      "Peut-être, ça dépend des",
+      "Trop tôt pour le dire"
+    ],
+    "duration_minutes": 1440
+  }
+}
