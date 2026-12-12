@@ -1,50 +1,54 @@
 {
-  "generated_at": "2026-12-11T06:24:51.896296+00:00",
+  "generated_at": "2026-12-12T06:22:22.384146+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Marchés boursiers et IA",
-      "fait": "Les marchés asiatiques ont connu une forte baisse suite aux préoccupations concernant le financement de l'IA. Selon Reuters et Bloomberg, les actions ont chuté tandis que les obligations et le dollar se sont renforcés."
+      "sujet": "Cessez-le-feu Ukraine-Russie",
+      "fait": "Selon la BBC World, Poutine et Zelensky ont tenu des appels séparés avec Trump pour discuter d'une proposition d'échange de prisonniers et de cessez-le-feu pendant les fêtes de Noël et du Nouvel An. Al Jazeera rapporte que la Russie et l'Ukraine ont accepté deux cessez-le-feu pendant les vacances, mediated par le président Trump."
     },
     {
-      "sujet": "Israël nouveau premier ministre",
-      "fait": "Gadi Eisenkot a remporté un vote pour devenir premier ministre d'Israël, délogeant Benjamin Netanyahou après 19 ans au pouvoir. Selon l'Associated Press et Radio-Canada, Eisenkot a obtenu la confiance de la Knesset par 58 voix contre 50, grâce aux 8 députés du parti arabe Raam."
+      "sujet": "Fermeture budgétaire États-Unis évitée",
+      "fait": "Selon la BBC World, le Sénat américain a voté en faveur d'une loi de crédits déjà approuvée par la Chambre, envoyant le projet au président Trump. Radio-Canada confirme que le Congrès américain a adopté un budget et évité une paralysie de l'État avant Noël."
     },
     {
-      "sujet": "Prix Time Person of the Year",
-      "fait": "Dario Amodei a été nommé Time Person of the Year, selon la BBC World, dans un contexte d'inquiétudes croissantes concernant les avancées de l'IA."
+      "sujet": "Restriction de l'IA à la Maison-Blanche",
+      "fait": "D'après Nature News, les législateurs américains ont bloqué le plan controversé de révision scientifique de la Maison-Blanche, et le projet de dépenses prolonge une pause sur ce plan jusqu'en mars 2027."
     },
     {
-      "sujet": "Incendie base militaire Alberta",
-      "fait": "Un incendie survenu en octobre à la base militaire CFB Wainwright en Alberta a coûté la vie à cinq soldats. Selon La Presse et CBC, des détails ont été publiés par la police militaire des Forces canadiennes et une enquête sera menée."
+      "sujet": "Fin du Programme expérience québécoise",
+      "fait": "Selon La Presse, la ministre de l'Immigration Catherine Gentilcore a annoncé qu'il n'y aurait pas de phase 2 du Programme de l'expérience québécoise (PEQ), fermant une voie d'accès à la résidence permanente pour des milliers d'immigrants temporaires."
     },
     {
-      "sujet": "Prix du pétrole chute",
-      "fait": "Le prix du pétrole a baissé suite à un vote à la Chambre des représentants américaine pour limiter la guerre contre l'Iran et à l'éviction de Netanyahou en Israël, selon Reuters."
+      "sujet": "Vente boissons énergisantes mineurs",
+      "fait": "Le Devoir rapporte que les géants du commerce en ligne Temu et Amazon continuent de vendre des boissons énergisantes sans vérifier l'âge des acheteurs. La Presse note que les dépanneurs continuent de vendre ces produits aux moins de 16 ans."
     },
     {
-      "sujet": "Relations Inde-Canada",
-      "fait": "Le premier ministre Modi visite le Canada, signalant une rupture nette avec les tensions de l'ère Trudeau, selon Al Jazeera, avec le PM Carney priorisant le commerce sur les crimes transnationaux allégués."
+      "sujet": "Fermeture écoles UNRWA Israël",
+      "fait": "Selon Al Jazeera, malgré une résolution de l'ONU demandant à Israël de lever les restrictions sur l'UNRWA, six écoles en Jérusalem-Est occupée restent fermées."
     },
     {
-      "sujet": "Données Google au Québec",
-      "fait": "Google a tenté de conclure un accord spécial avec le Québec concernant les centres de données et n'exclut pas d'aller ailleurs si la hausse tarifaire proposée est adoptée, selon Radio-Canada."
+      "sujet": "Raid fédéral sur Shen Yun",
+      "fait": "Al Jazeera rapporte que des agents fédéraux américains ont perquisitionné le siège du groupe de danse Shen Yun lié au Falun Gong dans l'État de New York, selon le avocat du groupe."
     },
     {
-      "sujet": "Inflation américaine et taux",
-      "fait": "L'inflation américaine stubbornne alimente les anticipations de hausses de taux de la Fed, entraînant une baisse de l'or, selon Bloomberg."
+      "sujet": "Augmentation rémunération PDG santé",
+      "fait": "Selon Ars Technica, les PDG de 237 grandes sociétés de santé ont gagné en moyenne 17 millions de dollars en 2025, soit une augmentation de 19 % par rapport à 14,3 millions en 2024. Le PDG de Regeneron Pharmaceuticals a gagné 514 millions de dollars."
     },
     {
-      "sujet": "Panneaux publicitaires Montréal",
-      "fait": "La Cour supérieure a jugé que le règlement de Rosemont-La Petite-Patrie interdisant les panneaux-réclames viole la liberté d'expression et est invalide, selon La Presse."
+      "sujet": "Discord migration Rust Electron",
+      "fait": "Ars Technica rapporte que Discord a lancé le déploiement anticipé de Discord Phoenix, un client basé sur Rust, auprès des abonnés Nitro, promettant un démarrage plus rapide et une réduction de l'utilisation de RAM et CPU."
     },
     {
-      "sujet": "Usine Consignaction Sorel-Tracy",
-      "fait": "Le projet d'usine Consignaction à Sorel-Tracy a été mis en pause suite aux réclamations du Parti libéral du Québec et du Parti conservateur, selon Radio-Canada."
+      "sujet": "Données passeports compromises",
+      "fait": "Reuters rapporte que les données de passeport de millions de personnes, y compris le prince Harry et Meghan, auraient été compromises lors d'une violation de données."
     },
     {
-      "sujet": "Décès Don McLean",
-      "fait": "Don McLean, auteur de la chanson 'American Pie', est décédé à l'âge de 81 ans, selon l'Associated Press."
+      "sujet": "Visite Modi au Canada",
+      "fait": "Selon Reuters, le Premier ministre indien Modi a commencé une visite pour réparer les relations avec le Canada et augmenter le commerce, avec un grand rassemblement à Toronto."
+    },
+    {
+      "sujet": "Trois semaines vacances Québec",
+      "fait": "Radio-Canada rapporte que le projet de loi 5 sur les trois semaines de vacances a officiellement été déposé à l'Assemblée nationale du Québec, avec le soutien disposé de QS et du PLQ."
     }
   ]
 }
