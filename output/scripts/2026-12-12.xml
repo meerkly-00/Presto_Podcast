@@ -1,0 +1,73 @@
+```xml
+<script>
+  <intro>Bonjour, on est le samedi douze décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : la fusillade ciblant une mosquée à Milwaukee, la guerre en Ukraine et les pourparlers de cessez-le-feu, la visite de Narendra Modi au Canada, l'économie avec Wall Street et l'inflation, et un peu de tech et de sport.</intro>
+
+  <chapitre titre="International">
+    On commence par Milwaukee, aux États-Unis, où une fusillade a visé la communauté musulmane vendredi. Selon la BBC et l'Associated Press, un homme de dix-neuf ans a ouvert le feu devant le centre islamique Dawah de Milwaukee, tuant une personne et en blessant une autre. Le suspect portait une veste pare-balles ornée d'une croix gammée. Il a été abattu par un témoin armé sur place. La police de Milwaukee, citée par Radio-Canada, qualifie l'attaque de ciblée contre la communauté musulmane. Al Jazeera rapporte le témoignage d'une personne présente, qui décrit des tirs nourris ayant interrompu la prière.
+
+    On passe à l'Ukraine, où la nuit a été meurtrière. Selon la BBC, des frappes russes ont tué au moins vingt-neuf personnes, dont au moins vingt-cinq dans des attaques visant des autobus dans une même ville. Trois hauts gradés militaires ukrainiens sont aussi morts dans l'explosion d'une voiture piégée à Kiev. Le président ukrainien Volodymyr Zelensky a dénoncé la frappe contre les autobus, la qualifiant de, je le cite, "insane". Fin de citation. L'hebdomadaire The Economist évoque des soupçons selon lesquels des agents russes seraient de nouveau actifs en territoire ukrainien.
+
+    Malgré cette escalade, des signaux d'apaisement sont apparus. Toujours selon la BBC, la Russie et l'Ukraine ont signalé leur appui à des propositions de cessez-le-feu pour Noël et le jour de l'An, une initiative portée par le président américain Donald Trump. L'Associated Press rapporte que Trump affirme que Vladimir Poutine a accepté ces deux trêves ainsi qu'un échange de prisonniers. Ni Moscou ni Kiev n'ont pour l'instant confirmé tous les détails de cet échange.
+
+    En Israël, la transition de pouvoir amorcée cette semaine est maintenant complète. Rappelons que l'Associated Press avait confirmé jeudi que Gadi Eisenkot a remporté le vote pour devenir premier ministre, mettant fin au long règne de Benjamin Netanyahou.
+
+    Du côté des États-Unis, le Congrès a évité de justesse une paralysie budgétaire avant Noël. Selon Radio-Canada et la BBC, le Sénat américain a adopté un projet de loi de financement déjà approuvé par la Chambre des représentants, qui sera maintenant envoyé au président Trump.
+
+    Toujours aux États-Unis, la Cour suprême a temporairement suspendu une décision qui aurait pu rétablir des protections contre la déportation pour des ressortissants vénézuéliens, selon l'Associated Press.
+
+    Un mot sur une affaire de cybersécurité d'envergure internationale. Selon Al Jazeera et Reuters, une faille de sécurité a exposé des millions de données de passeports dans six pays, touchant notamment le prince Harry, son épouse Meghan, le dirigeant d'OpenAI Sam Altman et le premier ministre indien Narendra Modi. Toujours selon Al Jazeera, la compagnie aérienne irlandaise Ryanair a de son côté confirmé une fuite de données distincte touchant environ cinq cent mille clients, précisant qu'aucun détail de paiement n'aurait été exposé.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Canada, la visite officielle du premier ministre indien Narendra Modi a marqué la journée de vendredi. Selon Reuters, ce voyage vise à réparer les relations entre l'Inde et le Canada, mises à mal ces dernières années, et à relancer les échanges commerciaux. La Presse rapporte que Modi s'est adressé à une foule nombreuse et enthousiaste au stade Rogers de Toronto, un discours livré majoritairement en hindi, avec quelques mots de français et d'anglais. Radio-Canada parle d'un rassemblement monstre, des milliers de partisans s'étant déplacés pour l'entendre.
+
+    Au Québec, la ministre de l'Immigration Catherine Gentilcore a annoncé qu'il n'y aura pas de deuxième phase du Programme de l'expérience québécoise, selon La Presse. Cette décision ferme une voie d'accès à la résidence permanente pour des milliers d'immigrants temporaires, travailleurs et diplômés. Ceux qui ont déjà déposé leur demande ne sont toutefois pas automatiquement exclus du processus.
+
+    Toujours au Québec, Radio-Canada rapporte que le chef conservateur Éric Duhaime a voté en faveur du discours d'ouverture du gouvernement, un appui salué par le chef péquiste Paul St-Pierre Plamondon. La session parlementaire pourra se poursuivre en février.
+
+    Du côté des nouvelles lois, La Presse rapporte que l'interdiction de vente de boissons énergisantes aux moins de seize ans est entrée en vigueur, bien que certains dépanneurs continuent d'en vendre sans vérifier l'âge des clients. Le Journal de Montréal rapporte que deux mères endeuillées craignent que de nouveaux drames surviennent malgré cette nouvelle réglementation.
+
+    Un incendie majeur a frappé un immeuble de vingt-quatre logements à Laval vendredi après-midi, dans le secteur Chomedey. Selon La Presse, de quatre-vingts à cent personnes ont été évacuées, et le sort de leur logement demeure incertain à deux semaines du temps des Fêtes.
+
+    Du côté du renseignement, le directeur du Service canadien du renseignement de sécurité affirme que l'agence travaille, je le cite, "very differently" depuis quelques mois. Fin de citation. Selon CBC, cela inclut un virage vers le renseignement économique, en prévision de ce que l'agence qualifie de changement générationnel dans ses opérations.
+
+    En matière de justice, Global News rapporte qu'un vendeur d'armes, Dennis Okeymow, a été reconnu coupable de dix chefs d'accusation liés à la mort de deux policiers d'Edmonton, incluant trois chefs de négligence criminelle ayant causé la mort. Il a été condamné à neuf ans de prison. Dans une autre affaire à Edmonton, un homme qui avait laissé mourir sa conjointe dans une fosse septique a reçu une peine de dix ans de prison, selon CBC.
+
+    Enfin, un rapport d'un groupe de réflexion de Calgary avait affirmé que plus de vingt-neuf mille Canadiens sont morts en attendant une intervention médicale l'an dernier. Mais selon CBC, qui a consulté des experts en santé et en données, cette interprétation est trompeuse : l'attente elle-même n'est pas nécessairement la cause du décès dans la majorité de ces cas.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où les marchés américains ont connu une semaine volatile marquée par les craintes entourant les valorisations du secteur de l'intelligence artificielle. Selon l'Associated Press, Wall Street a mis fin vendredi à une vague de ventes mondiale après une baisse des prix du pétrole et une stabilisation des titres technologiques. Reuters confirme que le Nasdaq et le S&P 500 ont terminé en hausse vendredi, dans un contexte de pause des ventes technologiques et de recul du pétrole. Le Financial Times parle d'un rebond des actions américaines après cette correction. Le Wall Street Journal note toutefois que sur l'ensemble de la semaine, les grands indices américains demeurent en baisse.
+
+    Du côté des contrats à terme, Bloomberg rapporte que les contrats à terme sur les indices boursiers américains avaient chuté vendredi, la vague de ventes liée à l'intelligence artificielle se poursuivant. Plus tôt dans la semaine, selon le Wall Street Journal, les marchés asiatiques avaient eux aussi reculé, affectés par ce mouvement de vente technologique et par les craintes entourant la Réserve fédérale.
+
+    Sur le pétrole, Bloomberg rapporte que le brut se dirige vers une perte hebdomadaire, les perspectives d'offre abondante pesant plus lourd que les attaques visant des navires.
+
+    Au Canada, Statistique Canada rapporte, selon BNN Bloomberg, que le ratio d'endettement par rapport au revenu disponible des ménages a légèrement augmenté au troisième trimestre, dans un contexte de ralentissement de la croissance des revenus. Selon The Hub, qui cite aussi Statistique Canada, les Canadiens doivent désormais un dollar et soixante-dix-sept cents pour chaque dollar de revenu disponible. Toujours selon BNN Bloomberg, l'inflation canadienne devrait s'atténuer avec la baisse des prix de l'essence, même si des risques liés à un choc pétrolier persistent.
+
+    Du côté des entreprises, Les Affaires rapporte qu'un incident de cybersécurité a rendu le site web et l'application de la Société des alcools du Québec inaccessibles.
+
+    Sur un enjeu plus large, Les Affaires rapporte que la fortune des milliardaires du G20 a augmenté d'environ un virgule sept milliard de dollars par jour en deux mille vingt-six. Dans un registre connexe, Ars Technica rapporte qu'une analyse publiée par Stat indique que les chefs de direction de deux cent trente-sept grandes entreprises de santé américaines ont touché en moyenne dix-sept millions de dollars l'an dernier, une hausse de dix-neuf pour cent par rapport à l'année précédente. Le mieux rémunéré, Leonard Schleifer de Regeneron Pharmaceuticals, a reçu environ cinq cent quatorze millions de dollars, presque entièrement sous forme d'actions et d'options.
+
+    Enfin, Reuters rapporte que Nvidia modifie son modèle d'affaires en privilégiant désormais la location plutôt que la vente de ses puces, une approche qui transfère à l'entreprise le risque lié au vieillissement du matériel.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, Google a mis à jour son outil de détection de contenu généré par intelligence artificielle. Selon The Verge, SynthID Detector peut désormais aussi repérer les informations d'identification de contenu C2PA, en plus de son approche de filigrane existante, afin de signaler davantage de cas de médias générés ou modifiés par l'IA. Ces informations d'identification C2PA sont déjà prises en charge par des outils comme Adobe Photoshop et des appareils photo de marques telles que Canon, Nikon et Sony.
+
+    Du côté de la cybersécurité, un laboratoire chinois a restreint l'accès à l'un de ses modèles d'intelligence artificielle après avoir constaté une force inattendue en cryptographie, selon le Financial Times. Ce développement s'inscrit dans la foulée des inquiétudes exprimées plus tôt cette semaine par Anthropic concernant l'usage de l'intelligence artificielle pour casser la cryptographie qui protège la sécurité d'Internet.
+
+    Discord amorce de son côté une transition technique majeure. Selon Ars Technica, l'entreprise déploie progressivement un nouveau client basé sur le langage Rust, nommé Phoenix, d'abord auprès des abonnés Nitro. L'entreprise promet un démarrage plus rapide et une utilisation réduite de la mémoire et du processeur, avant un remplacement complet de l'application actuelle.
+
+    Enfin, Ars Technica rapporte que Broadcom, propriétaire de VMware, restreint désormais l'accès à sa base de connaissances technique aux utilisateurs disposant d'un abonnement actif, une décision qui soulève des questions sur le soutien offert aux utilisateurs et aux professionnels en technologies de l'information.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Au hockey, Sportsnet rapporte que les Flyers de Philadelphie ont blanchi les Flames de Calgary quatre à zéro vendredi, mettant fin à une série de cinq défaites. Tyson Foerster a inscrit un tour du chapeau naturel, et le gardien Joseph Woll a réalisé trente-trois arrêts.
+
+    Du côté du soccer, CBC rapporte que l'équipe canadienne féminine connaîtra ses adversaires de groupe à la Coupe du monde de deux mille vingt-sept au Brésil : l'Italie, la Chine, et soit le Venezuela, soit l'Afrique du Sud.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du samedi douze décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
