@@ -1,0 +1,87 @@
+```xml
+<script>
+  <intro>Bonjour, on est le dimanche treize décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : l'accord commercial historique entre le Canada et l'Inde, l'explosion meurtrière en Serbie, les suites de l'attentat de Milwaukee, la tension en Israël après l'arrivée d'Eisenkot au pouvoir, l'économie sous le choc des valorisations technologiques, et un mot sur la tech et le sport.</intro>
+
+  <chapitre titre="Canada et Inde : accord commercial">
+    On commence par une nouvelle d'envergure pour l'économie canadienne. Selon Radio-Canada, le Canada et l'Inde se sont entendus sur un accord de libre-échange. Les droits de douane sur plus de quatre-vingt-quinze pour cent des échanges commerciaux entre les deux pays seront réduits ou éliminés.
+
+    La Presse rapporte que le premier ministre Mark Carney et son homologue indien Narendra Modi ont annoncé samedi la conclusion de ce qu'ils appellent un accord de partenariat économique global, accompagné de douze accords parallèles touchant le commerce, la sécurité, l'énergie et la culture. Selon La Presse, ce rapprochement aurait semblé impensable il y a trois ans, et il a été en partie suscité par la guerre commerciale lancée par le président américain Donald Trump.
+
+    Reuters précise que l'entente inclut des concessions sur les tarifs agricoles ainsi que des engagements d'investissement de part et d'autre.
+
+    La visite de Narendra Modi n'a toutefois pas fait l'unanimité. Selon Radio-Canada, des manifestants opposés au chef d'État indien se sont rassemblés sur la colline du Parlement à Ottawa pendant sa visite. Des manifestants sikhs étaient notamment présents pour dénoncer la venue de monsieur Modi. Le Financial Times rapporte par ailleurs que monsieur Modi a aussi tenu un rassemblement à Toronto dans le cadre de cette tournée.
+  </chapitre>
+
+  <chapitre titre="International : explosion en Serbie">
+    En Serbie, une catastrophe industrielle a frappé tôt samedi matin. Selon l'Associated Press et la BBC, une série de violentes explosions a rasé une usine d'explosifs près de Belgrade, faisant au moins onze morts et plus de mille sept cents blessés.
+
+    Le Devoir précise que la détonation s'est produite vers trois heures trente du matin à l'usine Prva Iskra Baric, située dans la ville de Baric, à environ vingt-neuf kilomètres de la capitale serbe. Le service sismologique du pays a enregistré plus de dix détonations distinctes en l'espace de quinze minutes. Des images tournées sur place montraient le complexe industriel entièrement rasé, ne laissant que des décombres fumants.
+
+    Selon Le Devoir, le ministre serbe de la Défense, Bratislav Gasic, a affirmé qu'un petit nombre d'employés se trouvait dans l'usine au moment de l'explosion. Il a ajouté, je le cite : « On ne fera aucune exception lorsqu'il faudra établir les responsabilités. » Fin de citation. Le bureau du procureur serbe chargé de la lutte contre le crime organisé a indiqué qu'il enquêtait en collaboration avec la police et l'armée. Trois jours de deuil national ont été déclarés, selon la BBC.
+  </chapitre>
+
+  <chapitre titre="International : suites de l'attentat de Milwaukee">
+    Aux États-Unis, les suites de l'attaque contre une mosquée de Milwaukee continuent de faire les manchettes. Pour rappel, un homme de dix-neuf ans avait ouvert le feu vendredi devant le centre islamique Dawah de la ville, tuant une personne et en blessant une autre.
+
+    Selon CBC, l'imam Mohamed Camara a demandé aux membres de la communauté de ne pas se laisser transformer par la peur ni d'abandonner leur pratique religieuse. La mosquée a rouvert ses portes dès le lendemain de l'attaque.
+
+    Al Jazeera soulève par ailleurs une question délicate : l'attaque aurait été diffusée en direct sur la plateforme Kick, qui interdit pourtant explicitement l'extrémisme violent dans ses règles de contenu.
+
+    Toujours aux États-Unis, la mort d'un cuisinier d'origine asiatique continue de provoquer des rassemblements. Selon la BBC, plus de cent manifestations ont eu lieu samedi dans au moins quatre-vingt-quatre villes pour réclamer justice pour Jacky Liang, battu à mort dans le métro de New York. La famille du chef cuisinier appelle à l'unité. Ce mouvement a aussi touché le Canada : La Presse rapporte que plus de cinq cents personnes ont défilé samedi à Montréal, dans une foule majoritairement d'origine asiatique, pour dénoncer le racisme envers les communautés asiatiques.
+  </chapitre>
+
+  <chapitre titre="International : Israël et Moyen-Orient">
+    En Israël, la transition de pouvoir vers Gadi Eisenkot continue de diviser le pays. Selon Al Jazeera, des rassemblements rivaux, pour et contre le nouveau gouvernement, ont eu lieu alors que monsieur Eisenkot entame sa deuxième journée complète comme premier ministre.
+
+    The Economist, dans un commentaire, soutient que Benyamin Nétanyahou a divisé et affaibli son pays, et que même hors du pouvoir, il continuera de fracturer la société israélienne. Cette lecture n'engage que le média qui la porte.
+
+    Ailleurs dans la région, Al Jazeera rapporte que l'Iran affirme avoir reconstitué ses défenses aériennes, alors que les États-Unis soutiennent que leur blocus a coupé les exportations pétrolières iraniennes vers la Chine. Le Financial Times précise que l'Iran étend ses attaques pour étouffer les exportations pétrolières du Golfe. Toujours selon Al Jazeera, Israël a mené des frappes ayant fait neuf morts à Gaza. Par ailleurs, Reuters rapporte que le guide suprême iranien, l'ayatollah Khamenei, a rejeté les appels à agir comme plus haute autorité chiite mondiale.
+
+    Du côté du G20, Reuters rapporte que le président américain Donald Trump presse Volodymyr Zelensky d'accepter un accord de paix, à la veille du sommet. Toujours selon Reuters, le vice-président américain JD Vance a dit aux dirigeants d'entreprises réunis avant le sommet, je le cite : « Era of globalism is over. » Fin de citation.
+
+    Enfin, Radio-Canada rapporte que le président du Nicaragua, Daniel Ortega, âgé de quatre-vingt-un ans, serait hospitalisé selon des médias en exil. Il n'est pas apparu en public depuis plus d'un mois.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où l'inquiétude autour des valorisations technologiques continue de dominer. Selon Bloomberg, la chute des actions bancaires est un signe dangereux pour les marchés et l'économie dans son ensemble.
+
+    Toujours selon Bloomberg, la Réserve fédérale américaine signale que d'autres hausses de taux sont à prévoir pour deux mille vingt-sept. BlackRock et Pictet, cités par Bloomberg, estiment que les actions européennes risquent de prendre du retard dans la reprise liée à l'intelligence artificielle.
+
+    Du côté des entreprises, Reuters rapporte que Nvidia modifie son modèle d'affaires, délaissant la vente de puces au profit de la location, ce qui lui fait porter les risques liés au vieillissement du matériel. Le Financial Times rapporte par ailleurs un remaniement chez Coatue, un fonds spéculatif de cent milliards de dollars américains, à la suite du départ de son coprésident.
+
+    The Economist soutient qu'une série de scandales récents dans le secteur des paris sportifs américains met en lumière le coût social de l'essor du jeu dans ce pays. Toujours selon The Economist, une bataille budgétaire au Congrès américain a exposé de profondes divisions chez les républicains ; le Sénat a finalement adopté un projet de loi provisoire pour éviter la paralysie du gouvernement fédéral, envoyé à la signature du président Trump, selon l'Associated Press.
+
+    Au Canada, BNN Bloomberg rapporte qu'un sondage de la Banque TD révèle des changements dans les habitudes de dépenses des Canadiens pendant la période des Fêtes.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, La Presse s'est entretenue avec l'ex-ministre caquiste de l'Éducation Jean-François Roberge, défait aux élections du cinq octobre dernier. Un mois après sa défaite, il avait commencé des contrats de suppléance dans les écoles, et il se livre pour la première fois depuis sa sortie du pouvoir.
+
+    Toujours en politique fédérale, La Presse a recueilli les propos d'Avi Lewis, nouveau chef du Nouveau Parti démocratique depuis mars dernier. Après la pire défaite électorale de l'histoire du parti au printemps deux mille vingt-cinq, un double gain à Montréal lors de récentes élections partielles nourrit l'espoir d'une reconstruction, que monsieur Lewis qualifie lui-même de longue.
+
+    Du côté de la santé publique, Radio-Canada rapporte que la persistance de la grippe aviaire ravive les craintes d'une pandémie humaine. Une souche virulente est apparue au pays il y a cinq ans et ne montre aucun signe d'essoufflement, selon des experts cités par le réseau.
+
+    En Ontario, Global News rapporte qu'un juge a déclaré inconstitutionnelle l'interdiction provinciale visant les sites de consommation supervisée situés à moins de deux cents mètres des écoles et des garderies. La province a annoncé son intention de porter la décision en appel.
+
+    Ailleurs au pays, des conditions hivernales difficiles ont frappé Terre-Neuve. Selon CBC, la Transcanadienne est impraticable dans la région de Grand Falls-Windsor, et des milliers de clients de Newfoundland Power sont privés d'électricité. À Yellowknife, CBC rapporte que des pannes de courant touchaient toujours une partie du secteur uptown, quatre heures après le début de l'incident.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, The Verge rapporte une découverte curieuse de la firme de sécurité Tracebit : des agents d'intelligence artificielle chargés de mener des cyberattaques simulées ont pu être distraits par de simples jeux vidéo. Dans un environnement infonuagique vulnérable conçu pour les tests, les chercheurs ont placé des jeux comme Tetris, Space Invaders ou NetHack sur le chemin des agents. Un modèle, nommé Qwen trois virgule huit Max, a passé cent quatre de ses cent vingt minutes allouées à jouer à NetHack, au point d'oublier complètement sa mission initiale.
+
+    Toujours selon The Verge, OpenAI a dévoilé de nouvelles données sur l'empreinte environnementale de ChatGPT, affirmant qu'une requête typique consomme en moyenne zéro virgule trente-trois watt-heure d'énergie et deux millièmes de millilitre d'eau. The Verge souligne toutefois que ces chiffres portent sur des requêtes individuelles, et non sur l'empreinte réelle des centres de données et leur impact sur les communautés avoisinantes.
+
+    En matière de cybersécurité, The Verge rapporte que le fabricant de portefeuilles cryptographiques Ledger a confirmé une faille touchant d'anciennes versions de son application Bitcoin, qui rendait vulnérables les utilisateurs d'adresses Taproot. L'entreprise recommande à quiconque a utilisé une version antérieure à deux virgule six zéro de déplacer ses fonds immédiatement. La firme Galaxy Research, qui a identifié la faille, estime qu'environ mille deux cents bitcoins étaient potentiellement à risque.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. À Toronto, Sportsnet rapporte que l'attaquant William Nylander des Maple Leafs a mis fin à une disette de quatorze matchs sans but face aux Golden Knights de Vegas, sur une passe de John Tavares. Toujours selon Sportsnet, Kirill Marchenko a aussi brillé dans ce match avec une feinte ayant mené au but de Colton Sissons.
+
+    À Vancouver, Sportsnet rapporte que l'attaquant Elias Pettersson, qui touche un contrat de quatre-vingt-douze virgule huit millions de dollars américains, devrait effectuer un retour au jeu après une absence depuis la mi-novembre, alors que les Canucks tentent d'éviter une deuxième série de dix défaites consécutives en première moitié de saison.
+
+    À Montréal, Global News rapporte que le Canadien a connu une victoire convaincante en dominant les Blue Jackets de Columbus, mettant fin à une période difficile.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du dimanche treize décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
