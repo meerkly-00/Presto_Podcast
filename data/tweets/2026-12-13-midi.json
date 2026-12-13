@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-13",
+  "kind": "poll",
+  "text": "Ce matin → Canada et Inde éliminent les droits de douane sur 95 % de leurs échanges.\n\nNouveau : Le PM Carney précise que les négociations avec l'administration Trump n'ont pas progressé et qu'un accord au G20\n\nComment vois-tu la stratégie commerciale du Canada en ce moment ?",
+  "poll": {
+    "options": [
+      "Chercher de nouveaux",
+      "Il faut d'abord résoudre",
+      "Le Canada doit",
+      "Pas assez d'info pour"
+    ],
+    "duration_minutes": 1440
+  }
+}
