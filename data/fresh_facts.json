@@ -1,54 +1,50 @@
 {
-  "generated_at": "2026-12-13T05:04:19.128412+00:00",
+  "generated_at": "2026-12-14T04:08:29.859855+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Canada-Inde accord commercial",
-      "fait": "Le Canada et l'Inde ont conclu un accord de libre-échange réduisant ou éliminant les droits de douane sur 95 % des échanges, selon Radio-Canada. L'accord inclut des concessions tarifaires agricoles et des engagements d'investissement, selon Reuters."
+      "sujet": "Décès de Paul Martin",
+      "fait": "L'ancien premier ministre du Canada Paul Martin est décédé à l'âge de 88 ans. Selon Radio-Canada et Reuters, il a été premier ministre de décembre 2003 à février 2006 et ministre des Finances reconnu pour sa lutte contre le déficit."
     },
     {
-      "sujet": "Trump et Ukraine négociations paix",
-      "fait": "À la veille du sommet du G20, Trump a exhorté Zelenskiy à accepter un accord de paix, selon Reuters."
+      "sujet": "Tremblement de terre en Chine",
+      "fait": "Un séisme de magnitude importante a frappé la province du Gansu en Chine nordwest le 14 décembre à 5h13 du matin local. Selon Al Jazeera et CBC, le bilan s'élève à au moins 37 à 39 morts et 88 blessés, avec plusieurs habitations effondrées."
     },
     {
-      "sujet": "Vance avertissements économie américaine",
-      "fait": "Le vice-président américain Vance a averti les chefs d'entreprise que l'absence de partage de la prospérité avec les travailleurs pourrait alimenter le socialisme aux États-Unis, selon Reuters. Il a également déclaré que « l'ère du globalisme est terminée »."
+      "sujet": "Cyberattaques par IA en Australie",
+      "fait": "Le premier ministre australien Albanese appelle à une supervision humaine face à l'escalade des cyberattaques alimentées par l'IA. Selon Al Jazeera, les données de millions de personnes ont été exposées dans une vague de piratages, l'opposition déclarant que l'Australie est 'sous siège cyber'."
     },
     {
-      "sujet": "Explosion usine explosifs Serbie",
-      "fait": "Une explosion dans une usine de munitions en Serbie a tué au moins 11 personnes et blessé plus de 1 770 autres, selon la BBC et Associated Press. L'agence sismologique serbe a enregistré plus de 10 détonations en 15 minutes."
+      "sujet": "Explosion dans une mine indienne",
+      "fait": "Une explosion s'est produite dimanche soir dans une mine de charbon du Bengale-Occidental en Inde. Selon Al Jazeera, 40 mineurs sont craints disparus et deux décès sont rapportés par les médias locaux, avec des opérations de sauvetage en cours."
     },
     {
-      "sujet": "Canada États-Unis négociations commerciales",
-      "fait": "Le premier ministre Mark Carney a déclaré qu'aucun progrès n'avait été réalisé dans les négociations commerciales avec l'administration Trump, et qu'un accord au G20 est peu probable, selon Global News."
+      "sujet": "Explosion en Serbie",
+      "fait": "Le bilan de décès suite à une explosion à Barič en Serbie est passé à 14 morts, avec plus de 1.700 blessés et des milliers de personnes toujours déplacées. Selon BBC World, la cause de l'explosion reste inconnue et les autorités ont mis en garde contre la spéculation."
     },
     {
-      "sujet": "Canada régulation IA sommet G20",
-      "fait": "Le Canada poussera pour une réglementation internationale de l'IA au sommet du G20, selon Les Affaires."
+      "sujet": "Accident piétonnier à Québec",
+      "fait": "Un piéton de 80 ans a été happé par un véhicule à Québec le 13 décembre vers 15h, sur le boulevard Cloutier. Selon Le Devoir, l'homme se trouve dans un état critique, inconscient à l'arrivée des secours."
     },
     {
-      "sujet": "Trump projet de loi services publics",
-      "fait": "Trump a signé un projet de loi pour empêcher une paralysie des services publics, selon Les Affaires."
+      "sujet": "Faille de sécurité Flair Airlines",
+      "fait": "Flair Airlines confirme un accès non autorisé à son système de réservation tiers ayant permis l'envoi d'emails frauduleux usurpant l'identité de la compagnie. Selon CBC, ces messages demandaient à des clients des informations de paiement et de carte de crédit."
     },
     {
-      "sujet": "Afrique du Sud adolescent sans documents",
-      "fait": "Une adolescente de 16 ans a embarqué sur un vol de Johannesburg à Hong Kong sans passer par les contrôles d'enregistrement et d'embarquement, les autorités sud-africaines enquêtent, selon Al Jazeera."
+      "sujet": "Action en classe contre Prometrium",
+      "fait": "Une action collective a été lancée au Québec contre le fabricant de Prometrium, un médicament pour la ménopause. Selon Global News, cette action fait suite à des plaintes de consommateurs concernant le produit."
     },
     {
-      "sujet": "Haïti évacuations villes gangs",
-      "fait": "Haïti a évacué des milliers de personnes d'une ville près de la capitale alors que les forces battaient les gangs, quelques jours après l'arrivée de troupes salvadoriennes à Carrefour, selon Al Jazeera."
+      "sujet": "Incursion technologique chinoise",
+      "fait": "Selon Radio-Canada, la Chine développe rapidement des technologies incluant l'IA et la robotique dans sa Silicon Valley, avec paiement par paume de main et reconnaissance faciale, ainsi que livraison de repas par drone."
     },
     {
-      "sujet": "Trump Cuba exil Turquie",
-      "fait": "Selon le New York Times rapporté par Radio-Canada, Washington aurait proposé à des dirigeants cubains de s'exiler en Turquie."
+      "sujet": "Marché asiatique et craintes IA",
+      "fait": "Les marchés boursiers asiatiques rebondissent avec attention portée sur les banques centrales et Nvidia. Selon Reuters, les craintes concernant l'IA persistent sur les marchés."
     },
     {
-      "sujet": "Inde tigre zoo capturé",
-      "fait": "Un tigre évadé d'un zoo du sud de l'Inde a été capturé après huit jours de cavale, échappant à des centaines de chasseurs, chiens, drones et éléphants lancés à sa recherche, selon La Presse."
-    },
-    {
-      "sujet": "Colombie-Britannique horaires remontées ski",
-      "fait": "Les stations de ski de Fernie en Colombie-Britannique ajustent leurs heures de remontées en raison du lever du soleil à 9 h 30 du matin en mi-décembre, selon la CBC."
+      "sujet": "Situation politique française",
+      "fait": "David Lisnard connaît une montée électorale qui perturbe la course présidentielle française. Selon The Economist, 'Lisnardmania' dynamise le centre de la politique française."
     }
   ]
 }
