@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-14",
+  "kind": "poll",
+  "text": "Ce matin → Paul Martin, ancien PM du Canada (2003-2006), est décédé à 88 ans.\n\nNouveau : Le PM Mark Carney a déclaré « Aujourd'hui, nous avons perdu un grand Canadien ».\n\nQuel aspect de l'héritage de Paul Martin te semble le plus significatif?",
+  "poll": {
+    "options": [
+      "Son combat contre le",
+      "Son passage à la PM",
+      "Son engagement politique",
+      "Je ne sais pas"
+    ],
+    "duration_minutes": 1440
+  }
+}
