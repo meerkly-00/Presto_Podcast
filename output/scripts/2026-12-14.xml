@@ -1,0 +1,83 @@
+```xml
+<script>
+  <intro>Bonjour, on est le lundi quatorze décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : le décès de l'ancien premier ministre Paul Martin, le sommet du G vingt à Miami, l'explosion en Serbie, les marchés et la tech.</intro>
+
+  <chapitre titre="Politique canadienne">
+    On commence par une nouvelle qui touche tout le pays. L'ancien premier ministre du Canada Paul Martin est mort à l'âge de quatre-vingt-huit ans, selon ce qu'ont confirmé ses fils. Radio-Canada rappelle qu'il a marqué l'histoire politique canadienne en luttant contre le déficit fédéral à titre de ministre des Finances, avant de devenir premier ministre de deux mille trois à deux mille six. 
+
+    Selon La Presse, les hommages ont afflué de tous les horizons politiques : libéraux, conservateurs, néo-démocrates et indépendantistes québécois ont salué sa carrière. La gouverneure générale Louise Arbour a aussi transmis un message à la suite de son décès. Al Jazeera le décrit comme un architecte du G vingt moderne, rappelant qu'il est aussi reconnu pour avoir sorti le Canada d'une crise budgétaire majeure dans les années quatre-vingt-dix.
+
+    Toujours à Ottawa, Global News rapporte qu'un mémo de la CIA suggérait que l'administration de Justin Trudeau pourrait demander l'aide des Américains durant les manifestations du convoi de la liberté. Les mobilisations de l'époque avaient réuni des gens opposés aux mesures sanitaires liées à la COVID-dix-neuf, ainsi que d'autres groupes aux motivations diverses envers le gouvernement Trudeau.
+
+    On passe au sommet du G vingt, qui se déroule à Miami. Selon Radio-Canada, les dirigeants sont arrivés dimanche, et le président russe Vladimir Poutine devrait participer par visioconférence. Les discussions doivent notamment porter sur l'Ukraine, sans la présence du président Volodymyr Zelensky. La Presse rapporte que le premier ministre canadien Mark Carney entend plaider en faveur d'une réglementation internationale de l'intelligence artificielle durant le sommet, qui est organisé par le président américain Donald Trump.
+
+    Du côté du Royaume-Uni, Reuters rapporte que le représentant britannique Andy Burnham a promis d'interpeller directement Vladimir Poutine au sujet de l'Ukraine lors du sommet.
+  </chapitre>
+
+  <chapitre titre="International">
+    En Israël, le nouveau gouvernement de Gadi Eisenkot précise ses orientations. Selon CBC, le premier ministre a annoncé que son gouvernement lancera cette semaine une enquête réclamée depuis longtemps sur les failles de sécurité ayant précédé l'attaque menée par le Hamas le sept octobre deux mille vingt-trois, la journée la plus meurtrière de l'histoire d'Israël. Par ailleurs, selon Reuters, le nouveau ministre des Affaires étrangères israélien affirme que les relations avec les Palestiniens ne représentent pas, je le cite : "a zero-sum game". Fin de citation.
+
+    En Serbie, le bilan de l'explosion survenue samedi dans une usine d'explosifs près de Belgrade continue de s'alourdir. Selon la BBC, le nombre de morts est passé à quatorze, et plus de mille sept cents personnes ont été blessées. Les autorités serbes ont renforcé la sécurité dans les installations militaires et de l'industrie de défense du pays à la suite de cet événement. La cause de la détonation demeure incertaine, et les autorités ont averti la population contre toute spéculation à ce sujet.
+
+    Aux États-Unis, le Parti démocrate a annoncé que Philadelphie accueillera sa convention présidentielle de deux mille vingt-huit. Selon Al Jazeera, le Comité national démocrate affirme que cette ville diversifiée représente la large coalition que le parti espère bâtir.
+
+    En Australie, le pays a souligné dimanche le premier anniversaire de la fusillade de masse survenue à la plage de Bondi. Selon la BBC et Al Jazeera, les drapeaux ont été mis en berne, une minute de silence a été observée à l'échelle nationale, et une cérémonie commémorative s'est tenue à l'Opéra de Sydney. La BBC rapporte que l'image que l'Australie se faisait d'elle-même, celle d'une nation harmonieuse et sécuritaire, demeure ébranlée par cette tragédie.
+
+    En Louisiane, les républicains ont remporté les deux derniers sièges encore en jeu à la Chambre des représentants américaine à la suite des élections de mi-mandat. Selon la BBC, ce scrutin de deuxième tour avait été déclenché après qu'aucun candidat n'eut obtenu la majorité en novembre.
+
+    En Haïti, des milliers de personnes ont été évacuées d'une communauté près de la capitale alors que des forces affrontent des gangs locaux, selon l'Associated Press.
+
+    Au Kenya, Al Jazeera rapporte une hausse préoccupante des décès d'éléphants, attribuée à l'expansion des fermes et des zones habitées qui menacent les routes migratoires de l'écosystème d'Amboseli.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où les marchés asiatiques ont connu une séance étroite ce lundi. Selon Bloomberg, les inquiétudes entourant les valorisations du secteur de l'intelligence artificielle continuent de peser sur le sentiment des investisseurs. Reuters précise que les actions asiatiques ont rebondi, les regards étant tournés vers les prochaines décisions des banques centrales et vers les résultats attendus de Nvidia.
+
+    Toujours selon Bloomberg, les appels à se délester des actifs américains, résumés par l'expression "Sell America", cèdent maintenant la place à un retour marqué des investisseurs vers le dollar américain à l'échelle mondiale.
+
+    Du côté des négociations commerciales, BNN Bloomberg rapporte que le premier ministre Mark Carney a annoncé la conclusion des négociations de libre-échange entre le Canada et l'Inde, confirmant ainsi l'entente dont les grandes lignes avaient été dévoilées en fin de semaine.
+
+    En France, la course à la présidentielle se redessine. Selon The Economist, la percée de David Lisnard bouscule le paysage politique du centre, tandis que le Financial Times note que ce candidat libéral se positionne désormais comme principal rival de Marine Le Pen.
+
+    Du côté de l'énergie, le Financial Times rapporte qu'Exxon s'apprête à approuver la construction d'usines de gaz naturel liquéfié dans le cadre d'un investissement de quarante-cinq milliards de dollars américains, visant à faire de l'entreprise une puissance mondiale du gaz. Toujours selon Bloomberg, les marchés européens de l'électricité ont connu une semaine agitée, un signal avant-coureur pour l'hiver à venir.
+
+    Le Financial Times rapporte par ailleurs qu'une entreprise de technologie financière appuyée par le Kremlin aurait blanchi environ dix milliards de dollars américains en utilisant la cryptomonnaie Tether.
+
+    Dans un dossier distinct, Bloomberg identifie huit risques majeurs pour l'économie mondiale en deux mille vingt-sept, notamment liés à l'intelligence artificielle, au pétrole, à l'endettement et aux conflits armés. Toujours selon Bloomberg, la chute récente des actions bancaires est considérée comme un signe préoccupant pour les marchés et pour l'économie dans son ensemble.
+
+    Du côté des entreprises à surveiller cette semaine, BNN Bloomberg rapporte que les résultats trimestriels d'Oracle, de Micron et d'Air Transat sont attendus.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, The Economist se penche sur un débat qui anime actuellement la plus importante conférence du domaine : les chercheurs sont divisés sur le moment où l'intelligence artificielle pourrait commencer à s'améliorer elle-même de façon récursive.
+
+    Toujours en lien avec l'intelligence artificielle, Radio-Canada a consacré un reportage à la Chine, où le gouvernement de Xi Jinping ambitionne de devenir la première puissance mondiale en innovation technologique, devançant les États-Unis. La journaliste Céline Galipeau a constaté sur le terrain, dans ce que plusieurs surnomment la Silicon Valley chinoise, que les citoyens peuvent désormais payer avec la paume de la main ou par reconnaissance faciale, et se faire livrer des repas par drone.
+
+    Au Canada, CBC rapporte que la compagnie aérienne Flair Airlines a confirmé un accès non autorisé à son système de réservation, après que des courriels frauduleux se faisant passer pour l'entreprise eurent été envoyés à des clients, leur demandant des informations de paiement ou de carte de crédit.
+
+    Du côté du divertissement, The Verge rapporte que le duo électronique français Justice a composé la trame sonore du jeu vidéo Grand Theft Auto Six. Selon le Verge, le groupe affirme avoir enregistré plus de musique pour ce projet que pour l'ensemble du reste de sa carrière, échelonnée sur vingt-cinq ans.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise">
+    Au Québec, La Presse rapporte que la Ville de Québec doit débourser une somme importante pour emballer les mâts de deux passerelles cyclopiétonnes dont le bois est attaqué par l'humidité et des champignons. Le dossier s'est retrouvé devant les tribunaux, la Ville poursuivant les concepteurs des structures.
+
+    À Montréal, Le Devoir rapporte que le réaménagement de l'avenue McGill College est reporté à deux mille trente-deux. La mairesse Soraya Martinez Ferrada souhaite mener de nouvelles consultations et revoir le plan du projet.
+
+    Toujours à Montréal, le Journal de Montréal rapporte qu'une dizaine de locataires ignorent s'ils se retrouveront à la rue à quelques jours de Noël, à la suite d'un sinistre survenu dans leur immeuble.
+
+    Du côté de la santé, Global News rapporte qu'un recours collectif a été lancé au Québec contre un fabricant de pilules destinées à traiter les symptômes de la ménopause, à la suite de plaintes. La Fondation canadienne de la ménopause rappelle aux personnes concernées de consulter un professionnel de la santé et de signaler tout effet secondaire à Santé Canada.
+
+    Enfin, CBC rapporte le cas d'une étudiante du Cégep Dawson, à Montréal, décrite par ses enseignants comme une élève exemplaire ayant obtenu une bourse d'excellence pour étudiants internationaux, mais qui fait face à une expulsion du pays avant même d'avoir pu obtenir son diplôme.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Selon Global News, les Whitecaps de Vancouver retournent en finale de la MLS après leur victoire en finale de la Conférence Ouest. L'équipe prévoit toutefois rester concentrée, un autre match étant déjà prévu vendredi.
+
+    Au football américain, Sportsnet rapporte que le receveur Jaxon Smith-Njigba des Seahawks de Seattle a inscrit trois touchés consécutifs face aux Giants de New York, dont un dernier d'une distance de quatre-vingt-neuf verges.
+
+    Du côté du hockey, Sportsnet s'est penché sur le jeu du jeune défenseur Cole Hutson, perçu par plusieurs comme en voie de devenir l'un des joueurs les plus créatifs de la Ligue nationale. Et selon TVA Sports, le nombre de joueurs blessés chez le Canadien de Montréal continue de peser lourd sur la masse salariale de l'équipe.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du quatorze décembre. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```

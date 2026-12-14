@@ -23,6 +23,17 @@
       <link>https://www.prestopodcast.online</link>
     </image>
     <item>
+      <title>Presto — édition du 14 décembre 2026</title>
+      <description>Au menu : Politique canadienne, International, Économie et marchés, Tech, Actualité québécoise, Sport</description>
+      <pubDate>Mon, 14 Dec 2026 01:57:27 +0000</pubDate>
+      <guid isPermaLink="false">https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-14/2026-12-14.mp3</guid>
+      <enclosure url="https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-14/2026-12-14.mp3" type="audio/mpeg" length="7414169"/>
+      <itunes:duration>684</itunes:duration>
+      <itunes:summary>Au menu : Politique canadienne, International, Économie et marchés, Tech, Actualité québécoise, Sport</itunes:summary>
+      <itunes:episode>205</itunes:episode>
+      <itunes:image href="https://www.prestopodcast.online/artwork-v2.jpg"/>
+    </item>
+    <item>
       <title>Presto — édition du 13 décembre 2026</title>
       <description>Au menu : Canada et Inde : accord commercial, International : explosion en Serbie, International : suites de l'attentat de Milwaukee, International : Israël et Moyen-Orient, Économie et marchés, Actualité québécoise et canadienne, Tech, Sport</description>
       <pubDate>Sun, 13 Dec 2026 02:02:26 +0000</pubDate>
