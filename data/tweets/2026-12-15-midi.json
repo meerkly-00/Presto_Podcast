@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-15",
+  "kind": "poll",
+  "text": "Ce matin → Trump signe des accords commerciaux avec l'Inde et le Vietnam au G20.\n\nNouveau : l'Inde s'engage à acheter 500 milliards $ de biens américains selon Al Jazeera.\n\nCes nouveaux accords commerciaux te semblent-ils plutôt bénéfiques ou risqués pour le Canada ?",
+  "poll": {
+    "options": [
+      "Bénéfiques - créent des",
+      "Risqués - augmentent la",
+      "Neutre - effet limité",
+      "Incertain - besoin de"
+    ],
+    "duration_minutes": 1440
+  }
+}
