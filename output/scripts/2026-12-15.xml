@@ -1,0 +1,85 @@
+```xml
+<script>
+  <intro>Bonjour, on est le mardi quinze décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : le sommet du G vingt en Floride, les mineurs toujours coincés en Inde, l'économie mondiale sous tension autour de l'intelligence artificielle, et un mot sur la tech et le sport.</intro>
+
+  <chapitre titre="International : sommet du G20">
+    On commence par la Floride, où se tient le sommet du G vingt, organisé dans un club de golf appartenant à Donald Trump. Selon Reuters, Donald Trump et le président chinois Xi Jinping occupent le devant de la scène alors que la trêve commerciale entre les deux pays approche de son échéance.
+
+    Selon la BBC, Donald Trump a répliqué aux critiques des dirigeants européens à l'endroit de Vladimir Poutine en affirmant, je le cite : "it takes two to tango". Fin de citation. Le président russe avait pris la parole plus tôt devant les dirigeants réunis. Selon CBC, Vladimir Poutine a affirmé devant le sommet que la guerre que mène la Russie contre l'Ukraine depuis près de cinq ans n'est pas une invasion.
+
+    Toujours selon la BBC, les États-Unis ont signé des ententes commerciales avec le Vietnam et l'Inde en marge du sommet. Donald Trump affirme que ces accords vont réduire les tarifs douaniers sur les exportations américaines et stimuler l'agriculture, la défense et l'aérospatiale aux États-Unis.
+
+    Du côté canadien, selon CBC, le premier ministre Mark Carney a profité des trois minutes qui lui étaient allouées pour son discours d'ouverture afin d'énumérer les ententes commerciales signées par le Canada avec d'autres partenaires depuis que la relation commerciale bilatérale avec les États-Unis s'est détériorée. La Presse note d'ailleurs, dans une chronique sur l'héritage de l'ancien premier ministre Paul Martin, mort cette semaine, que Donald Trump a relégué Mark Carney à l'arrière-plan lors du sommet.
+
+    Selon le Financial Times, la présence de Vladimir Poutine au sommet du G vingt éclipse en bonne partie le sommet de Miami organisé par Donald Trump. En Italie, Reuters rapporte que l'opposition n'est pas parvenue à s'entendre sur la question ukrainienne, ce qui affaiblit sa capacité à contester la position de la première ministre Giorgia Meloni.
+  </chapitre>
+
+  <chapitre titre="International : mineurs piégés en Inde">
+    En Inde, au moins cinquante mineurs restent coincés sous terre, trente-six heures après l'explosion d'une mine de charbon dans l'État du Bengale occidental survenue dimanche. Selon Al Jazeera et la BBC, les équipes de sauvetage intensifient leurs efforts, mais doivent composer avec des débris et des gaz toxiques. La BBC rapporte un mélange d'espoir et d'angoisse chez les familles des personnes prises au piège.
+  </chapitre>
+
+  <chapitre titre="International : Moyen-Orient">
+    En Israël, Al Jazeera rapporte que le nouveau gouvernement de Gadi Eisenkot a promis une rupture avec l'ère Netanyahou, mais que peu de changements sont visibles sur le terrain à Gaza, où les pertes de vies se poursuivent.
+
+    CBC rapporte qu'un nouveau-né a survécu à une frappe aérienne après avoir été transpercé par des éclats d'obus dans le ventre de sa mère. Les médecins examinaient le corps d'une femme palestinienne enceinte, tuée avec son mari pendant leur sommeil à Khan Younès samedi, lorsqu'ils ont détecté des signes vitaux chez le bébé. Une césarienne a permis de sortir l'enfant, un garçon.
+
+    Au Royaume-Uni, Al Jazeera rapporte qu'un avocat associé au mouvement Palestine Action conteste des accusations d'outrage au tribunal, après avoir prononcé une plaidoirie finale jugée contraire à une ordonnance d'un juge.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où l'incertitude entourant les valorisations du secteur de l'intelligence artificielle continue de dominer. Selon Reuters, les actions européennes reculent alors que les doutes persistent sur l'intelligence artificielle et que le dollar américain se raffermit. Toujours selon Reuters, les marchés demeurent instables et les investisseurs restent dans l'incertitude au sujet de Nvidia, ce qui entretient le flou sur l'expansion du secteur.
+
+    Selon Bloomberg, les actions technologiques asiatiques pourraient toutefois trouver un appui après les résultats d'Oracle, supérieurs aux attentes. Reuters Business précise cependant que le carnet de commandes contractées d'Oracle a reculé malgré la signature de nouvelles ententes totalisant quarante-deux milliards de dollars américains. The Economist se demande si Oracle, sous la direction de Larry Ellison, mise la totalité de son avenir sur sa relation avec OpenAI, une expansion coûteuse dans l'infonuagique qui inquiète les investisseurs.
+
+    Toujours selon Bloomberg, la frénésie de financement entourant l'intelligence artificielle est en train de bouleverser une dynamique boursière vieille de vingt ans. En Chine, Bloomberg rapporte que la production industrielle a ralenti de façon inattendue, alors que les difficultés de croissance du pays persistent. Toujours selon le Financial Times, les coûts d'emprunt chinois tombent à des creux records, les investisseurs misant sur un scénario de déflation.
+
+    Du côté des matières premières, le Wall Street Journal rapporte que les contrats à terme sur le pétrole ont peu varié, les risques dans le golfe Persique venant tempérer les craintes de surabondance de l'offre. Toujours selon le Wall Street Journal, les contrats à terme sur l'or prolongent leurs pertes, dans un contexte de dollar américain fort et de perspectives de la Réserve fédérale américaine jugées plus restrictives. Bloomberg précise par ailleurs que la Banque centrale d'Australie a vendu environ trente-six tonnes d'or, soit un peu moins de la moitié de ses réserves.
+
+    Au Canada, selon BNN Bloomberg, la Banque du Canada pourrait maintenir son taux directeur inchangé après la publication du dernier rapport sur l'inflation. Toujours selon BNN Bloomberg, les ventes manufacturières ont atteint un sommet record en octobre, selon Statistique Canada. Du côté du marché immobilier, CBC rapporte que les ventes de maisons au pays ont reculé de huit virgule trois pour cent par rapport à l'an dernier, dans un contexte de hausses de taux d'intérêt qui pèsent sur un marché déjà ralenti. Le prix moyen d'une maison a aussi légèrement diminué.
+
+    Au Québec, l'Institut du Québec publie une étude sur les retombées possibles pour la province des dépenses majeures annoncées en défense, selon Les Affaires. Toujours au Québec, le Journal de Montréal rapporte que la ministre fédérale Mélanie Joly a interpellé Loblaw sur le prix de l'épicerie, lui demandant de baisser ses prix.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    À Montréal, selon Le Devoir, l'administration Martinez Ferrada change de stratégie pour réduire les effectifs dans les arrondissements. En juin, la Ville avait décrété l'abolition d'un poste vacant sur deux, avant de reculer en septembre face à la contestation.
+
+    Au Québec, Radio-Canada rapporte qu'un avocat a mis en demeure la ministre de l'Immigration, madame Gentilcore, après le report du plan d'immigration du Québec. L'avocat lui demande de rassurer les ressortissants étrangers qui souhaitent s'installer dans la province.
+
+    Toujours selon Radio-Canada, l'entreprise de sécurité GardaWorld pourrait recevoir jusqu'à deux milliards quatre cents millions de dollars supplémentaires de la part de l'agence américaine de l'immigration et des douanes, l'ICE, à la suite de deux nouvelles ententes signées à la fin septembre.
+
+    Au chapitre des transports, Radio-Canada rapporte que Transport Canada resserre ses règles entourant les bagages enregistrés dans les aéroports, avec de nouvelles étiquettes conçues pour révéler toute manipulation frauduleuse.
+
+    Du côté du transport aérien, Global News rapporte que les pilotes de Porter ont déposé un préavis de soixante-douze heures, amorçant un compte à rebours vers une possible grève, dans le cadre des négociations pour une première convention collective avec l'entreprise torontoise.
+
+    Sur le plan environnemental, La Presse rapporte que le Canada a désigné pour la première fois en plus de cent ans une espèce d'oiseau comme éteinte. Le courlis esquimau, autrefois abondant, n'a pas été aperçu nulle part dans le monde depuis mille neuf cent soixante-trois.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, Ars Technica rapporte que l'une des vulnérabilités Windows les plus critiques jamais répertoriées continue d'être exploitée massivement. La faille, surnommée NemesIIS, affiche une gravité de neuf virgule huit sur dix et touche le logiciel serveur web IIS inclus dans Windows. Selon des chercheurs de la firme Huntress, plus de trois mille serveurs répartis dans deux mille sept cent vingt-quatre organisations clientes ont été compromis. Des attaques ont permis d'infecter jusqu'à quatre-vingt-dix sites gouvernementaux américains, et près de six cents installations malveillantes ont été retrouvées sur des infrastructures commerciales, éducatives, gouvernementales et de santé.
+
+    Toujours en tech, le Verge rapporte qu'un groupe de vingt-quatre procureurs généraux d'États américains poursuit le gouvernement fédéral pour bloquer une règle qui permettrait aux marchés de prédiction, comme Kalshi et Polymarket, d'offrir des paris sportifs. Les procureurs soutiennent que la Commodity Futures Trading Commission n'a pas l'autorité nécessaire pour imposer cette règle, qui outrepasserait les lois des États sur les jeux de hasard.
+
+    Reuters rapporte en exclusivité que Nvidia a suspendu l'envoi vers la Chine de plusieurs puces d'intelligence artificielle pourtant conformes aux règles d'exportation américaines, selon des sources de l'agence.
+
+    Du côté du transport autonome, le Verge rapporte que l'entreprise Kodiak a lancé des opérations quotidiennes de camionnage sans chauffeur de sécurité entre Dallas et Houston, pour le compte d'Ikea. Le premier trajet sans supervision humaine a eu lieu le cinq décembre, après quatre ans de tests supervisés totalisant environ huit cent mille milles parcourus.
+
+    Enfin, Ars Technica rapporte que SpaceX prévoit lancer son seizième vol d'essai de Starship dès dimanche prochain, sous réserve d'une approbation réglementaire, avec des ajustements pour mieux récupérer le propulseur Super Heavy.
+  </chapitre>
+
+  <chapitre titre="Crypto">
+    Un mot sur le bitcoin. The Economist se penche sur la question de savoir si la cryptomonnaie est vraiment en déclin, dans un contexte où les inquiétudes entourant les valorisations technologiques au sens large continuent de peser sur le sentiment des investisseurs.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Au hockey, Global News rapporte que Dylan Larkin a inscrit un but et ajouté deux mentions d'aide, menant les Canadiens de Montréal vers une victoire de quatre à un contre les Oilers d'Edmonton, mettant fin à une série de sept victoires consécutives pour l'équipe albertaine. Toujours selon Sportsnet, le jeu des unités spéciales des Canadiens continue de s'améliorer et alimente cette séquence positive.
+
+    Du côté de Vancouver, Sportsnet rapporte que les Canucks ont trouvé des éléments positifs malgré une défaite de cinq à deux contre les Sharks de San Jose, l'équipe ayant largement dominé le jeu sans que le pointage ne le reflète.
+
+    À Toronto, Sportsnet rapporte que les Raptors peinent à soutenir Scottie Barnes, les espoirs de séries éliminatoires s'amenuisant après une perte de terrain face aux Hornets.
+
+    Enfin, Global News rapporte que l'avenir des Whitecaps de Vancouver à leur domicile actuel reste incertain, aucune entente n'étant en place au-delà de la saison deux mille vingt-sept, ce qui complique la recherche de propriétaires locaux.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du mardi quinze décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```

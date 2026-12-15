@@ -23,6 +23,17 @@
       <link>https://www.prestopodcast.online</link>
     </image>
     <item>
+      <title>Presto — édition du 15 décembre 2026</title>
+      <description>Au menu : International : sommet du G20, International : mineurs piégés en Inde, International : Moyen-Orient, Économie et marchés, Actualité québécoise et canadienne, Tech, Crypto, Sport</description>
+      <pubDate>Tue, 15 Dec 2026 11:00:54 +0000</pubDate>
+      <guid isPermaLink="false">https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-15/2026-12-15.mp3</guid>
+      <enclosure url="https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-15/2026-12-15.mp3" type="audio/mpeg" length="7911707"/>
+      <itunes:duration>730</itunes:duration>
+      <itunes:summary>Au menu : International : sommet du G20, International : mineurs piégés en Inde, International : Moyen-Orient, Économie et marchés, Actualité québécoise et canadienne, Tech, Crypto, Sport</itunes:summary>
+      <itunes:episode>206</itunes:episode>
+      <itunes:image href="https://www.prestopodcast.online/artwork-v2.jpg"/>
+    </item>
+    <item>
       <title>Presto — édition du 14 décembre 2026</title>
       <description>Au menu : Politique canadienne, International, Économie et marchés, Tech, Actualité québécoise, Sport</description>
       <pubDate>Mon, 14 Dec 2026 01:57:27 +0000</pubDate>
