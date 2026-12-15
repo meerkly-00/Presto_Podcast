@@ -1,50 +1,54 @@
 {
-  "generated_at": "2026-12-14T04:08:29.859855+00:00",
+  "generated_at": "2026-12-15T10:34:33.430844+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Décès de Paul Martin",
-      "fait": "L'ancien premier ministre du Canada Paul Martin est décédé à l'âge de 88 ans. Selon Radio-Canada et Reuters, il a été premier ministre de décembre 2003 à février 2006 et ministre des Finances reconnu pour sa lutte contre le déficit."
+      "sujet": "Sommet G20 en Floride",
+      "fait": "Le sommet du G20 se déroule au club de golf de Donald Trump en Floride. Selon BBC World, Trump déclare « it takes two to tango » pour mettre fin à la guerre en Ukraine, en réaction aux critiques des dirigeants européens envers Poutine."
+    },
+    {
+      "sujet": "Accord commercial États-Unis-Vietnam-Inde",
+      "fait": "Selon BBC World, les États-Unis ont signé des accords commerciaux avec le Vietnam et l'Inde au G20. Trump affirme que ces accords réduiraient les tarifs sur les exportations américaines et stimuleraient l'agriculture, la défense et l'aérospatiale."
+    },
+    {
+      "sujet": "Accord commercial Canada-Inde",
+      "fait": "Selon CBC World, un accord commercial a été signé entre le Canada et l'Inde le week-end. Des experts déclarent être largement incapables de donner un verdict final en raison du manque de détails sur les taux tarifaires et les quotas proposés."
+    },
+    {
+      "sujet": "Ventes de maisons au Canada",
+      "fait": "Selon CBC, les ventes de maisons ont baissé de 8,3 % comparé à l'année précédente en novembre 2026. Le prix moyen des maisons a également diminué, selon une association immobilière."
+    },
+    {
+      "sujet": "Retraits d'or de la banque australienne",
+      "fait": "Selon Bloomberg, la banque centrale australienne (RBA) a vendu environ 36 tonnes d'or, soit un peu moins de la moitié de ses réserves."
+    },
+    {
+      "sujet": "Production industrielle en Chine",
+      "fait": "Selon Bloomberg, la production industrielle chinoise s'est ralentie de façon inattendue, reflétant les difficultés de croissance du pays."
+    },
+    {
+      "sujet": "Coûts d'emprunt en Chine",
+      "fait": "Selon Financial Times, les coûts d'emprunt en Chine ont atteint des niveaux historiquement bas alors que les investisseurs parient sur la déflation."
+    },
+    {
+      "sujet": "Mineurs bloqués en Inde",
+      "fait": "Selon BBC World et Al Jazeera, plus de 50 mineurs sont bloqués sous terre après une explosion dans une mine de charbon en Inde le dimanche. Le gaz toxique et la profondeur de la mine entravent les efforts de sauvetage."
     },
     {
       "sujet": "Tremblement de terre en Chine",
-      "fait": "Un séisme de magnitude importante a frappé la province du Gansu en Chine nordwest le 14 décembre à 5h13 du matin local. Selon Al Jazeera et CBC, le bilan s'élève à au moins 37 à 39 morts et 88 blessés, avec plusieurs habitations effondrées."
+      "fait": "Selon Al Jazeera, un tremblement de terre meurtrier dans la province du Gansu a laissé plus de 7 000 personnes sans abri, qui se réfugient sous des tentes dans le froid intense."
     },
     {
-      "sujet": "Cyberattaques par IA en Australie",
-      "fait": "Le premier ministre australien Albanese appelle à une supervision humaine face à l'escalade des cyberattaques alimentées par l'IA. Selon Al Jazeera, les données de millions de personnes ont été exposées dans une vague de piratages, l'opposition déclarant que l'Australie est 'sous siège cyber'."
+      "sujet": "Embargo Nvidia sur les puces IA",
+      "fait": "Selon Reuters, Nvidia a suspendu les expéditions vers la Chine de plusieurs puces IA qui respectent les règles d'exportation américaines."
     },
     {
-      "sujet": "Explosion dans une mine indienne",
-      "fait": "Une explosion s'est produite dimanche soir dans une mine de charbon du Bengale-Occidental en Inde. Selon Al Jazeera, 40 mineurs sont craints disparus et deux décès sont rapportés par les médias locaux, avec des opérations de sauvetage en cours."
+      "sujet": "Contrats GardaWorld avec l'ICE américain",
+      "fait": "Selon Radio-Canada, l'entreprise GardaWorld pourrait recevoir jusqu'à 2,4 milliards de dollars supplémentaires de la part de l'agence américaine ICE (Immigration and Customs Enforcement) après avoir signé deux nouvelles ententes en septembre 2026."
     },
     {
-      "sujet": "Explosion en Serbie",
-      "fait": "Le bilan de décès suite à une explosion à Barič en Serbie est passé à 14 morts, avec plus de 1.700 blessés et des milliers de personnes toujours déplacées. Selon BBC World, la cause de l'explosion reste inconnue et les autorités ont mis en garde contre la spéculation."
-    },
-    {
-      "sujet": "Accident piétonnier à Québec",
-      "fait": "Un piéton de 80 ans a été happé par un véhicule à Québec le 13 décembre vers 15h, sur le boulevard Cloutier. Selon Le Devoir, l'homme se trouve dans un état critique, inconscient à l'arrivée des secours."
-    },
-    {
-      "sujet": "Faille de sécurité Flair Airlines",
-      "fait": "Flair Airlines confirme un accès non autorisé à son système de réservation tiers ayant permis l'envoi d'emails frauduleux usurpant l'identité de la compagnie. Selon CBC, ces messages demandaient à des clients des informations de paiement et de carte de crédit."
-    },
-    {
-      "sujet": "Action en classe contre Prometrium",
-      "fait": "Une action collective a été lancée au Québec contre le fabricant de Prometrium, un médicament pour la ménopause. Selon Global News, cette action fait suite à des plaintes de consommateurs concernant le produit."
-    },
-    {
-      "sujet": "Incursion technologique chinoise",
-      "fait": "Selon Radio-Canada, la Chine développe rapidement des technologies incluant l'IA et la robotique dans sa Silicon Valley, avec paiement par paume de main et reconnaissance faciale, ainsi que livraison de repas par drone."
-    },
-    {
-      "sujet": "Marché asiatique et craintes IA",
-      "fait": "Les marchés boursiers asiatiques rebondissent avec attention portée sur les banques centrales et Nvidia. Selon Reuters, les craintes concernant l'IA persistent sur les marchés."
-    },
-    {
-      "sujet": "Situation politique française",
-      "fait": "David Lisnard connaît une montée électorale qui perturbe la course présidentielle française. Selon The Economist, 'Lisnardmania' dynamise le centre de la politique française."
+      "sujet": "Espèce d'oiseau disparue au Canada",
+      "fait": "Selon La Presse, pour la première fois en plus de 100 ans, le Canada a désigné une espèce d'oiseau éteinte : le courlis esquimau, autrefois abondant, n'a pas été aperçu dans le monde depuis 1963."
     }
   ]
 }
