@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-16T06:20:27.293869+00:00",
+  "generated_at": "2026-12-16T21:31:59.835187+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Sommet G20 à Miami",
-      "fait": "Le sommet de deux jours organisé à la station de golf de Trump s'est terminé avec la guerre en Ukraine dominant les discussions, selon la BBC. Peu de progrès a été réalisé sur la régulation de l'IA."
+      "sujet": "Cour suprême américaine - Trump",
+      "fait": "La Cour suprême américaine a accepté d'entendre l'appel de Trump dans l'affaire E. Jean Carroll. Selon la BBC, le président avait été condamné en 2024 à payer 83 millions de dollars pour diffamation."
     },
     {
-      "sujet": "Coopération sino-américaine sur les puces",
-      "fait": "Xi et Trump ont convenu de coopérer dans le secteur des puces électroniques selon Pékin, rapporte Radio-Canada. Washington restreint les exportations de puces avancées vers la Chine depuis 2022."
+      "sujet": "Réglementation de l'IA au Canada",
+      "fait": "Le ministre Mark Carney a discuté de réglementation de l'IA avec Anthropic et OpenAI. Selon Global News, les discussions ont porté sur la capacité des modèles d'IA actuels à améliorer leurs capacités à un rythme exponentiel."
     },
     {
-      "sujet": "Accord commercial UE-Inde",
-      "fait": "L'UE et l'Inde s'apprêtent à signer un accord commercial, rapporte Al Jazeera. Les négociations, commencées en 2007, ont connu plusieurs suspensions dues à des désaccords."
+      "sujet": "Menaces iraniennes au Canada",
+      "fait": "Les services de renseignement canadiens ont constaté une hausse fulgurante des menaces reliées à l'Iran en 2026. Selon La Presse, un projet d'attentat meurtrier aurait été déjoué et des fusillades en Ontario semblent porter la marque du régime iranien."
     },
     {
-      "sujet": "Accident aérien LaGuardia mars 2026",
-      "fait": "Deux contrôleurs aériens ont été congédiés pour avoir quitté la tour de contrôle de LaGuardia une heure avant la fin de leur quart, selon Radio-Canada et Global News. Seuls deux contrôleurs étaient présents au lieu des quatre requis lors de la collision mortelle d'un avion Air Canada avec un camion de pompiers le 22 mars, qui a tué deux pilotes."
+      "sujet": "Casques bleus tués en Syrie",
+      "fait": "Quatre Casques bleus népalais ont été tués par un tir d'artillerie israélien en Syrie. Selon la BBC, l'armée israélienne affirme que le tir était involontaire et fera l'objet d'une enquête approfondie."
     },
     {
-      "sujet": "Explosion de mine en Inde",
-      "fait": "Le bilan des morts d'une explosion dans une mine indienne s'élève à au moins 18 personnes, rapporte Al Jazeera. Des sauveteurs ont récupéré sept corps supplémentaires."
+      "sujet": "Coupe du monde de football 2030",
+      "fait": "La FIFA a confirmé que la Coupe du monde 2030 se déroulera avec 48 équipes. Selon Le Devoir, le Maroc, le Portugal et l'Espagne sont automatiquement qualifiés comme pays hôtes, ainsi que l'Argentine, le Paraguay et l'Uruguay pour trois matches d'ouverture centenaires."
     },
     {
-      "sujet": "Saisie de cocaïne en Colombie",
-      "fait": "La marine colombienne, appuyée par les forces américaines, a saisi 3,4 tonnes de cocaïne dissimulées dans un semi-sous-marin dans l'océan Pacifique, selon Al Jazeera."
+      "sujet": "Prisonniers de conscience militaires américains",
+      "fait": "Le Pentagone a approuvé la première libération pour objection de conscience liée à la guerre en Iran. Selon Al Jazeera, le Center on Conscience and War a conseillé plus de 200 militaires depuis le début de la guerre."
     },
     {
-      "sujet": "Crise de l'itinérance à Montréal",
-      "fait": "La ministre québécoise Camille Pellerin-Forget s'engage à rencontrer les dirigeants de la STM pour trouver des solutions à la crise de l'itinérance qui submerge les constables spéciaux du métro, selon La Presse."
+      "sujet": "Journalistes emprisonnés dans le monde",
+      "fait": "Le nombre de journalistes emprisonnés dans le monde s'élève à 341 en fin 2026. Selon Le Devoir, plus de la moitié sont détenus sous des accusations d'atteinte à la sûreté de l'État."
     },
     {
-      "sujet": "Fraude pandémique au Canada",
-      "fait": "Douze personnes font face à des accusations criminelles liées à des demandes frauduleuses à un programme de subvention salariale d'urgence d'une valeur totale de plus de 9 millions de dollars, selon la CBC et l'Agence du revenu du Canada."
+      "sujet": "Israël et emprisonnement de journalistes",
+      "fait": "Israël est le deuxième pire emprisonneur de journalistes au monde en 2026. Selon Al Jazeera, 37 journalistes, tous palestiniens, sont en détention israélienne."
     },
     {
-      "sujet": "Événements météorologiques extrêmes 2026",
-      "fait": "Environnement Canada affirme que 2026 a connu tous les extrêmes meteorologiques, avec le Québec relativement épargné mais l'Ontario et l'Ouest canadien fortement touchés, selon La Presse et Radio-Canada."
+      "sujet": "Loi fédérale projets d'intérêt national",
+      "fait": "Le projet de loi C-39 sur les projets d'intérêt national a été sanctionné au Canada. Selon Radio-Canada, des assouplissements réglementaires permettront d'accélérer des projets d'infrastructure."
     },
     {
-      "sujet": "Approbation FDA test sanguin cancer",
-      "fait": "La FDA a approuvé un test sanguin pour détecter des dizaines de types de cancer chez les personnes de 50 ans et plus, rapporte Ars Technica. Cependant, le test a échoué dans un grand essai clinique et a manqué 65 % des cancers dans un essai plus petit."
+      "sujet": "Recrutement pour l'armée russe via l'IA",
+      "fait": "La Russie a utilisé des outils d'IA de la Silicon Valley pour recruter des étrangers afin de combattre en Ukraine. Selon Ars Technica, Anthropic, OpenAI et Meta ont découvert et perturbé cette campagne de recrutement utilisant des images générées par IA sur les réseaux sociaux."
     },
     {
-      "sujet": "Documents secrets Nouvelle-France déchiffrés",
-      "fait": "Des documents historiques signés par le gouverneur Vaudreuil décrivant la situation désespérée de la Nouvelle-France en 1759 ont été déchiffrés par l'IA, selon Le Devoir."
+      "sujet": "Vision Pro Apple - disponibilité réduite",
+      "fait": "Le Vision Pro n'est plus disponible pour retrait en magasin dans presque tous les Apple Stores américains. Selon Bloomberg rapporté par The Verge, seulement 3 des 269 magasins américains d'Apple proposent encore le retrait en ligne avec des délais jusqu'en février."
     },
     {
-      "sujet": "Plan cyberrésilience Canada",
-      "fait": "Le gouvernement canadien a publié son 'Plan d'action pour renforcer la cyberrésilience du Canada' incluant des conseils d'urgence comme avoir de l'argent comptant, selon Radio-Canada."
+      "sujet": "Accord Google écoles et intelligence artificielle",
+      "fait": "Google a accepté de laisser les écoles utilisant son moteur de recherche opter pour refuser l'IA. Selon Associated Press, cet accord fait suite à un règlement de 1 milliard de dollars."
     }
   ]
 }
