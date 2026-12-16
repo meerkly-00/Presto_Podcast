@@ -1,0 +1,99 @@
+# Script Presto — mercredi 16 décembre 2026
+
+```xml
+<script>
+  <intro>Bonjour, on est le mercredi seize décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : la conclusion du sommet du G vingt à Miami et ses suites pour le Canada, la guerre en Ukraine, l'accident de LaGuardia et le congédiement de deux contrôleurs aériens, l'actualité québécoise et canadienne, l'économie et les marchés, et la tech, avec un mot sur l'intelligence artificielle.</intro>
+
+  <chapitre titre="International : le G20 et ses suites">
+    On commence par la Floride, où s'est terminé le sommet du G vingt, tenu dans un club de golf appartenant à Donald Trump. Selon la BBC, le président américain a clôturé la rencontre en affirmant que Vladimir Poutine veut un accord pour mettre fin à la guerre en Ukraine, mais que Volodymyr Zelensky, lui, n'en veut pas. La BBC rapporte que ces deux jours de discussions ont été dominés par la guerre en Ukraine, et qu'ils ont donné peu d'avancées sur la régulation de l'intelligence artificielle. Toujours selon la BBC, le sommet a exposé des divisions entre Donald Trump et ses alliés sur la question russe.
+
+    Dans une sortie remarquée, Reuters rapporte que Volodymyr Zelensky s'est dit prêt à quitter le pouvoir si cela permettait de mettre fin à la guerre. En anglais, je le cite : "Zelenskiy says he would be willing to step down if Russia ends the war." Fin de citation.
+
+    Sur le terrain, la BBC rapporte aussi que la Russie et l'Ukraine ont entamé le plus important échange de prisonniers de la guerre. La première phase a eu lieu mardi en Biélorussie, à la suite d'une entente conclue le mois dernier lors de pourparlers à Abou Dabi.
+
+    Du côté commercial, Reuters rapporte que le représentant américain au Commerce, Jamieson Greer, a affirmé que l'entente conclue entre le Brésil, le Canada et le Mexique ne fera pas fléchir la position des États-Unis dans leurs propres négociations. Toujours selon Reuters, le Mexique quitte le sommet sans entente commerciale avec Washington, alors que les tarifs douaniers continuent de peser sur ses manufacturiers.
+
+    Pour le Canada, Radio-Canada rapporte que le premier ministre Mark Carney a vanté la diversification des échanges commerciaux canadiens lors du sommet. Un partenariat entre le Canada, le Mexique et le Brésil doit notamment couvrir l'accès aux minéraux critiques. La Presse précise que Mark Carney souhaite aussi conclure un accord de libre-échange avec le Brésil, une démarche qui s'ajoute à l'entente récente avec l'Inde. Selon La Presse, les négociations entre le Canada et les États-Unis, elles, continuent de piétiner.
+
+    Enfin, BNN Bloomberg rapporte que Donald Trump s'est dit ouvert à des discussions sur des garde-fous entourant l'intelligence artificielle, tout en rejetant l'idée d'une réglementation mondiale large du secteur.
+  </chapitre>
+
+  <chapitre titre="International : autres nouvelles">
+    En Serbie, CBC fait le point sur les suites de la catastrophe industrielle survenue samedi près de Belgrade. Dans le village de Baric, les résidents se sentent toujours vulnérables après ce que la population locale a qualifié de tsunami d'explosions à l'usine de munitions.
+
+    Aux États-Unis, l'Associated Press rapporte qu'un grand jury fédéral a refusé d'inculper l'ancien directeur du FBI James Comey dans un dossier de fuite d'informations classifiées. CBC précise qu'il s'agit d'un nouveau revers pour l'administration Trump, qui poursuit ce dossier contre son ancien adversaire depuis plusieurs mois.
+
+    Toujours aux États-Unis, CBC rapporte qu'un agent fédéral a été inculpé pour la mort d'Alex Pretti, une infirmière en soins intensifs tuée en janvier lors d'une opération d'immigration ordonnée par la Maison-Blanche à Minneapolis. Cette intervention avait provoqué des manifestations quotidiennes dans la ville.
+
+    En Australie, l'Associated Press rapporte qu'une cyberattaque a vidé les tablettes et paralysé les commandes en ligne de la chaîne d'épicerie Woolworths.
+
+    Un mot sur un dossier judiciaire inusité : Al Jazeera rapporte qu'un soldat américain a été accusé d'avoir utilisé des informations privilégiées pour miser sur la plateforme Polymarket au sujet de l'opération qui a mené à la capture du dirigeant vénézuélien Nicolas Maduro. Il aurait empoché environ quatre cent mille dollars américains. L'accusé nie tout acte répréhensible.
+
+    Et du côté de l'intelligence artificielle, Al Jazeera rapporte que les entreprises Anthropic, OpenAI et Meta affirment avoir démantelé un réseau qui utilisait leurs services pour recruter des combattants étrangers pour l'armée russe.
+  </chapitre>
+
+  <chapitre titre="Politique canadienne et actualité québécoise">
+    À New York, Radio-Canada rapporte qu'une note du bureau de l'inspecteur général du département américain des Transports a révélé que deux contrôleurs aériens ont été congédiés à la suite de la collision mortelle d'un avion d'Air Canada à l'aéroport LaGuardia en mars dernier. Selon cette note, seulement deux contrôleurs étaient en poste dans la tour au moment de l'accident, alors que quatre auraient normalement dû être présents. Deux d'entre eux avaient quitté les lieux avant la fin de leur quart de travail. Global News précise que six contrôleurs au total ont été congédiés pour fraude liée aux cartes de temps dans le cadre de cette enquête. L'avion d'Air Canada, un jet régional transportant soixante-seize personnes en provenance de Montréal, était entré en collision avec un véhicule d'urgence après son atterrissage. Les deux pilotes, Antoine Forest et Mackenzie Gunther, avaient trouvé la mort. Il s'agissait du premier accident mortel à LaGuardia depuis trente-quatre ans.
+
+    À Ottawa, Le Devoir rapporte que le gouvernement fédéral a adopté un plan pour freiner la montée de l'antisémitisme. Le ministre Marc Miller a reconnu que le problème ne réside pas dans un manque de preuves. La Presse précise que le Conseil consultatif sur les droits, l'égalité et l'inclusion du gouvernement fédéral avait demandé la création d'un comité de pilotage sur la lutte contre le racisme et la tenue de davantage de réunions pour faire face à la montée de la haine antisémite.
+
+    Toujours à Ottawa, Le Devoir rapporte que le gouvernement fédéral suggère aux Canadiens de se préparer à faire face à des cyberattaques, notamment en conservant de l'argent comptant et une copie papier de leurs renseignements importants. Radio-Canada précise que cette recommandation s'inscrit dans le nouveau plan d'action pour renforcer la cyberrésilience du Canada, dans un contexte de menaces liées à la Chine et à la Russie.
+
+    Par ailleurs, Le Devoir rapporte que le directeur parlementaire du budget a révélé qu'Ottawa n'a pas réussi à débloquer les milliards de dollars de dépenses prévues. Selon Annette Ryan, les crédits non utilisés par les ministères fédéraux ont atteint neuf milliards de dollars au cours du dernier exercice financier.
+
+    Au Québec, La Presse et Radio-Canada rapportent qu'Environnement et Changement climatique Canada a dévoilé son classement annuel des dix événements météorologiques les plus marquants de l'année. L'Ontario et l'Ouest canadien ont été fortement touchés, alors que le Québec a été plutôt épargné. Radio-Canada précise que le gouvernement fédéral attribue désormais officiellement ces phénomènes extrêmes aux changements climatiques.
+
+    Toujours au Québec, Le Devoir rapporte que la Société québécoise des infrastructures doit mettre fin à un contrat après avoir été épinglée pour favoritisme. Un gestionnaire a été suspendu, et le ministre Nicolas Marceau a qualifié la situation d'inadmissible.
+
+    Du côté de l'éducation, La Presse rapporte que le Parti libéral du Québec estime que l'enseignement supérieur doit être au menu des états généraux sur l'éducation. Le cabinet du ministre responsable du dossier, Joël Arseneau, répond que les intervenants pourront s'exprimer, mais que leur ordre d'enseignement n'est pas prévu aux discussions.
+
+    En Colombie-Britannique, Global News rapporte que le chef de police de Kelowna a été remplacé à la suite d'un différend public sur les ressources policières. La Ville a aussi demandé une rencontre avec des hauts dirigeants de la GRC après la publication d'un texte d'opinion du chef sortant.
+
+    Enfin, le Journal de Montréal rapporte que des perquisitions simultanées ont eu lieu dans plusieurs villes du Québec dans le cadre d'une enquête sur le trafic de cocaïne liée au crime organisé.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie. Selon Reuters, les actions américaines ont clôturé en baisse mardi, les titres du secteur de l'énergie ayant pesé sur l'ensemble du marché, même si le titre d'Oracle a progressé. Bloomberg rapporte par ailleurs que Nvidia aurait fourni le financement d'équipement de quinze virgule sept milliards de dollars accordé à Oracle, selon des informations de Semafor.
+
+    En Asie, Bloomberg rapporte que les marchés s'apprêtaient à reculer mercredi, les paris des investisseurs sur une hausse de taux de la Réserve fédérale américaine se renforçant.
+
+    En Chine, Bloomberg rapporte que la production industrielle a ralenti de façon inattendue en novembre, alors que les difficultés de croissance du pays s'accentuent. The Economist, de son côté, estime que l'économie chinoise continuera de peiner en deux mille vingt-sept, entre guerres commerciales et faiblesse de l'emploi, malgré les succès du pays dans les hautes technologies.
+
+    Du côté des banques centrales, Bloomberg rapporte que la Banque de réserve d'Australie a vendu environ trente-six tonnes d'or, soit un peu moins de la moitié de ses réserves. Le Financial Times confirme que la banque centrale australienne a cédé près de la moitié de ses réserves d'or.
+
+    Aux États-Unis et en Inde, le Wall Street Journal rapporte que les deux pays ont signé un accord commercial, même si les détails sur les tarifs douaniers restent à préciser.
+
+    En Italie, le Financial Times rapporte que le gouvernement de Giorgia Meloni a dilué une taxe de sortie impopulaire visant les entreprises qui quittent le pays.
+
+    Au Canada, BNN Bloomberg rapporte que les passagers de Porter Airlines élaborent des plans de rechange alors qu'une possible grève des pilotes se profile. Toujours selon BNN Bloomberg, Starbucks prévoit rénover une centaine de cafés canadiens avec un nouveau comptoir à espresso et un aménagement renouvelé.
+
+    À Calgary, Global News rapporte que la société Enmax, propriété de la Ville, se dit surprise par l'octroi d'un contrat de soixante-quatorze millions de dollars pour des services de facturation.
+
+    Et au Québec, Les Affaires rapporte qu'un avis a été émis concernant la présence non déclarée de soya dans plusieurs variétés de pains vendues par l'entreprise Produit Pita Achtaroute.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, la BBC rapporte des propos marquants du cofondateur d'Anthropic, Jack Clark, qui affirme que le point où les humains ne peuvent plus suivre le rythme de l'intelligence artificielle est désormais atteint. Selon lui, ce qu'on appelle la singularité, longtemps annoncée par des figures de proue du domaine, est en cours.
+
+    Toujours en intelligence artificielle, The Verge rapporte que le New York Times a conclu une entente de licence avec Google, permettant à l'entreprise d'entraîner ses modèles sur les articles du quotidien et d'en inclure des résumés et extraits dans ses produits d'intelligence artificielle. Il s'agit de la deuxième entente de ce type pour le New York Times, qui avait déjà conclu un accord similaire avec Amazon l'an dernier. Le quotidien poursuit par ailleurs des recours judiciaires contre OpenAI, Microsoft, Perplexity et SpaceX, leur reprochant de produire des copies quasi identiques de ses textes.
+
+    Google a aussi annoncé Lyria 4, un modèle de génération musicale par intelligence artificielle capable de créer jusqu'à cinq minutes de contenu audio, rapporte Ars Technica. Selon l'équipe DeepMind, le modèle planifie la structure d'une chanson avant de générer la moindre note.
+
+    Ars Technica rapporte également que les coûts de matériel informatique de la fondation Wikimedia, qui chapeaute Wikipédia, ont triplé en raison de la demande concurrente des centres de données dédiés à l'intelligence artificielle. Les achats annuels de matériel sont passés d'environ quatre à cinq millions de dollars les dernières années à treize millions de dollars cette année.
+
+    Enfin, Ars Technica rapporte que la Food and Drug Administration américaine a approuvé un test sanguin pour la détection de plusieurs types de cancer chez les personnes de cinquante ans et plus, malgré le fait que ce test a échoué à détecter les cancers de façon précoce dans un essai clinique de grande envergure, et qu'il a manqué soixante-cinq pour cent des cas dans un essai de plus petite taille. Des experts se montrent prudents face à cette approbation.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. À Winnipeg, Sportsnet rapporte que Viggo Bjorck a inscrit l'unique but de la fusillade pour donner la victoire aux Jets contre les Blues de Saint-Louis, par la marque de deux à un. Stuart Skinner a réalisé trente-quatre arrêts dans son premier départ en plus d'une semaine.
+
+    À Toronto, Sportsnet rapporte que les Maple Leafs se sont inclinés en prolongation contre le Wild du Minnesota, par la marque de trois à deux, après avoir perdu une avance en fin de match.
+
+    Du côté des Flames de Calgary, Sportsnet rapporte que Jonathan Huberdeau a subi un revers difficile lors de son retour tant attendu. Une mise en échec a forcé sa sortie du match de mardi contre les Sabres, son premier match avec les Flames en plus de dix mois.
+
+    Enfin, Sportsnet rapporte que le Toronto FC a frappé un grand coup en embauchant Brian Priske comme entraîneur-chef.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du mercredi seize décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```

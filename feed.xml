@@ -23,6 +23,17 @@
       <link>https://www.prestopodcast.online</link>
     </image>
     <item>
+      <title>Presto — édition du 16 décembre 2026</title>
+      <description>Au menu : International : le G20 et ses suites, International : autres nouvelles, Politique canadienne et actualité québécoise, Économie et marchés, Tech, Sport</description>
+      <pubDate>Wed, 16 Dec 2026 04:46:26 +0000</pubDate>
+      <guid isPermaLink="false">https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-16/2026-12-16.mp3</guid>
+      <enclosure url="https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-16/2026-12-16.mp3" type="audio/mpeg" length="9265744"/>
+      <itunes:duration>883</itunes:duration>
+      <itunes:summary>Au menu : International : le G20 et ses suites, International : autres nouvelles, Politique canadienne et actualité québécoise, Économie et marchés, Tech, Sport</itunes:summary>
+      <itunes:episode>207</itunes:episode>
+      <itunes:image href="https://www.prestopodcast.online/artwork-v2.jpg"/>
+    </item>
+    <item>
       <title>Presto — édition du 15 décembre 2026</title>
       <description>Au menu : International : sommet du G20, International : mineurs piégés en Inde, International : Moyen-Orient, Économie et marchés, Actualité québécoise et canadienne, Tech, Crypto, Sport</description>
       <pubDate>Tue, 15 Dec 2026 11:00:54 +0000</pubDate>
