@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-16",
+  "kind": "poll",
+  "text": "Ce matin → Deux contrôleurs aériens de LaGuardia ont été congédiés suite à la collision mortelle d'Air Canada en mars.\n\nNouveau détail : Ils ont quitté la tour une heure avant la fin de leur quart.\n\nComment aborder la responsabilité dans cet incident ?",
+  "poll": {
+    "options": [
+      "Priorité aux",
+      "Priorité à la",
+      "Les deux aspects sont",
+      "Attendre l'enquête"
+    ],
+    "duration_minutes": 1440
+  }
+}
