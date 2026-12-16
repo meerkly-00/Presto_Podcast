@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-15T10:34:33.430844+00:00",
+  "generated_at": "2026-12-16T06:20:27.293869+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Sommet G20 en Floride",
-      "fait": "Le sommet du G20 se déroule au club de golf de Donald Trump en Floride. Selon BBC World, Trump déclare « it takes two to tango » pour mettre fin à la guerre en Ukraine, en réaction aux critiques des dirigeants européens envers Poutine."
+      "sujet": "Sommet G20 à Miami",
+      "fait": "Le sommet de deux jours organisé à la station de golf de Trump s'est terminé avec la guerre en Ukraine dominant les discussions, selon la BBC. Peu de progrès a été réalisé sur la régulation de l'IA."
     },
     {
-      "sujet": "Accord commercial États-Unis-Vietnam-Inde",
-      "fait": "Selon BBC World, les États-Unis ont signé des accords commerciaux avec le Vietnam et l'Inde au G20. Trump affirme que ces accords réduiraient les tarifs sur les exportations américaines et stimuleraient l'agriculture, la défense et l'aérospatiale."
+      "sujet": "Coopération sino-américaine sur les puces",
+      "fait": "Xi et Trump ont convenu de coopérer dans le secteur des puces électroniques selon Pékin, rapporte Radio-Canada. Washington restreint les exportations de puces avancées vers la Chine depuis 2022."
     },
     {
-      "sujet": "Accord commercial Canada-Inde",
-      "fait": "Selon CBC World, un accord commercial a été signé entre le Canada et l'Inde le week-end. Des experts déclarent être largement incapables de donner un verdict final en raison du manque de détails sur les taux tarifaires et les quotas proposés."
+      "sujet": "Accord commercial UE-Inde",
+      "fait": "L'UE et l'Inde s'apprêtent à signer un accord commercial, rapporte Al Jazeera. Les négociations, commencées en 2007, ont connu plusieurs suspensions dues à des désaccords."
     },
     {
-      "sujet": "Ventes de maisons au Canada",
-      "fait": "Selon CBC, les ventes de maisons ont baissé de 8,3 % comparé à l'année précédente en novembre 2026. Le prix moyen des maisons a également diminué, selon une association immobilière."
+      "sujet": "Accident aérien LaGuardia mars 2026",
+      "fait": "Deux contrôleurs aériens ont été congédiés pour avoir quitté la tour de contrôle de LaGuardia une heure avant la fin de leur quart, selon Radio-Canada et Global News. Seuls deux contrôleurs étaient présents au lieu des quatre requis lors de la collision mortelle d'un avion Air Canada avec un camion de pompiers le 22 mars, qui a tué deux pilotes."
     },
     {
-      "sujet": "Retraits d'or de la banque australienne",
-      "fait": "Selon Bloomberg, la banque centrale australienne (RBA) a vendu environ 36 tonnes d'or, soit un peu moins de la moitié de ses réserves."
+      "sujet": "Explosion de mine en Inde",
+      "fait": "Le bilan des morts d'une explosion dans une mine indienne s'élève à au moins 18 personnes, rapporte Al Jazeera. Des sauveteurs ont récupéré sept corps supplémentaires."
     },
     {
-      "sujet": "Production industrielle en Chine",
-      "fait": "Selon Bloomberg, la production industrielle chinoise s'est ralentie de façon inattendue, reflétant les difficultés de croissance du pays."
+      "sujet": "Saisie de cocaïne en Colombie",
+      "fait": "La marine colombienne, appuyée par les forces américaines, a saisi 3,4 tonnes de cocaïne dissimulées dans un semi-sous-marin dans l'océan Pacifique, selon Al Jazeera."
     },
     {
-      "sujet": "Coûts d'emprunt en Chine",
-      "fait": "Selon Financial Times, les coûts d'emprunt en Chine ont atteint des niveaux historiquement bas alors que les investisseurs parient sur la déflation."
+      "sujet": "Crise de l'itinérance à Montréal",
+      "fait": "La ministre québécoise Camille Pellerin-Forget s'engage à rencontrer les dirigeants de la STM pour trouver des solutions à la crise de l'itinérance qui submerge les constables spéciaux du métro, selon La Presse."
     },
     {
-      "sujet": "Mineurs bloqués en Inde",
-      "fait": "Selon BBC World et Al Jazeera, plus de 50 mineurs sont bloqués sous terre après une explosion dans une mine de charbon en Inde le dimanche. Le gaz toxique et la profondeur de la mine entravent les efforts de sauvetage."
+      "sujet": "Fraude pandémique au Canada",
+      "fait": "Douze personnes font face à des accusations criminelles liées à des demandes frauduleuses à un programme de subvention salariale d'urgence d'une valeur totale de plus de 9 millions de dollars, selon la CBC et l'Agence du revenu du Canada."
     },
     {
-      "sujet": "Tremblement de terre en Chine",
-      "fait": "Selon Al Jazeera, un tremblement de terre meurtrier dans la province du Gansu a laissé plus de 7 000 personnes sans abri, qui se réfugient sous des tentes dans le froid intense."
+      "sujet": "Événements météorologiques extrêmes 2026",
+      "fait": "Environnement Canada affirme que 2026 a connu tous les extrêmes meteorologiques, avec le Québec relativement épargné mais l'Ontario et l'Ouest canadien fortement touchés, selon La Presse et Radio-Canada."
     },
     {
-      "sujet": "Embargo Nvidia sur les puces IA",
-      "fait": "Selon Reuters, Nvidia a suspendu les expéditions vers la Chine de plusieurs puces IA qui respectent les règles d'exportation américaines."
+      "sujet": "Approbation FDA test sanguin cancer",
+      "fait": "La FDA a approuvé un test sanguin pour détecter des dizaines de types de cancer chez les personnes de 50 ans et plus, rapporte Ars Technica. Cependant, le test a échoué dans un grand essai clinique et a manqué 65 % des cancers dans un essai plus petit."
     },
     {
-      "sujet": "Contrats GardaWorld avec l'ICE américain",
-      "fait": "Selon Radio-Canada, l'entreprise GardaWorld pourrait recevoir jusqu'à 2,4 milliards de dollars supplémentaires de la part de l'agence américaine ICE (Immigration and Customs Enforcement) après avoir signé deux nouvelles ententes en septembre 2026."
+      "sujet": "Documents secrets Nouvelle-France déchiffrés",
+      "fait": "Des documents historiques signés par le gouverneur Vaudreuil décrivant la situation désespérée de la Nouvelle-France en 1759 ont été déchiffrés par l'IA, selon Le Devoir."
     },
     {
-      "sujet": "Espèce d'oiseau disparue au Canada",
-      "fait": "Selon La Presse, pour la première fois en plus de 100 ans, le Canada a désigné une espèce d'oiseau éteinte : le courlis esquimau, autrefois abondant, n'a pas été aperçu dans le monde depuis 1963."
+      "sujet": "Plan cyberrésilience Canada",
+      "fait": "Le gouvernement canadien a publié son 'Plan d'action pour renforcer la cyberrésilience du Canada' incluant des conseils d'urgence comme avoir de l'argent comptant, selon Radio-Canada."
     }
   ]
 }
