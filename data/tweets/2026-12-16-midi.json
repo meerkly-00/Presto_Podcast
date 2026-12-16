@@ -1,13 +1,13 @@
 {
   "date": "2026-12-16",
   "kind": "poll",
-  "text": "Ce matin → Deux contrôleurs aériens de LaGuardia ont été congédiés suite à la collision mortelle d'Air Canada en mars.\n\nNouveau détail : Ils ont quitté la tour une heure avant la fin de leur quart.\n\nComment aborder la responsabilité dans cet incident ?",
+  "text": "Ce matin → Google accepte de laisser les écoles refuser l'IA. Nouveauté : l'accord inclut un paiement de 1 milliard de dollars suite au règlement avec les autorités américaines.\n\nLes écoles devraient-elles pouvoir choisir d'utiliser ou non l'IA en classe?",
   "poll": {
     "options": [
-      "Priorité aux",
-      "Priorité à la",
-      "Les deux aspects sont",
-      "Attendre l'enquête"
+      "Oui, le choix doit",
+      "Non, l'IA devrait être",
+      "Seulement pour certains",
+      "Selon les matières"
     ],
     "duration_minutes": 1440
   }
