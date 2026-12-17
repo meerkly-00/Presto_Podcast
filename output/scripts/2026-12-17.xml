@@ -1,0 +1,87 @@
+```xml
+<script>
+  <intro>Bonjour, on est le jeudi dix-sept décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : la ministre Nguyen dans la tourmente à Québec, Donald Trump oppose son veto à la loi sur les dossiers Epstein, les suites du sommet du G vingt, la destitution de Sara Duterte aux Philippines, et un gros règlement d'un milliard de dollars pour Google. On termine avec l'économie et la tech.</intro>
+
+  <chapitre titre="Actualité québécoise">
+    On commence par Québec. Selon Radio-Canada, des curriculum vitae consultés par ses journalistes montrent que la ministre déléguée à l'Intelligence artificielle et au Numérique, Anne Nguyen, a inventé des diplômes et des réalisations dans son parcours professionnel. Le Journal de Montréal rapporte que le Parti québécois a depuis effacé la mention d'un passage à Harvard dans la biographie officielle de la ministre.
+
+    À son émission, Paul Arcand aborde ce matin la crise vécue par la ministre Nguyen, selon La Presse, qui en fait l'un des sujets de sa revue de presse du jour.
+
+    Toujours à Québec, Le Devoir rapporte que le ministère de la Santé échoue à atteindre la majorité des cibles qu'il s'était lui-même données, notamment en ce qui concerne les délais d'attente en santé mentale et en chirurgie.
+
+    À Montréal, le Journal de Montréal détaille la hausse de taxes prévue pour chaque arrondissement de la ville, alors que l'adoption du budget municipal a attiré des manifestants devant l'hôtel de ville.
+
+    Ailleurs au Québec, Le Devoir raconte les démarches du maire de Saint-Antoine-de-l'Isle-aux-Grues, qui se bute à une série d'entraves bureaucratiques dans ses efforts pour sauver l'église centenaire du village, confrontée à un projet de conversion.
+  </chapitre>
+
+  <chapitre titre="Politique canadienne">
+    Du côté fédéral, selon BNN Bloomberg, le premier ministre Mark Carney a été condamné à une amende de cent dollars pour ne pas avoir divulgué son amitié avec le président-directeur général de Telesat.
+
+    Radio-Canada se penche par ailleurs sur le bilan du gouvernement Carney, qui a consacré deux mille vingt-six à l'élaboration de stratégies, la question étant maintenant de savoir si deux mille vingt-sept sera l'année des résultats.
+
+    CBC rapporte que l'Aviation royale canadienne recommande de mettre fin à l'utilisation de ses hélicoptères maritimes Cyclone, qui ont connu des ennuis à répétition. Selon ses estimations, une flotte de remplacement pourrait faire économiser aux contribuables entre six et huit milliards de dollars au cours de la prochaine décennie. CBC précise que cette proposition se bute à une résistance au sein du ministère de la Défense et du gouvernement Carney, en partie parce que l'armée privilégie un autre hélicoptère fabriqué aux États-Unis.
+
+    Toujours selon CBC, la Gendarmerie royale du Canada a mis fin discrètement à l'ensemble de ses enquêtes structurelles sur des crimes de guerre commis à l'étranger, y compris une enquête peu médiatisée sur le conflit entre Israël et le Hamas. La GRC n'a pas précisé les raisons de cette décision ni le moment où elle est entrée en vigueur.
+
+    En Ontario, Global News rapporte que les pilotes de Porter Airlines ont conclu une entente de principe avec l'entreprise, évitant ainsi une grève appréhendée, après des négociations qui se sont poursuivies jour et nuit à Toronto.
+  </chapitre>
+
+  <chapitre titre="International">
+    On continue avec les suites du sommet du G vingt, tenu en Floride. Selon la BBC, le président ukrainien Volodymyr Zelensky qualifie de non-sens les propos de Donald Trump voulant que l'Ukraine ne souhaite pas conclure d'entente de paix. Zelensky affirme que ces propos montrent que le président américain prend le parti de la Russie.
+
+    Toujours en lien avec ce sommet, Ars Technica rapporte que selon les médias d'État chinois, Donald Trump et Xi Jinping se sont entendus pour coopérer dans le domaine des semi-conducteurs, le président américain ayant proposé d'exporter davantage de puces vers la Chine. Cette rencontre survient alors que Washington cherche par ailleurs à resserrer ses contrôles sur les exportations de puces vers la Chine, dans la foulée de ce que l'agence qualifie de scandale Nvidia.
+
+    Aux États-Unis, CBC et la BBC rapportent que Donald Trump a opposé son veto à un projet de loi visant à forcer la publication de nouveaux documents liés à l'affaire Jeffrey Epstein, et ce, quelques minutes avant l'échéance prévue. Le Congrès pourrait encore renverser ce veto par un vote.
+
+    Aux Philippines, selon l'Associated Press et Reuters, des sénateurs ont voté la destitution de la vice-présidente Sara Duterte, la reconnaissant coupable de possession de richesse inexpliquée au terme d'un procès en destitution. Al Jazeera précise que cette condamnation lui interdit de se présenter à la présidence en deux mille vingt-huit, alors qu'elle était pourtant considérée comme favorite.
+
+    Au Moyen-Orient, l'Associated Press rapporte que le nouveau gouvernement israélien renverse certaines politiques de l'ère Netanyahou, dans l'espoir de réduire son isolement sur la scène internationale. La BBC rapporte que quatre Casques bleus népalais ont été tués par des tirs d'artillerie israéliens dans le sud de la Syrie, l'armée israélienne affirmant que ces tirs ont touché par inadvertance une position de l'ONU dans le Golan. Al Jazeera rapporte aussi le cas d'une fillette de huit ans à Gaza qui a finalement reçu une main bionique après huit mois d'attente en Jordanie, mais qui est revenue sans la pile ni le chargeur de l'appareil, saisis par Israël.
+
+    Au Yémen, Al Jazeera rapporte des affrontements entre les forces yéménites et les Houthis près de Taëz, alors que des missiles ont été interceptés au-dessus de l'Arabie saoudite. Ce sont les civils, particulièrement les jeunes enfants, qui subissent le plus lourd tribut de cette violence croissante.
+
+    En Inde, Al Jazeera rapporte une vague de colère au Cachemire après la nomination par New Delhi de cinq membres non élus à l'assemblée régionale, un geste que des critiques qualifient de tentative d'affaiblir le pouvoir législatif des élus musulmans de la région contestée.
+
+    Du côté commercial, la BBC rapporte que l'Inde et l'Union européenne ont signé ce que Bruxelles qualifie de plus importante entente commerciale jamais conclue, ouvrant leurs marchés respectifs dans un contexte où Donald Trump redessine les contours du commerce mondial avec sa politique tarifaire.
+
+    Aux États-Unis, CBC rapporte que l'administration Trump met fin au statut de protection temporaire qui empêchait la déportation d'environ mille huit cents ressortissants soudanais, un pays toujours plongé dans une guerre civile meurtrière depuis des années.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie. Selon Reuters et le Wall Street Journal, les actions américaines ont progressé mardi, portées par le secteur technologique, le titre de Micron ayant notamment bondi. Bloomberg confirme que la tech a soutenu les marchés américains, alors qu'une hausse du prix du pétrole a pesé sur les obligations.
+
+    Justement, du côté du pétrole, Reuters et Bloomberg rapportent que les prix du pétrole poursuivent leur progression, des attaques contre des pétroliers au Moyen-Orient alimentant les craintes sur l'approvisionnement. Le Financial Times précise que l'Iran multiplie les attaques contre des pétroliers autour du détroit d'Ormuz, dans une stratégie visant à resserrer l'étau sur le commerce pétrolier.
+
+    Du côté des entreprises, Reuters rapporte en exclusivité que Google versera un milliard de dollars et permettra aux écoles de désactiver son mode d'intelligence artificielle dans le cadre d'une entente avec la Commission fédérale du commerce américaine. Selon l'Associated Press et Ars Technica, cette entente fait suite à des plaintes voulant que Google ait déployé Gemini de façon trompeuse auprès d'utilisateurs de moins de treize ans et ait recueilli leurs données de façon inappropriée. Un responsable de la Commission a dit à Reuters que cette entente représente une victoire pour les parents qui s'opposaient au plan initial de l'entreprise de ne pas permettre de désactiver les fonctions d'intelligence artificielle dans les écoles.
+
+    En Argentine, le Financial Times rapporte que le gouvernement a annulé les élections primaires prévues en deux mille vingt-sept, un geste perçu comme favorable au président Javier Milei. Bloomberg rapporte par ailleurs une controverse entourant l'envoi de lingots d'or argentins au Royaume-Uni, qui suscite une pression publique sur Milei.
+
+    Au Canada, Les Affaires rapporte une déclaration commune des premiers ministres Carney et Wong portant sur la résilience des chaînes d'approvisionnement.
+
+    Du côté de l'énergie, l'Associated Press rapporte que, selon une agence responsable du réseau électrique américain, couper l'alimentation des centres de données pourrait être le seul moyen d'éviter des pannes tournantes l'été prochain.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, Ars Technica rapporte qu'une opération de recrutement russe a utilisé des outils d'intelligence artificielle de la Silicon Valley, notamment des images générées par IA et des logiciels programmés à l'aide de ces outils, pour recruter des combattants étrangers pour l'armée russe en Ukraine. Selon des publications d'Anthropic, d'OpenAI et de Meta, cette campagne ciblait des chercheurs d'emploi vulnérables dans des pays à faible revenu comme le Zimbabwe, la République démocratique du Congo et l'Équateur. Les trois entreprises américaines affirment avoir depuis perturbé l'utilisation de leurs outils par ces recruteurs russes.
+
+    Toujours en lien avec l'intelligence artificielle, CBC souligne que le secrétaire au Commerce américain Howard Lutnick doit témoigner aujourd'hui devant un comité sénatorial sur la question de savoir si son inaction a permis à la Chine d'avoir accès aux puces les plus avancées de Nvidia, celles qui alimentent l'intelligence artificielle.
+
+    Le Financial Times publie de son côté un texte d'opinion qui propose de nationaliser l'intelligence artificielle, un geste que l'auteur qualifie d'impensable mais nécessaire.
+
+    En santé, Nature rapporte que des souris obèses ayant reçu une molécule naturelle ont réduit leur consommation de nourriture et perdu de la graisse corporelle, sans manifester de comportements associés à la nausée, contrairement à ce qu'on observe avec les médicaments de la classe des GLP-un. Reuters rapporte par ailleurs la découverte, dans un sol canadien, d'un nouvel antibiotique qui cible la bactérie responsable de la tuberculose.
+
+    Toujours selon Nature, une étude sur la thérapie génique chez l'animal a été rétractée après le décès d'une enfant en Chine, les auteurs n'ayant pas mentionné avoir administré cette thérapie à une fillette qui en est morte.
+
+    Du côté des produits, The Verge rapporte que la disponibilité du casque Vision Pro d'Apple s'est tarie dans la plupart des magasins de l'entreprise aux États-Unis, un signe selon Bloomberg qu'Apple pourrait réduire ses efforts sur ce produit pour se tourner davantage vers les lunettes intelligentes.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. À Vancouver, Sportsnet rapporte que la sortie du joueur Elias Pettersson, après une collision frontale avec son coéquipier Paul Cotter, a éclipsé la défaite des Canucks contre les Ducks. Pettersson n'était de retour que depuis trois matchs après une absence de dix rencontres.
+
+    À Toronto, Global News et Sportsnet rapportent que Victor Wembanyama a mené les Spurs de San Antonio vers une victoire de cent six à quatre-vingt-treize contre les Raptors, réalisant un double-double. Sportsnet souligne par ailleurs que les Raptors ont eu raison de ménager Scottie Barnes après une frayeur à la suite d'une blessure, alors que l'équipe se trouve sous la ligne des séries éliminatoires.
+
+    À Montréal, TVA Sports rapporte un revirement de situation dans l'Est de la Ligue nationale de hockey, où le Canadien a intérêt à poursuivre sur sa lancée.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du jeudi dix-sept décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
