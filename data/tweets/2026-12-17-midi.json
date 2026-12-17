@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-17",
+  "kind": "poll",
+  "text": "Ce matin → Air Transat lance un avertissement sur sa survie face aux prix du kérosène.\n\nNouveau : la compagnie rapporte une perte nette de 358 M$ pour 2026, citant les coûts élevés du carburant qui\n\nFace aux défis financiers du transport aérien, l'État devrait-il intervenir?",
+  "poll": {
+    "options": [
+      "Oui, avec aide",
+      "Oui, via mesures fiscales",
+      "Non, laisser le marché",
+      "Besoin de plus d'infos"
+    ],
+    "duration_minutes": 1440
+  }
+}
