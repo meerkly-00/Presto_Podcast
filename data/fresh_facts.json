@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-17T02:03:30.465055+00:00",
+  "generated_at": "2026-12-17T18:13:39.681727+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Cyberattaques au Canada",
-      "fait": "Le directeur du SCRS signale des liens possibles entre l'Iran et des fusillades et crimes au Canada. Selon CBC, des experts font écho aux avertissements d'Ottawa concernant les cyberattaques."
+      "sujet": "Claude IA dictation feature",
+      "fait": "Anthropic a lancé une fonction bêta « quick write » dans Claude desktop qui permet de dicter du texte directement dans d'autres applications sur Windows, Mac et Linux. Selon The Verge, la fonctionnalité fonctionne dans « presque n'importe quelle » application sauf les terminaux et champs de mot de passe."
     },
     {
-      "sujet": "Préparation aux cyberattaques",
-      "fait": "Le gouvernement fédéral recommande aux Canadiens de conserver une petite somme d'argent liquide en petites coupures en cas de cyberattaque majeure. D'après Radio-Canada, le premier ministre Carney demande aux Canadiens d'être « prudents et pragmatiques »."
+      "sujet": "Ministre québécoise IA credentials",
+      "fait": "Anne Nguyen, ministre de l'IA du Québec, a nié avoir exagéré ses qualifications face aux appels de l'opposition à sa suspension. D'après Global News, elle affirme être victime d'une campagne de dénigrement."
     },
     {
-      "sujet": "Brèche de données Willful",
-      "fait": "Une entreprise canadienne d'aide à la planification testamentaire a signalé qu'une cyberattaque a exposé les données personnelles de clients, dont des noms d'animaux de compagnie et de bénéficiaires. Selon CBC, c'est l'une des dernières breaches rapportées."
+      "sujet": "PM Carney Telesat undisclosed links",
+      "fait": "Le premier ministre Mark Carney s'en est tiré avec une amende de 100 $ pour ne pas avoir déclaré son amitié avec le président de Telesat. Selon La Presse, Pierre Poilievre a qualifié cette sanction de « dégueulasse »."
     },
     {
-      "sujet": "Budget montréalais 2027",
-      "fait": "Le conseil municipal de Montréal a approuvé une hausse de taxes de 6,5 % malgré des semaines de controverse. D'après La Presse, cette augmentation représente 343 $ supplémentaires par année en moyenne, soit la plus forte hausse parmi les grandes villes."
+      "sujet": "Commerce Secretary Lutnick Nvidia scandal",
+      "fait": "Le secrétaire au Commerce américain Howard Lutnick s'attend à des poursuites contre une figure clé du scandale Nvidia et fait face à des critiques au Sénat. D'après Reuters, Lutnick a défendu les restrictions d'exportation lors d'une audience contentieuse."
     },
     {
-      "sujet": "Éthique Carney et Telesat",
-      "fait": "Le premier ministre Mark Carney a été condamné à une amende de 100 $ pour retard dans la divulgation de son amitié avec le PDG de Telesat Dan Goldberg après que l'entreprise a reçu un contrat gouvernemental de 2,3 milliards de dollars. Selon CBC et Global News."
+      "sujet": "Baggage tag switching Canadian airports",
+      "fait": "Les plus grands aéroports du Canada renforcent les mesures de sécurité des bagages avant la période des Fêtes suite à des rapports d'échange d'étiquettes à l'aéroport Pearson de Toronto. Selon Global News, ces changements visent à prévenir les vols."
     },
     {
-      "sujet": "Accord Google FTC écoles",
-      "fait": "Google accepte de payer 1 milliard de dollars et de permettre aux écoles de désactiver les fonctionnalités d'IA dans le cadre d'un accord avec la FTC. D'après Reuters et Associated Press."
+      "sujet": "Trump veto Epstein documents override",
+      "fait": "La Chambre des représentants, contrôlée par les Républicains, a voté de manière écrasante pour annuler le veto du président Trump sur une loi forçant son administration à publier d'autres documents sur Jeffrey Epstein. D'après CBC, le vote était largement en faveur de l'annulation du veto."
     },
     {
-      "sujet": "Protection temporaire Soudanais",
-      "fait": "L'administration Trump annonce son intention de mettre fin à un statut temporaire protégeant environ 1 800 ressortissants soudanais aux États-Unis de l'expulsion. Selon CBC World, le Soudan connaît une guerre civile meurtrière depuis plusieurs années."
+      "sujet": "Trump tariff threat Canadian autos",
+      "fait": "L'ambassadeur américain Pete Hoekstra a averti le Canada que la menace de la Maison-Blanche d'imposer des tarifs de 50 % sur les pièces automobiles, voitures, camions et l'acier canadiens le 1er janvier doit être prise « très sérieusement ». Selon CBC, Hoekstra a insisté sur la gravité de cette menace."
     },
     {
-      "sujet": "Tracés d'IA dans thèses québécoises",
-      "fait": "Plus des deux tiers des mémoires de maîtrise et thèses de doctorat au Québec auraient été rédigés avec l'aide d'outils d'IA générative depuis l'arrivée de ChatGPT, selon une recherche basée sur la fréquence de certains mots. D'après La Presse."
+      "sujet": "Nvidia chips cargo theft California",
+      "fait": "La police californienne a annoncé l'arrestation de deux suspects accusés du vol d'une remorque contenant des puces Nvidia d'une valeur d'environ 200 millions de dollars. D'après Ars Technica, les suspects Amrinder Singh et Partap Rana Bhanu ont été arrêtés après l'interception du camion volé."
     },
     {
-      "sujet": "Inexactitudes CV ministre Nguyen",
-      "fait": "La ministre Anne Nguyen défend son parcours scolaire suite à des rapports d'inexactitudes dans son CV concernant son éducation. Selon Radio-Canada, La Presse a soulevé que son parcours serait moins prestigieux qu'elle ne l'a laissé croire."
+      "sujet": "Air Transat survival warning",
+      "fait": "Le transporteur aérien Air Transat a lancé un avertissement concernant sa survie, continuant de subir les conséquences des prix élevés du kérosène. Selon Radio-Canada, l'entreprise montréalaise fait face à des difficultés financières majeures."
     },
     {
-      "sujet": "Sécurité Alberta cyberattaque",
-      "fait": "Le gouvernement de l'Alberta a confirmé une brèche de sécurité informatique. Des experts font écho aux avertissements fédéraux sur les cyberattaques, selon CBC."
+      "sujet": "Israel new government Palestinian policy",
+      "fait": "Le nouveau gouvernement israélien dirigé par Gadi Eisenkot inverse certaines politiques Netanyahu, notamment en qualifiant la souffrance des Gazaouis de « tragédie humaine ». D'après Le Devoir, cela représente un mince espoir pour les Palestiniens."
     },
     {
-      "sujet": "Haute Commission Singapour Canada",
-      "fait": "Le premier ministre de Singapour annonce l'ouverture d'une haute commission à Ottawa. D'après BNN Bloomberg."
+      "sujet": "Newsweek class action against OpenAI",
+      "fait": "Newsweek a déposé une action collective contre OpenAI concernant l'utilisation de contenu pour l'entraînement de l'IA. Selon Reuters, cela s'ajoute aux poursuites concernant la propriété intellectuelle dans le secteur de l'IA."
     },
     {
-      "sujet": "Accord commercial Canada-États-Unis",
-      "fait": "Le premier ministre Carney déclare que le Canada et les États-Unis auront des discussions sur un accord commercial dans les jours à venir. Selon Reuters."
+      "sujet": "Venezuela ICC arrest warrants officials",
+      "fait": "La Cour pénale internationale a émis des mandats d'arrêt contre deux responsables vénézuéliens accusés de torture et de violences sexuelles contre les opposants politiques de Nicolas Maduro. D'après Al Jazeera, les mandats ont été émis pour des crimes alléguées."
     }
   ]
 }
