@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-16T21:31:59.835187+00:00",
+  "generated_at": "2026-12-17T02:03:30.465055+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Cour suprême américaine - Trump",
-      "fait": "La Cour suprême américaine a accepté d'entendre l'appel de Trump dans l'affaire E. Jean Carroll. Selon la BBC, le président avait été condamné en 2024 à payer 83 millions de dollars pour diffamation."
+      "sujet": "Cyberattaques au Canada",
+      "fait": "Le directeur du SCRS signale des liens possibles entre l'Iran et des fusillades et crimes au Canada. Selon CBC, des experts font écho aux avertissements d'Ottawa concernant les cyberattaques."
     },
     {
-      "sujet": "Réglementation de l'IA au Canada",
-      "fait": "Le ministre Mark Carney a discuté de réglementation de l'IA avec Anthropic et OpenAI. Selon Global News, les discussions ont porté sur la capacité des modèles d'IA actuels à améliorer leurs capacités à un rythme exponentiel."
+      "sujet": "Préparation aux cyberattaques",
+      "fait": "Le gouvernement fédéral recommande aux Canadiens de conserver une petite somme d'argent liquide en petites coupures en cas de cyberattaque majeure. D'après Radio-Canada, le premier ministre Carney demande aux Canadiens d'être « prudents et pragmatiques »."
     },
     {
-      "sujet": "Menaces iraniennes au Canada",
-      "fait": "Les services de renseignement canadiens ont constaté une hausse fulgurante des menaces reliées à l'Iran en 2026. Selon La Presse, un projet d'attentat meurtrier aurait été déjoué et des fusillades en Ontario semblent porter la marque du régime iranien."
+      "sujet": "Brèche de données Willful",
+      "fait": "Une entreprise canadienne d'aide à la planification testamentaire a signalé qu'une cyberattaque a exposé les données personnelles de clients, dont des noms d'animaux de compagnie et de bénéficiaires. Selon CBC, c'est l'une des dernières breaches rapportées."
     },
     {
-      "sujet": "Casques bleus tués en Syrie",
-      "fait": "Quatre Casques bleus népalais ont été tués par un tir d'artillerie israélien en Syrie. Selon la BBC, l'armée israélienne affirme que le tir était involontaire et fera l'objet d'une enquête approfondie."
+      "sujet": "Budget montréalais 2027",
+      "fait": "Le conseil municipal de Montréal a approuvé une hausse de taxes de 6,5 % malgré des semaines de controverse. D'après La Presse, cette augmentation représente 343 $ supplémentaires par année en moyenne, soit la plus forte hausse parmi les grandes villes."
     },
     {
-      "sujet": "Coupe du monde de football 2030",
-      "fait": "La FIFA a confirmé que la Coupe du monde 2030 se déroulera avec 48 équipes. Selon Le Devoir, le Maroc, le Portugal et l'Espagne sont automatiquement qualifiés comme pays hôtes, ainsi que l'Argentine, le Paraguay et l'Uruguay pour trois matches d'ouverture centenaires."
+      "sujet": "Éthique Carney et Telesat",
+      "fait": "Le premier ministre Mark Carney a été condamné à une amende de 100 $ pour retard dans la divulgation de son amitié avec le PDG de Telesat Dan Goldberg après que l'entreprise a reçu un contrat gouvernemental de 2,3 milliards de dollars. Selon CBC et Global News."
     },
     {
-      "sujet": "Prisonniers de conscience militaires américains",
-      "fait": "Le Pentagone a approuvé la première libération pour objection de conscience liée à la guerre en Iran. Selon Al Jazeera, le Center on Conscience and War a conseillé plus de 200 militaires depuis le début de la guerre."
+      "sujet": "Accord Google FTC écoles",
+      "fait": "Google accepte de payer 1 milliard de dollars et de permettre aux écoles de désactiver les fonctionnalités d'IA dans le cadre d'un accord avec la FTC. D'après Reuters et Associated Press."
     },
     {
-      "sujet": "Journalistes emprisonnés dans le monde",
-      "fait": "Le nombre de journalistes emprisonnés dans le monde s'élève à 341 en fin 2026. Selon Le Devoir, plus de la moitié sont détenus sous des accusations d'atteinte à la sûreté de l'État."
+      "sujet": "Protection temporaire Soudanais",
+      "fait": "L'administration Trump annonce son intention de mettre fin à un statut temporaire protégeant environ 1 800 ressortissants soudanais aux États-Unis de l'expulsion. Selon CBC World, le Soudan connaît une guerre civile meurtrière depuis plusieurs années."
     },
     {
-      "sujet": "Israël et emprisonnement de journalistes",
-      "fait": "Israël est le deuxième pire emprisonneur de journalistes au monde en 2026. Selon Al Jazeera, 37 journalistes, tous palestiniens, sont en détention israélienne."
+      "sujet": "Tracés d'IA dans thèses québécoises",
+      "fait": "Plus des deux tiers des mémoires de maîtrise et thèses de doctorat au Québec auraient été rédigés avec l'aide d'outils d'IA générative depuis l'arrivée de ChatGPT, selon une recherche basée sur la fréquence de certains mots. D'après La Presse."
     },
     {
-      "sujet": "Loi fédérale projets d'intérêt national",
-      "fait": "Le projet de loi C-39 sur les projets d'intérêt national a été sanctionné au Canada. Selon Radio-Canada, des assouplissements réglementaires permettront d'accélérer des projets d'infrastructure."
+      "sujet": "Inexactitudes CV ministre Nguyen",
+      "fait": "La ministre Anne Nguyen défend son parcours scolaire suite à des rapports d'inexactitudes dans son CV concernant son éducation. Selon Radio-Canada, La Presse a soulevé que son parcours serait moins prestigieux qu'elle ne l'a laissé croire."
     },
     {
-      "sujet": "Recrutement pour l'armée russe via l'IA",
-      "fait": "La Russie a utilisé des outils d'IA de la Silicon Valley pour recruter des étrangers afin de combattre en Ukraine. Selon Ars Technica, Anthropic, OpenAI et Meta ont découvert et perturbé cette campagne de recrutement utilisant des images générées par IA sur les réseaux sociaux."
+      "sujet": "Sécurité Alberta cyberattaque",
+      "fait": "Le gouvernement de l'Alberta a confirmé une brèche de sécurité informatique. Des experts font écho aux avertissements fédéraux sur les cyberattaques, selon CBC."
     },
     {
-      "sujet": "Vision Pro Apple - disponibilité réduite",
-      "fait": "Le Vision Pro n'est plus disponible pour retrait en magasin dans presque tous les Apple Stores américains. Selon Bloomberg rapporté par The Verge, seulement 3 des 269 magasins américains d'Apple proposent encore le retrait en ligne avec des délais jusqu'en février."
+      "sujet": "Haute Commission Singapour Canada",
+      "fait": "Le premier ministre de Singapour annonce l'ouverture d'une haute commission à Ottawa. D'après BNN Bloomberg."
     },
     {
-      "sujet": "Accord Google écoles et intelligence artificielle",
-      "fait": "Google a accepté de laisser les écoles utilisant son moteur de recherche opter pour refuser l'IA. Selon Associated Press, cet accord fait suite à un règlement de 1 milliard de dollars."
+      "sujet": "Accord commercial Canada-États-Unis",
+      "fait": "Le premier ministre Carney déclare que le Canada et les États-Unis auront des discussions sur un accord commercial dans les jours à venir. Selon Reuters."
     }
   ]
 }
