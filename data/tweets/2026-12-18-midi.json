@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-18",
+  "kind": "poll",
+  "text": "Ce matin → La Cour suprême confirme que les contrôles routiers sans motif violent la Charte canadienne.\n\nNouveau : Radio-Canada rapporte que la Cour conclut que les avantages pour la\n\nComment les forces de l'ordre devraient-elles adapter leurs pratiques suite à cette décision?",
+  "poll": {
+    "options": [
+      "Renforcer les contrôles",
+      "Réduire les contrôles",
+      "Augmenter la formation",
+      "Maintenir les pratiques"
+    ],
+    "duration_minutes": 1440
+  }
+}
