@@ -1,34 +1,46 @@
 {
-  "generated_at": "2026-12-17T22:40:42.576450+00:00",
+  "generated_at": "2026-12-18T17:59:20.353835+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Dossiers Epstein - Veto présidentiel rejeté",
-      "fait": "Le Congrès américain a rejeté le veto du président Trump sur un projet de loi ordonnant la publication de documents supplémentaires relatifs à l'affaire Epstein. Selon BBC World, Trump avait argumenté que le projet de loi mettait en risque la vie privée des victimes."
+      "sujet": "Réforme des services de renseignement allemands",
+      "fait": "Le Bundesrat a approuvé vendredi le projet de loi sur la réforme des services de renseignement présenté par le gouvernement allemand en août, suite à son adoption antérieure par la Chambre basse. Selon Global News, ce texte vise à renforcer la réponse aux menaces russes et extrémistes."
     },
     {
-      "sujet": "Crimes organisés au Québec - Arrestations massives",
-      "fait": "La Sûreté du Québec a annoncé l'arrestation de 69 personnes depuis le début de la semaine dans le cadre de la guerre des redevances, avec 21 d'entre elles détenues en attente d'audience. D'après La Presse, ces interventions ont touché toutes les allégeances criminelles."
+      "sujet": "Interdiction des publicités de jeux d'argent à CBC/Radio-Canada",
+      "fait": "À partir d'avril 2027, CBC/Radio-Canada cessera de diffuser des annonces pour les opérateurs privés de jeux d'argent en ligne sur toutes ses plateformes, ce qui en fait le premier grand réseau nord-américain à adopter cette mesure. Selon CBC, la décision s'appuie sur des considérations de confiance publique."
     },
     {
-      "sujet": "Cyberattaque gouvernement Alberta - Données personnelles",
-      "fait": "Le gouvernement de l'Alberta a reconnu une brèche de données survenue le 12 décembre affectant des centaines de milliers de fichiers. Selon Radio-Canada, les noms, dates de naissance, adresses, numéros de téléphone et numéros d'assurance sociale d'Albertains ont été compromis."
+      "sujet": "Révocation du PDG de la TTC à Toronto",
+      "fait": "Mandeep Lali a été limogé de son poste de PDG de la Commission de transport en commun de Toronto suite à une réunion spéciale du conseil vendredi. Selon CBC, les contrats controversés avec un consultant britannique ont également été annulés, et le directeur d'exploitation Fort Monaco assume la fonction de PDG par intérim."
     },
     {
-      "sujet": "Nvidia - Puces vendues en Chine illégalement",
-      "fait": "Le secrétaire au Commerce américain Lutnick a défendu son bilan lors d'une audition sénatoriale concernée par le détournement de puces Nvidia vers la Chine. Selon BBC World, des sénateurs des deux côtés de l'allée l'ont remis en question sur son aptitude au poste."
+      "sujet": "Décès de l'actrice Geneviève Bujold",
+      "fait": "L'actrice québécoise Geneviève Bujold est décédée à l'âge de 84 ans. Selon Le Devoir et Radio-Canada, elle était notamment connue pour ses rôles dans « Anne of the Thousand Days » (pour lequel elle a remporté un Golden Globe en 1970) et « Kamouraska »."
     },
     {
-      "sujet": "Apple et Micron - Accord mémoire domestique",
-      "fait": "Apple et Micron ont annoncé un partenariat d'expansion pour 8,5 milliards de dollars de mémoire LPDDR5X fabriquée aux États-Unis, avec une production prévue en 2028. Selon Ars Technica, Micron s'engage à investir plus d'1 milliard de dollars supplémentaires dans son usine de Manassas, Virginie."
+      "sujet": "Attaques de cybercriminalité contre sites e-commerce",
+      "fait": "Plus de 100 propriétés en ligne ont été infectées par des malwares de vol de données bancaires depuis septembre, selon un rapport publié jeudi par la firme de sécurité InfoHawk. Des sites comme lowes.com, spectrum.com et vevor.com, cumulant 77 millions de visiteurs en novembre, ont vu leurs fichiers de traitement des cartes bancaires modifiés pour voler les données des clients."
     },
     {
-      "sujet": "Newsweek poursuit OpenAI - Violations de droits d'auteur",
-      "fait": "Newsweek a déposé plainte contre OpenAI pour violations de droits d'auteur dans l'entraînement de ses modèles. D'après Al Jazeera, OpenAI fait face à une vague croissante de poursuites de la part d'éditeurs."
+      "sujet": "Accord de Anthropic sur la recherche en biologie",
+      "fait": "Anthropic a publié jeudi un catalogue ouvert de centaines de découvertes potentielles générées par Claude et ses biologistes internes, invitant les scientifiques à poursuivre les recherches. Selon Ars Technica, l'entreprise offre jusqu'à 100 millions de dollars pour financer ces expériences."
     },
     {
-      "sujet": "Migration américaine - Niveau plus bas en 72 ans",
-      "fait": "Le dernier recensement américain montre le taux de migration le plus bas en 72 ans au contexte des mesures de déportation. Selon Al Jazeera, les analystes avertissent de risques à long terme pour la main-d'œuvre américaine et la diversité."
+      "sujet": "Batterie comestible pour implants médicaux",
+      "fait": "Une équipe de chercheurs de l'université Fudan à Shanghai a développé une batterie comestible en forme de nouille capable d'alimenter des implants médicaux pendant environ un jour après ingestion, selon une étude publiée dans Science. Ars Technica rapporte que cette « B-noodle » s'est avérée efficace chez les rats, souris et cochons pour traiter divers troubles."
+    },
+    {
+      "sujet": "Interdiction des contrôles routiers aléatoires au Canada",
+      "fait": "La Cour suprême du Canada a confirmé vendredi que les contrôles routiers aléatoires sans motif violent les droits garantis par la Charte canadienne et favorisent le profilage racial. Selon Radio-Canada et La Presse, cette décision confirme les conclusions des tribunaux québécois."
+    },
+    {
+      "sujet": "Saisie d'œuvres d'art contrefaites en Belgique",
+      "fait": "Des enquêteurs belges spécialisés en contrefaçon ont saisi des milliers d'œuvres d'art, l'enquête se concentrant sur des contrefaçons de works de Pablo Picasso, Claude Monet et Salvador Dali. Selon Al Jazeera, cette opération a été menée cette semaine."
+    },
+    {
+      "sujet": "Annulation de la Coupe du monde de ski acrobatique",
+      "fait": "La Coupe du monde de ski acrobatique au Lac-Beauport a été reportée en raison de l'absence de neige. Selon TVA Sports, cette décision a été prise vendredi."
     }
   ]
 }
