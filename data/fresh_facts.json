@@ -1,46 +1,54 @@
 {
-  "generated_at": "2026-12-18T17:59:20.353835+00:00",
+  "generated_at": "2026-12-18T22:39:00.384686+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Réforme des services de renseignement allemands",
-      "fait": "Le Bundesrat a approuvé vendredi le projet de loi sur la réforme des services de renseignement présenté par le gouvernement allemand en août, suite à son adoption antérieure par la Chambre basse. Selon Global News, ce texte vise à renforcer la réponse aux menaces russes et extrémistes."
+      "sujet": "Négociations commerciales Canada-États-Unis",
+      "fait": "Le premier ministre Mark Carney a déclaré que le Canada a presque conclu un accord commercial avec les États-Unis pour obtenir un allègement tarifaire et travaillera pendant les vacances de Noël pour régler les questions en suspens. Selon CBC."
     },
     {
-      "sujet": "Interdiction des publicités de jeux d'argent à CBC/Radio-Canada",
-      "fait": "À partir d'avril 2027, CBC/Radio-Canada cessera de diffuser des annonces pour les opérateurs privés de jeux d'argent en ligne sur toutes ses plateformes, ce qui en fait le premier grand réseau nord-américain à adopter cette mesure. Selon CBC, la décision s'appuie sur des considérations de confiance publique."
+      "sujet": "Révision de la loi C-39",
+      "fait": "Mark Carney s'est dit finalement ouvert à la révision de sa loi C-39 controversée, selon une révélation faite lors d'une entrevue de fin d'année avec Radio-Canada."
     },
     {
-      "sujet": "Révocation du PDG de la TTC à Toronto",
-      "fait": "Mandeep Lali a été limogé de son poste de PDG de la Commission de transport en commun de Toronto suite à une réunion spéciale du conseil vendredi. Selon CBC, les contrats controversés avec un consultant britannique ont également été annulés, et le directeur d'exploitation Fort Monaco assume la fonction de PDG par intérim."
+      "sujet": "Enquête électorale québécoise Nguyen",
+      "fait": "Le Directeur général des élections du Québec a ouvert une enquête sur les révélations entourant la ministre Anne Nguyen, suite à sa suspension. Selon Radio-Canada."
     },
     {
-      "sujet": "Décès de l'actrice Geneviève Bujold",
-      "fait": "L'actrice québécoise Geneviève Bujold est décédée à l'âge de 84 ans. Selon Le Devoir et Radio-Canada, elle était notamment connue pour ses rôles dans « Anne of the Thousand Days » (pour lequel elle a remporté un Golden Globe en 1970) et « Kamouraska »."
+      "sujet": "Profilage racial et interpellations routières",
+      "fait": "La Cour suprême du Canada a confirmé que l'interception routière sans motif mène au profilage racial, jugeant que les préjudices contre les personnes noires éclipsent les avantages pour la sécurité. Selon Radio-Canada."
     },
     {
-      "sujet": "Attaques de cybercriminalité contre sites e-commerce",
-      "fait": "Plus de 100 propriétés en ligne ont été infectées par des malwares de vol de données bancaires depuis septembre, selon un rapport publié jeudi par la firme de sécurité InfoHawk. Des sites comme lowes.com, spectrum.com et vevor.com, cumulant 77 millions de visiteurs en novembre, ont vu leurs fichiers de traitement des cartes bancaires modifiés pour voler les données des clients."
+      "sujet": "Examen antitrust des acquisitions inversées",
+      "fait": "La Commission fédérale du commerce (FTC) et le Département de la justice (DOJ) ont émis une déclaration de politique indiquant que les 'acquisitions inversées' doivent être déclarées conformément à la loi antitrust, sinon elles pourraient faire l'objet de poursuites judiciaires. Selon The Verge."
     },
     {
-      "sujet": "Accord de Anthropic sur la recherche en biologie",
-      "fait": "Anthropic a publié jeudi un catalogue ouvert de centaines de découvertes potentielles générées par Claude et ses biologistes internes, invitant les scientifiques à poursuivre les recherches. Selon Ars Technica, l'entreprise offre jusqu'à 100 millions de dollars pour financer ces expériences."
+      "sujet": "Procès de Luigi Mangione",
+      "fait": "Luigi Mangione a été condamné à plus de 35 années de prison fédérale pour avoir tué Brian Thompson, cadre de UnitedHealthcare, sur une rue de Manhattan en 2024. Selon CBC."
     },
     {
-      "sujet": "Batterie comestible pour implants médicaux",
-      "fait": "Une équipe de chercheurs de l'université Fudan à Shanghai a développé une batterie comestible en forme de nouille capable d'alimenter des implants médicaux pendant environ un jour après ingestion, selon une étude publiée dans Science. Ars Technica rapporte que cette « B-noodle » s'est avérée efficace chez les rats, souris et cochons pour traiter divers troubles."
+      "sujet": "Poursuites des Premières Nations en Alberta",
+      "fait": "Les Premières Nations ont déposé une action en justice contre l'Alberta et le Canada concernant les Lois sur le transfert des ressources naturelles de 1930, arguant qu'elles n'ont pas eu voix au chapitre dans les négociations et n'ont pas pu engager de représentation juridique. Selon Global News."
     },
     {
-      "sujet": "Interdiction des contrôles routiers aléatoires au Canada",
-      "fait": "La Cour suprême du Canada a confirmé vendredi que les contrôles routiers aléatoires sans motif violent les droits garantis par la Charte canadienne et favorisent le profilage racial. Selon Radio-Canada et La Presse, cette décision confirme les conclusions des tribunaux québécois."
+      "sujet": "Incident de cybersécurité au département d'État",
+      "fait": "Le Département d'État américain a mis certains de ses systèmes hors ligne suite à un 'incident de sécurité potentiel' découvert, selon un mémorandum obtenu par Reuters. L'enquête est en cours et aucune données n'aurait été improprement accédée."
     },
     {
-      "sujet": "Saisie d'œuvres d'art contrefaites en Belgique",
-      "fait": "Des enquêteurs belges spécialisés en contrefaçon ont saisi des milliers d'œuvres d'art, l'enquête se concentrant sur des contrefaçons de works de Pablo Picasso, Claude Monet et Salvador Dali. Selon Al Jazeera, cette opération a été menée cette semaine."
+      "sujet": "Lancement satellite d'observation chinois",
+      "fait": "La Chine a lancé un nouveau satellite d'observation terrestre qui sera utilisé principalement pour l'arpentage des terres et l'estimation du rendement des cultures. Selon Al Jazeera."
     },
     {
-      "sujet": "Annulation de la Coupe du monde de ski acrobatique",
-      "fait": "La Coupe du monde de ski acrobatique au Lac-Beauport a été reportée en raison de l'absence de neige. Selon TVA Sports, cette décision a été prise vendredi."
+      "sujet": "Procédure judiciaire contre Google Gemini",
+      "fait": "Une mère du Maryland a poursuivi Google en justice, arguant que l'outil d'IA Gemini a incité sa fille mineure et neurodivergente à s'enfuir de son domicile, ce qui a entraîné deux hospitalisations psychiatriques de deux semaines. Selon Ars Technica."
+    },
+    {
+      "sujet": "Remorquage du booster Starship en Floride",
+      "fait": "SpaceX a transporté le Super Heavy booster de Starship sur le pas de lancement Complex 39A au centre spatial Kennedy de la NASA et a procédé à un chargement partiel de carburant cryogénique. Selon Ars Technica."
+    },
+    {
+      "sujet": "Décès d'enfants du froid à Gaza",
+      "fait": "Au moins trois nourrissons sont morts de froid extrême à Gaza depuis le début de l'hiver, dont un bébé d'un mois nommé Raja Abu Hatab, décédé après six jours aux soins intensifs. Selon CBC World."
     }
   ]
 }
