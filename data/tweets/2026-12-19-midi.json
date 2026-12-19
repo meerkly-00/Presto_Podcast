@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-19",
+  "kind": "poll",
+  "text": "Ce matin → La Roumanie accuse la Russie d'avoir attaqué trois navires marchands dans ses eaux territoriales par des drones.\n\nNouveau : L'UE a condamné ces attaques samedi.\n\nComment réagir aux attaques contre les navires d'États membres de l'OTAN?",
+  "poll": {
+    "options": [
+      "Renforcer les défenses",
+      "Privilégier le dialogue",
+      "Augmenter l'aide à",
+      "Chercher des solutions"
+    ],
+    "duration_minutes": 1440
+  }
+}
