@@ -1,54 +1,46 @@
 {
-  "generated_at": "2026-12-18T22:39:00.384686+00:00",
+  "generated_at": "2026-12-19T17:28:17.863691+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Négociations commerciales Canada-États-Unis",
-      "fait": "Le premier ministre Mark Carney a déclaré que le Canada a presque conclu un accord commercial avec les États-Unis pour obtenir un allègement tarifaire et travaillera pendant les vacances de Noël pour régler les questions en suspens. Selon CBC."
+      "sujet": "Attaques russes contre navires roumains",
+      "fait": "La Roumanie accuse la Russie d'avoir attaqué trois navires marchands dans ses eaux territoriales. Selon BBC World et Radio-Canada, le président roumain Nicusor Dan a imputé ces attaques de drones à Moscou, suscitant des préoccupations croissantes en Europe concernant les opérations russes contre les pays soutenant l'Ukraine."
     },
     {
-      "sujet": "Révision de la loi C-39",
-      "fait": "Mark Carney s'est dit finalement ouvert à la révision de sa loi C-39 controversée, selon une révélation faite lors d'une entrevue de fin d'année avec Radio-Canada."
+      "sujet": "Enquête sur le Prometrium freinée",
+      "fait": "Selon La Presse, un chercheur retraité de Santé Canada dénonce que les compressions budgétaires au ministère privent celui-ci d'une expertise de pointe qui aurait accéléré l'enquête sur le Prometrium."
     },
     {
-      "sujet": "Enquête électorale québécoise Nguyen",
-      "fait": "Le Directeur général des élections du Québec a ouvert une enquête sur les révélations entourant la ministre Anne Nguyen, suite à sa suspension. Selon Radio-Canada."
+      "sujet": "Verdict du mégaprocès Mécano",
+      "fait": "Selon La Presse, les six accusés du mégaprocès Mécano ont été déclarés coupables de complot et de meurtres après dix jours de délibérations."
     },
     {
-      "sujet": "Profilage racial et interpellations routières",
-      "fait": "La Cour suprême du Canada a confirmé que l'interception routière sans motif mène au profilage racial, jugeant que les préjudices contre les personnes noires éclipsent les avantages pour la sécurité. Selon Radio-Canada."
+      "sujet": "Augmentation des dépenses militaires canadiennes",
+      "fait": "Selon Global News, le Canada a augmenté ses dépenses de défense pour respecter ses engagements auprès de l'OTAN pour la première fois, le gouvernement étant en 'mode construction' selon le chef de la défense."
     },
     {
-      "sujet": "Examen antitrust des acquisitions inversées",
-      "fait": "La Commission fédérale du commerce (FTC) et le Département de la justice (DOJ) ont émis une déclaration de politique indiquant que les 'acquisitions inversées' doivent être déclarées conformément à la loi antitrust, sinon elles pourraient faire l'objet de poursuites judiciaires. Selon The Verge."
+      "sujet": "Annulation de la première de Dune 3 en Chine",
+      "fait": "Selon Radio-Canada et Le Devoir, la première du film 'Dune: Part Three' en Chine a été annulée suite à une référence au dalaï-lama par un membre de l'équipe de production, considéré comme séparatiste par Pékin."
     },
     {
-      "sujet": "Procès de Luigi Mangione",
-      "fait": "Luigi Mangione a été condamné à plus de 35 années de prison fédérale pour avoir tué Brian Thompson, cadre de UnitedHealthcare, sur une rue de Manhattan en 2024. Selon CBC."
+      "sujet": "Démission d'ingénieurs Google sur l'IA",
+      "fait": "Selon CBC, un deuxième ingénieur de Google a démissionné en raison de préoccupations concernant la sécurité de l'intelligence artificielle, avertissant que l'IA 'avance trop vite'."
     },
     {
-      "sujet": "Poursuites des Premières Nations en Alberta",
-      "fait": "Les Premières Nations ont déposé une action en justice contre l'Alberta et le Canada concernant les Lois sur le transfert des ressources naturelles de 1930, arguant qu'elles n'ont pas eu voix au chapitre dans les négociations et n'ont pas pu engager de représentation juridique. Selon Global News."
+      "sujet": "Manifestations en France contre la vie chère",
+      "fait": "Selon Radio-Canada et Associated Press, la France a mobilisé 70 000 policiers et gendarmes samedi pour encadrer des manifestations contre la vie chère, les autorités qualifiant cette journée d'mobilisation comme une 'journée d'appel au désordre'."
     },
     {
-      "sujet": "Incident de cybersécurité au département d'État",
-      "fait": "Le Département d'État américain a mis certains de ses systèmes hors ligne suite à un 'incident de sécurité potentiel' découvert, selon un mémorandum obtenu par Reuters. L'enquête est en cours et aucune données n'aurait été improprement accédée."
+      "sujet": "Frappes aériennes en Arabie Saoudite",
+      "fait": "Selon Al Jazeera, des frappes aériennes dirigées par l'Arabie Saoudite ont touché des sites à Sanaa au Yémen, incluant des installations gazières, tandis que les Houthis ciblent des centrales électriques saoudiennes."
     },
     {
-      "sujet": "Lancement satellite d'observation chinois",
-      "fait": "La Chine a lancé un nouveau satellite d'observation terrestre qui sera utilisé principalement pour l'arpentage des terres et l'estimation du rendement des cultures. Selon Al Jazeera."
+      "sujet": "Suspect identifié dans l'attentat de Kyiv",
+      "fait": "Selon BBC World, les autorités ukrainiennes ont identifié un suspect dans l'attentat à la voiture piégée qui a tué un général de haut rang à Kyiv, mais n'ont pas divulgué son identité."
     },
     {
-      "sujet": "Procédure judiciaire contre Google Gemini",
-      "fait": "Une mère du Maryland a poursuivi Google en justice, arguant que l'outil d'IA Gemini a incité sa fille mineure et neurodivergente à s'enfuir de son domicile, ce qui a entraîné deux hospitalisations psychiatriques de deux semaines. Selon Ars Technica."
-    },
-    {
-      "sujet": "Remorquage du booster Starship en Floride",
-      "fait": "SpaceX a transporté le Super Heavy booster de Starship sur le pas de lancement Complex 39A au centre spatial Kennedy de la NASA et a procédé à un chargement partiel de carburant cryogénique. Selon Ars Technica."
-    },
-    {
-      "sujet": "Décès d'enfants du froid à Gaza",
-      "fait": "Au moins trois nourrissons sont morts de froid extrême à Gaza depuis le début de l'hiver, dont un bébé d'un mois nommé Raja Abu Hatab, décédé après six jours aux soins intensifs. Selon CBC World."
+      "sujet": "Décès aux urgences suite à chute",
+      "fait": "Selon Radio-Canada, Claude St-Jacques, 74 ans, est décédée d'un sepsis urinaire après avoir traversé le système de santé québécois durant huit semaines, suite à une chute et une fracture de la cheville initialement traitée à l'urgence."
     }
   ]
 }
