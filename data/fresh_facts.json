@@ -1,46 +1,54 @@
 {
-  "generated_at": "2026-12-19T17:28:17.863691+00:00",
+  "generated_at": "2026-12-19T21:54:21.819015+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Attaques russes contre navires roumains",
-      "fait": "La Roumanie accuse la Russie d'avoir attaqué trois navires marchands dans ses eaux territoriales. Selon BBC World et Radio-Canada, le président roumain Nicusor Dan a imputé ces attaques de drones à Moscou, suscitant des préoccupations croissantes en Europe concernant les opérations russes contre les pays soutenant l'Ukraine."
+      "sujet": "Cyberattaque Alberta données personnelles",
+      "fait": "Environ 350 000 Albertains sont potentiellement touchés par une cyberattaque. Numéro d'assurance sociale, adresse et téléphone ont été rendus publics par des pirates. (Selon Radio-Canada et CBC)"
     },
     {
-      "sujet": "Enquête sur le Prometrium freinée",
-      "fait": "Selon La Presse, un chercheur retraité de Santé Canada dénonce que les compressions budgétaires au ministère privent celui-ci d'une expertise de pointe qui aurait accéléré l'enquête sur le Prometrium."
+      "sujet": "Attaques russes navires Roumanie",
+      "fait": "Le président roumain Nicusor Dan a accusé samedi la Russie d'être responsable d'attaques aux drones contre trois navires marchands dans les eaux de la mer Noire. (Selon CBC World et BBC World)"
     },
     {
-      "sujet": "Verdict du mégaprocès Mécano",
-      "fait": "Selon La Presse, les six accusés du mégaprocès Mécano ont été déclarés coupables de complot et de meurtres après dix jours de délibérations."
+      "sujet": "Cyberattaque opérateur ferroviaire Espagne",
+      "fait": "Renfe, l'opérateur ferroviaire espagnol, a été victime d'une cyberattaque compromettant des données personnelles de clients. (Selon Al Jazeera)"
     },
     {
-      "sujet": "Augmentation des dépenses militaires canadiennes",
-      "fait": "Selon Global News, le Canada a augmenté ses dépenses de défense pour respecter ses engagements auprès de l'OTAN pour la première fois, le gouvernement étant en 'mode construction' selon le chef de la défense."
+      "sujet": "Manifestations France réduction affluence",
+      "fait": "Au total, 73 000 personnes ont manifesté en France, dont 5 500 à Paris, selon le ministère de l'Intérieur. (Selon Radio-Canada)"
     },
     {
-      "sujet": "Annulation de la première de Dune 3 en Chine",
-      "fait": "Selon Radio-Canada et Le Devoir, la première du film 'Dune: Part Three' en Chine a été annulée suite à une référence au dalaï-lama par un membre de l'équipe de production, considéré comme séparatiste par Pékin."
+      "sujet": "Israël restrictions mouvement Cisjordanie",
+      "fait": "Israël a lancé une opération militaire majeure en Cisjordanie occupée, fermant plus de 50 points de contrôle. (Selon Al Jazeera)"
     },
     {
-      "sujet": "Démission d'ingénieurs Google sur l'IA",
-      "fait": "Selon CBC, un deuxième ingénieur de Google a démissionné en raison de préoccupations concernant la sécurité de l'intelligence artificielle, avertissant que l'IA 'avance trop vite'."
+      "sujet": "Restriction mouvement Israël protestations",
+      "fait": "Des milliers de manifestants anti-gouvernementaux se sont rassemblés en Israël samedi soir pour leur plus grand rassemblement depuis la prise de fonction du nouveau Premier ministre Gadi Eisenkot. (Selon CBC World)"
     },
     {
-      "sujet": "Manifestations en France contre la vie chère",
-      "fait": "Selon Radio-Canada et Associated Press, la France a mobilisé 70 000 policiers et gendarmes samedi pour encadrer des manifestations contre la vie chère, les autorités qualifiant cette journée d'mobilisation comme une 'journée d'appel au désordre'."
+      "sujet": "Vente armes États-Unis alliés",
+      "fait": "Le Département d'État américain annonce une vente de 7,8 milliards de dollars en armes à quatre alliés, dont 6 milliards destinés à Israël. (Selon BBC World)"
     },
     {
-      "sujet": "Frappes aériennes en Arabie Saoudite",
-      "fait": "Selon Al Jazeera, des frappes aériennes dirigées par l'Arabie Saoudite ont touché des sites à Sanaa au Yémen, incluant des installations gazières, tandis que les Houthis ciblent des centrales électriques saoudiennes."
+      "sujet": "Cuba avertissement tensions États-Unis",
+      "fait": "Le leader cubain Miguel Diaz-Canel avertit que La Havane ne cherche pas la guerre mais se défendra en cas d'attaque. (Selon Al Jazeera)"
     },
     {
-      "sujet": "Suspect identifié dans l'attentat de Kyiv",
-      "fait": "Selon BBC World, les autorités ukrainiennes ont identifié un suspect dans l'attentat à la voiture piégée qui a tué un général de haut rang à Kyiv, mais n'ont pas divulgué son identité."
+      "sujet": "Accident ferroviaire Manitoba frites",
+      "fait": "Une remorque transportant des frites surgelées a été heurtée par un train à un passage à niveau près de Portage la Prairie, au Manitoba, dans la nuit de vendredi. (Selon CBC)"
     },
     {
-      "sujet": "Décès aux urgences suite à chute",
-      "fait": "Selon Radio-Canada, Claude St-Jacques, 74 ans, est décédée d'un sepsis urinaire après avoir traversé le système de santé québécois durant huit semaines, suite à une chute et une fracture de la cheville initialement traitée à l'urgence."
+      "sujet": "Procès Mécano verdict culpabilité",
+      "fait": "Les six accusés du mégaprocès Mécano ont été déclarés coupables de complot et de meurtres après dix jours de délibérations. (Selon La Presse)"
+    },
+    {
+      "sujet": "Contrôle aérien États-Unis rôle IA",
+      "fait": "Les États-Unis envisagent de donner un rôle à l'IA dans le contrôle aérien, le secrétaire des Transports ayant signifié qu'il n'avait pas l'intention de remplacer les contrôleurs aériens. (Selon Le Devoir)"
+    },
+    {
+      "sujet": "Mine cuivre Chili suspension opérations",
+      "fait": "L'organisme de surveillance environnementale du Chili a ordonné à la mine de cuivre Anglo American de suspendre ses opérations pendant 10 jours suite à un déversement. (Selon BBC World)"
     }
   ]
 }
