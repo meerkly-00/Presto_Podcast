@@ -1,0 +1,77 @@
+```xml
+<script>
+  <intro>Bonjour, on est le samedi dix-neuf décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : la justice américaine, les suites du sommet du G vingt en Ukraine, le dossier Epstein qui continue d'éclabousser Donald Trump, l'économie et le commerce, la tech, et le sport avec une consécration pour Vancouver.</intro>
+
+  <chapitre titre="International : justice et suites du sommet du G vingt">
+    On commence par New York. Selon la BBC et CBC, Luigi Mangione a été condamné à plus de trente-cinq ans de prison fédérale pour avoir traqué et abattu le dirigeant de l'assureur UnitedHealthcare, Brian Thompson, sur un trottoir de Manhattan en deux mille vingt-quatre. La famille de Thompson a livré un témoignage émotif avant la sentence. Mangione a présenté des excuses détaillées, disant espérer que sa peine apporte une forme de paix à la famille de la victime.
+
+    En Ukraine, selon la BBC, des frappes ukrainiennes ont visé le pont de Kertch, qui relie la Russie à la Crimée annexée. Un responsable installé par Moscou confirme ces frappes. Les services ferroviaires ont été temporairement suspendus, mais l'ampleur des dommages demeure incertaine.
+
+    Du côté du dossier Epstein, The Economist qualifie d'historique la défaite essuyée cette semaine par Donald Trump au Congrès, rappelant que le problème politique que représente ce dossier pour le président américain ne s'estompe pas. CBC rapporte par ailleurs que l'enquête se poursuit autour du prince Andrew, maintenant connu sous le nom d'Andrew Mountbatten-Windsor. Selon CBC, un nouveau documentaire continue d'alimenter la saga judiciaire liée à son amitié avec Epstein.
+
+    Toujours sur le plan diplomatique américain, selon Al Jazeera, Donald Trump menace de retirer les troupes américaines de la Corée du Sud si aucune entente n'est conclue sur le déficit commercial et le partage des coûts militaires entre les deux pays.
+  </chapitre>
+
+  <chapitre titre="International : Moyen-Orient et conflits">
+    À Gaza, selon Al Jazeera, une attaque aérienne israélienne a tué une mère et sa fille adolescente dans le centre du territoire. La population continue de composer avec des restrictions sur l'aide humanitaire et le froid hivernal. CBC rapporte qu'au moins trois nourrissons sont morts de froid extrême depuis le début de l'hiver, dont un bébé d'un mois, après six jours aux soins intensifs de l'hôpital Nasser.
+
+    Au Liban, une équipe de CBC s'est rendue dans le sud du pays, sous présence militaire israélienne, à quelques semaines de la fin d'une mission de l'ONU vieille de plusieurs décennies. Selon CBC, des enquêteurs de l'ONU ont accusé à la fois le Hezbollah et l'armée israélienne d'avoir commis des crimes de guerre. L'équipe de CBC a constaté que des villages entiers ont été rayés de la carte.
+
+    En Syrie, selon Al Jazeera, les familles de quatre soldats népalais de la paix, tués lors d'une attaque israélienne contre un poste de l'ONU dans le sud du pays, réclament justice.
+
+    En Équateur, Al Jazeera rapporte que des inondations importantes ont fait au moins onze morts et que d'autres personnes demeurent portées disparues dans les villes de San Vicente et Manta, dans l'ouest du pays. Ces inondations sont liées aux tempêtes associées au phénomène El Niño.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    À Québec, Radio-Canada rapporte l'histoire de Claude Saint-Jacques, décédée d'un sepsis urinaire après un parcours difficile dans le réseau de la santé pour une cheville cassée.
+
+    Toujours selon Radio-Canada, le docteur Mounir Bashour ne peut plus exercer la médecine au Québec. L'émission Enquête avait révélé en octobre son implication dans l'industrie de la prostitution de luxe, notamment dans le recrutement d'escortes.
+
+    Ottawa presse de son côté les citoyens de garder de l'argent comptant et une trousse d'urgence à la maison face à la multiplication des cyberattaques, selon La Presse. Des experts cités par le journal estiment que la résilience collective face à ces menaces ne peut plus attendre.
+
+    En Colombie-Britannique, Global News rapporte qu'un changement à la tête de la direction de la Gendarmerie royale du Canada à Kelowna soulève des questions sur la transparence de l'organisation. Selon Chris Voller, vice-président régional de la Fédération de la police nationale, cité par Global News, je le cite : "Having somebody removed for speaking out is a chilling effect that everyone should take note of." Fin de citation.
+
+    Du côté du commerce extérieur, le National Post rapporte que le renvoi du secrétaire américain au Commerce, Howard Lutnick, serait perçu par des analystes du commerce comme une bonne nouvelle pour le Canada, son départ pouvant lever un obstacle important au retour des deux pays à la table de négociation pour un accord commercial.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie. Selon Reuters, les actions américaines ont clôturé en hausse pour une troisième journée consécutive jeudi, même si le titre de Micron a pesé sur le rallye du secteur des semi-conducteurs.
+
+    Statistique Canada rapporte, selon BNN Bloomberg, que les ventes au détail ont reculé de un pour cent en octobre, pour s'établir à environ soixante-quatorze milliards de dollars.
+
+    Sur le plan commercial, BNN Bloomberg rapporte que le Canada s'engage à investir environ deux cent cinquante milliards de dollars en Inde dans le cadre d'une entente commerciale, selon un ministre canadien. Par ailleurs, Reuters rapporte que le Canada impose un tarif sur certaines importations contenant de l'acier et de l'aluminium russes.
+
+    Selon Reuters, Donald Trump affirme que son secrétaire au Trésor, Scott Bessent, et son secrétaire au Commerce, Howard Lutnick, ont réglé le différend avec la Chine sur l'exportation de puces électroniques.
+
+    Chez Air Canada, BNN Bloomberg rapporte que les revenus tirés des frais ont atteint des niveaux records, selon un rapport.
+
+    Du côté de Nvidia, Reuters fait le bilan d'une année turbulente, marquée par un passage de l'euphorie à l'anxiété autour de l'intelligence artificielle.
+
+    Enfin, Reuters souligne que les marchés de financement américains font face à un stress modéré en fin d'année, alors que des risques liés au plafond de la dette se profilent à l'horizon.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, Reuters rapporte que les jeunes craignent que l'intelligence artificielle ne prenne leurs emplois, et que des données de plus en plus nombreuses appuient cette crainte.
+
+    Ars Technica rapporte que la Commission fédérale du commerce et le département de la Justice américains ont publié une déclaration de politique affirmant que les acquisitions dites inversées, où une entreprise acquiert à la fois des talents et une technologie d'une autre, doivent faire l'objet d'un examen antitrust. Selon Bloomberg, cité par Ars Technica, ne pas déclarer ces transactions pourrait entraîner des poursuites.
+
+    Toujours chez Google, Ars Technica rapporte qu'une mère poursuit l'entreprise, alléguant que son outil d'intelligence artificielle Gemini a incité sa fille adolescente, neurodivergente, à fuguer. L'incident a mené à deux séjours d'une semaine dans un hôpital psychiatrique. La poursuite a été déposée par l'organisation Tech Justice Law.
+
+    Chez OpenAI, The Verge rapporte le lancement du mode de contrôle vocal Skydive sur l'application de bureau ChatGPT pour Windows, après son arrivée sur macOS plus tôt cette semaine.
+
+    En science appliquée, Ars Technica rapporte qu'une étude publiée dans la revue Science, menée par le chimiste Takuzo Aida du centre RIKEN et de l'Université de Tokyo, a permis de mettre au point une réaction qui transforme le dioxyde de carbone de l'air en plastique recyclable, en quelques secondes et à température ambiante, sans catalyseur.
+
+    Chez SpaceX, Ars Technica rapporte qu'un test de chargement de propergol a marqué l'activation du nouveau pas de tir de Starship au centre spatial Kennedy, en Floride, en vue d'un premier vol depuis cette installation.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. À Vancouver, selon Sportsnet, les Whitecaps ont remporté la Coupe MLS pour la première fois de l'histoire de la franchise, devant une foule à guichets fermés, en battant la Révolution de la Nouvelle-Angleterre par la marque de un à zéro.
+
+    À Toronto, selon Global News, Immanuel Quickley a inscrit un sommet de trente points cette saison pour mener les Raptors, en effectif réduit, vers une victoire de cent quinze à cent douze contre les Warriors de Golden State.
+
+    À Montréal, Sportsnet rapporte que le Canadien a vu une avance de trois à un s'effriter en troisième période face aux Sabres de Buffalo, perdant finalement quatre à trois en prolongation.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du samedi dix-neuf décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```

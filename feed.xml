@@ -23,6 +23,17 @@
       <link>https://www.prestopodcast.online</link>
     </image>
     <item>
+      <title>Presto — édition du 19 décembre 2026</title>
+      <description>Au menu : International : justice et suites du sommet du G vingt, International : Moyen-Orient et conflits, Actualité québécoise et canadienne, Économie et marchés, Tech, Sport</description>
+      <pubDate>Sat, 19 Dec 2026 11:00:58 +0000</pubDate>
+      <guid isPermaLink="false">https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-19/2026-12-19.mp3</guid>
+      <enclosure url="https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-19/2026-12-19.mp3" type="audio/mpeg" length="5952915"/>
+      <itunes:duration>573</itunes:duration>
+      <itunes:summary>Au menu : International : justice et suites du sommet du G vingt, International : Moyen-Orient et conflits, Actualité québécoise et canadienne, Économie et marchés, Tech, Sport</itunes:summary>
+      <itunes:episode>210</itunes:episode>
+      <itunes:image href="https://www.prestopodcast.online/artwork-v2.jpg"/>
+    </item>
+    <item>
       <title>Presto — édition du 18 décembre 2026</title>
       <description>Au menu : Actualité québécoise et canadienne, International : suites du dossier Epstein, International : Ukraine et Moyen-Orient, Économie et marchés, Tech, Sport</description>
       <pubDate>Fri, 18 Dec 2026 11:00:54 +0000</pubDate>
