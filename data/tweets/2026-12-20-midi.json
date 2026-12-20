@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-20",
+  "kind": "poll",
+  "text": "Ce matin → Des milliers de manifestants se rassemblent en Israël contre le gouvernement Eisenkot.\n\nNouveau : Plus de 7 000 protestataires ont bloqué l'autoroute Ayalon à Tel\n\nLes manifestations de rue sont-elles un moyen efficace pour influer sur les décisions gouvernementales?",
+  "poll": {
+    "options": [
+      "Oui, elles exercent une",
+      "Partiellement, selon le",
+      "Non, elles ont un impact",
+      "Pas d'opinion"
+    ],
+    "duration_minutes": 1440
+  }
+}
