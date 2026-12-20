@@ -1,0 +1,67 @@
+# Script Presto — dimanche 20 décembre 2026
+
+```xml
+<script>
+  <intro>Bonjour, on est le dimanche vingt décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : les tensions en Israël et en mer Noire, les suites de l'affaire Nguyen à Québec, une cyberattaque majeure en Alberta, un geste d'Ottawa pour les pompiers, et un mot sur la place de l'intelligence artificielle dans la culture cette année.</intro>
+
+  <chapitre titre="International">
+    On commence par Israël. Selon la CBC, des milliers de manifestants antigouvernementaux se sont rassemblés samedi soir pour leur plus grand rassemblement depuis l'arrivée au pouvoir du nouveau premier ministre Gadi Eisenkot plus tôt ce mois-ci. La BBC rapporte que le mouvement s'intensifie et que les autorités ont multiplié les mises en garde contre des violences visant des citoyens arabes. Selon la CBC, le premier ministre a dénoncé ce qu'il appelle, je le cite : "violent witch hunt" contre les Arabes, fin de citation. La BBC précise que l'ancien premier ministre Benjamin Netanyahou avait lui-même appelé à manifester.
+
+    On continue en Europe de l'Est. Selon l'Associated Press et la CBC, le président roumain Nicusor Dan a accusé la Russie d'être responsable d'attaques de drones contre trois navires commerciaux en mer Noire. La CBC rapporte que ces incidents alimentent les craintes d'une escalade de Moscou envers l'Europe, dans un contexte de soutien continu à l'Ukraine.
+
+    Toujours sur le front ukrainien, la CBC a obtenu un accès à un centre de commandement secret à Kiev, où des dizaines de pilotes de drones surveillent le ciel pour intercepter les menaces russes avant qu'elles n'atteignent les villes ukrainiennes.
+
+    Du côté de la Serbie, selon Le Devoir et la BBC, les autorités sollicitent une aide internationale pour enquêter sur une explosion dans une usine qui a fait seize morts. La piste du sabotage n'est pas écartée, et certains responsables américains pointeraient vers des espions russes, selon la BBC.
+
+    Au Yémen, selon Le Devoir, les rebelles houthistes rapportent dix morts et trente-trois blessés après des frappes saoudiennes ayant visé un axe routier et une station-service dans la capitale, Sanaa. Al Jazeera rapporte par ailleurs que la guerre et la pauvreté continuent de mettre en danger la vie des femmes enceintes au Yémen, plusieurs n'ayant pas accès à des soins prénataux.
+
+    Aux États-Unis, selon la BBC, le vice-président JD Vance a été hué lors d'une conférence conservatrice en Arizona, l'événement AmericaFest organisé par Turning Point USA, un groupe autrefois dirigé par son ami proche Charlie Kirk, assassiné en deux mille vingt-cinq. La BBC rapporte que Vance a répondu directement aux manifestants pendant son discours.
+
+    Toujours à Washington, selon la CBC, la première dame Melania Trump a publiquement attaqué un élu républicain samedi, après que celui-ci a laissé entendre, sans preuve, que les dossiers Jeffrey Epstein contiendraient des révélations embarrassantes à son sujet. La CBC qualifie cette sortie d'inhabituelle pour une première dame américaine.
+
+    En Allemagne, selon Le Devoir, le pays a rendu hommage aux victimes de l'attentat du marché de Noël de Berlin, dix ans après les faits. Cette attaque, revendiquée par le groupe État islamique, avait fait douze morts et des dizaines de blessés.
+
+    Enfin, l'Associated Press rapporte que le Congrès américain a approuvé une refonte majeure du sport universitaire américain, un projet de loi qui s'en va maintenant vers Donald Trump pour signature.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    À Québec, le dossier de la ministre Anne Nguyen continue de faire des vagues. Selon Radio-Canada, cette affaire soulève une question plus large : la prolifération des microprogrammes universitaires rend-elle l'évaluation des curriculum vitae plus difficile que jamais pour les employeurs et pour le public? Radio-Canada explore cette question dans la foulée des révélations sur le parcours professionnel de la ministre.
+
+    En matière de cybersécurité, Radio-Canada rapporte qu'environ trois cent cinquante mille personnes seraient potentiellement touchées par une cyberattaque en Alberta. Des numéros d'assurance sociale, des adresses et des numéros de téléphone auraient été rendus publics par un groupe de pirates informatiques. Toujours selon Radio-Canada, Ottawa a publié la semaine dernière une liste de recommandations pour aider la population à se préparer à d'éventuelles cyberattaques. Un expert cité par Radio-Canada résume la situation ainsi, je le cite : "Ce n'est pas une catastrophe, mais on doit se préparer." Fin de citation.
+
+    Du côté d'Ottawa, deux annonces concernant les premiers répondants. Selon Le Devoir, le gouvernement Carney prendra en charge les soins traumatiques des pompiers volontaires à travers le pays, incluant les traitements médicaux et le remboursement des frais déjà engagés. Et selon Radio-Canada, le ministre responsable a aussi annoncé qu'Ottawa couvrira les soins de santé mentale des pompiers civils. Radio-Canada souligne que certains pompiers avaient dû payer eux-mêmes pour des soins psychologiques avant cette annonce.
+
+    En matière de sécurité nationale, la CBC se penche sur la menace que représente l'informatique quantique pour la cybersécurité. Des entreprises technologiques, des banques et des agences de sécurité ont récemment sonné l'alarme sur le besoin de moderniser les pratiques de chiffrement, alors que les avancées en intelligence artificielle pourraient permettre aux ordinateurs actuels de percer des équations mathématiques jusqu'ici jugées impénétrables. Jusqu'à récemment, seuls des ordinateurs quantiques théoriques étaient considérés capables d'un tel exploit, selon des experts cités par la CBC.
+
+    Toujours selon la CBC, de plus en plus de Canadiens cessent de laisser un pourboire, particulièrement pour la livraison de nourriture et au comptoir des cafés, selon un sondage récent. La CBC rapporte que ce changement d'habitude pourrait avoir un effet en cascade sur les travailleurs et les entreprises qui dépendent des pourboires.
+
+    En Alberta, selon BNN Bloomberg, le prix de l'essence est passé sous le dollar le litre à Calgary, une bonne nouvelle pour les résidents en cette période des Fêtes.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    On termine avec un bilan de l'année en intelligence artificielle. The Verge publie sa revue de fin d'année sur le sujet, et le constat est clair : l'IA s'est beaucoup améliorée en deux mille vingt-six, mais la contestation publique s'est intensifiée en parallèle. Selon The Verge, l'IA est passée des simples robots conversationnels à des agents capables d'exécuter des tâches complexes, pendant que la grogne publique montait face aux centres de données, à l'argent investi et à la proximité entre les dirigeants technologiques et la Maison-Blanche.
+
+    The Verge note qu'Anthropic est passée d'une entreprise tranquille destinée aux entreprises à une société cotée en bourse, que le patron de Nvidia, Jensen Huang, est passé du statut de figure de proue de l'industrie à celui de témoin vedette devant une commission du Congrès, et qu'un nouveau Congrès à majorité démocrate promet maintenant de tenir l'industrie technologique responsable de ses pratiques.
+
+    Dans un autre texte, The Verge aborde le débat entourant le jeu vidéo Grand Theft Auto Six, qualifié du plus gros lancement de jeu vidéo de l'histoire aux États-Unis selon le média. The Verge souligne que ce succès repose sur des détails soigneusement conçus par des créateurs humains, alors que certains acteurs de l'industrie de l'intelligence artificielle prétendent que la technologie pourrait recréer une œuvre de cette ampleur avec peu d'intervention humaine, sans qu'aucune preuve ne vienne appuyer cette affirmation, selon The Verge.
+
+    Du côté environnemental, Ars Technica rapporte que l'administration Trump cherche à établir des règles permanentes et peu contraignantes sur le méthane dans le secteur pétrolier et gazier. Ars Technica précise que même des entreprises pétrolières ont reconnu le besoin d'encadrer les émissions de méthane, un gaz invisible qui demeure largement non réglementé aux États-Unis après une décennie de politiques changeantes d'une administration à l'autre. Les nouvelles normes envisagées par l'administration actuelle seraient nettement moins strictes que celles proposées sous l'administration précédente.
+
+    Enfin, en Australie, selon la BBC, le département des Affaires intérieures a été touché par une nouvelle vague de cyberattaques qui a affecté plusieurs organisations à travers le pays au cours des dernières semaines.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. À Toronto, selon Global News, les Maple Leafs ont subi une quatrième défaite consécutive, cette fois cinq à un contre le Lightning de Tampa Bay. Dennis Hildeby, qui affrontait son ancienne équipe pour la première fois depuis son échange, a fermé la porte, selon Sportsnet. Devant la grogne des partisans réclamant le congédiement de l'entraîneur-chef Jim Hiller, le capitaine John Tavares a pris sa défense, selon Global News.
+
+    À Winnipeg, les Jets ont amorcé un programme double à Dallas avec une victoire de quatre à deux contre les Stars, grâce à des buts de Morgan Barron, Kyle Connor et Alex Iafallo, et un filet dans un but désert de Gabriel Vilardi, selon Global News.
+
+    À Edmonton, Sportsnet souligne que Connor McDavid continue de progresser à l'approche de son trentième anniversaire de naissance, prouvant qu'il peut encore s'améliorer d'une année à l'autre.
+
+    À Montréal, selon Sportsnet, le Canadien a arraché une victoire inattendue en prolongation contre le Wild du Minnesota, une performance que l'équipe elle-même reconnaît ne pas avoir mérité d'entrée de jeu.
+
+    Et à Vancouver, Sportsnet rapporte que le vétéran Luke Schenn continue de se démarquer par un jeu honnête et physique avec les Canucks, même à ce stade de sa carrière.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du dimanche vingt décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
