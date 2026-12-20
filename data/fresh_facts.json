@@ -1,54 +1,50 @@
 {
-  "generated_at": "2026-12-19T21:54:21.819015+00:00",
+  "generated_at": "2026-12-20T00:30:13.556172+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Cyberattaque Alberta données personnelles",
-      "fait": "Environ 350 000 Albertains sont potentiellement touchés par une cyberattaque. Numéro d'assurance sociale, adresse et téléphone ont été rendus publics par des pirates. (Selon Radio-Canada et CBC)"
+      "sujet": "Tensions Iran-États-Unis",
+      "fait": "Téhran avertit les États-Unis de « risques accrus » si les combats reprennent, selon Al Jazeera. La Syrie et le Népal demandent des comptes pour une frappe israélienne ayant tué quatre soldats de la paix népalais."
     },
     {
-      "sujet": "Attaques russes navires Roumanie",
-      "fait": "Le président roumain Nicusor Dan a accusé samedi la Russie d'être responsable d'attaques aux drones contre trois navires marchands dans les eaux de la mer Noire. (Selon CBC World et BBC World)"
+      "sujet": "Protestations anti-gouvernement Israël",
+      "fait": "Des milliers de manifestants se sont rassemblés samedi soir pour le plus grand rassemblement de protestation depuis la prise de fonction du Premier ministre Gadi Eisenkot, selon CBC World."
     },
     {
-      "sujet": "Cyberattaque opérateur ferroviaire Espagne",
-      "fait": "Renfe, l'opérateur ferroviaire espagnol, a été victime d'une cyberattaque compromettant des données personnelles de clients. (Selon Al Jazeera)"
+      "sujet": "Cyberattaque Alberta Canada",
+      "fait": "Le gouvernement albertain estime que environ 350 000 personnes sont potentiellement affectées par une cyberattaque, avec vol de numéros d'assurance sociale, adresses et téléphones, selon La Presse et Radio-Canada."
     },
     {
-      "sujet": "Manifestations France réduction affluence",
-      "fait": "Au total, 73 000 personnes ont manifesté en France, dont 5 500 à Paris, selon le ministère de l'Intérieur. (Selon Radio-Canada)"
+      "sujet": "Cyberattaques vague mondiale",
+      "fait": "Des entreprises importantes d'Espagne, Suisse et Australie ont été touchées par une nouvelle vague de cyberattaques samedi, selon Radio-Canada."
     },
     {
-      "sujet": "Israël restrictions mouvement Cisjordanie",
-      "fait": "Israël a lancé une opération militaire majeure en Cisjordanie occupée, fermant plus de 50 points de contrôle. (Selon Al Jazeera)"
+      "sujet": "Effondrement réseau électrique Nigeria",
+      "fait": "Le réseau national d'électricité du Nigeria s'est effondré à nouveau, affectant le pays le plus peuplé et plus grand producteur pétrolier d'Afrique, selon Al Jazeera."
     },
     {
-      "sujet": "Restriction mouvement Israël protestations",
-      "fait": "Des milliers de manifestants anti-gouvernementaux se sont rassemblés en Israël samedi soir pour leur plus grand rassemblement depuis la prise de fonction du nouveau Premier ministre Gadi Eisenkot. (Selon CBC World)"
+      "sujet": "Intervention USA armement Israël",
+      "fait": "Le Département d'État américain prévoit de vendre 7,8 milliards de dollars d'armes à quatre alliés, dont 6 milliards pour Israël, ce qui provoque l'indignation d'un démocrate de haut rang, selon BBC World."
     },
     {
-      "sujet": "Vente armes États-Unis alliés",
-      "fait": "Le Département d'État américain annonce une vente de 7,8 milliards de dollars en armes à quatre alliés, dont 6 milliards destinés à Israël. (Selon BBC World)"
+      "sujet": "Incendie hôpital militaire Russie",
+      "fait": "Un incendie dans un hôpital militaire en Russie a tué sept personnes, et une enquête a été ouverte visant des responsables de l'établissement, selon Le Devoir."
     },
     {
-      "sujet": "Cuba avertissement tensions États-Unis",
-      "fait": "Le leader cubain Miguel Diaz-Canel avertit que La Havane ne cherche pas la guerre mais se défendra en cas d'attaque. (Selon Al Jazeera)"
+      "sujet": "Rappel gouttes oculaires TheraTears",
+      "fait": "Advantage Solutions Inc. rappelle tous les lots de TheraTears Lubricant Eye Drops en raison de préoccupations concernant la stérilité et le risque d'infection, selon Global News."
     },
     {
-      "sujet": "Accident ferroviaire Manitoba frites",
-      "fait": "Une remorque transportant des frites surgelées a été heurtée par un train à un passage à niveau près de Portage la Prairie, au Manitoba, dans la nuit de vendredi. (Selon CBC)"
+      "sujet": "Démission ingénieur Google IA",
+      "fait": "Un deuxième ingénieur de Google a démissionné en raison de préoccupations concernant la sécurité de l'intelligence artificielle, avertissant que l'IA « va trop vite », selon CBC."
     },
     {
-      "sujet": "Procès Mécano verdict culpabilité",
-      "fait": "Les six accusés du mégaprocès Mécano ont été déclarés coupables de complot et de meurtres après dix jours de délibérations. (Selon La Presse)"
+      "sujet": "Feu de forêt et conditions hivernales BC",
+      "fait": "La Colombie-Britannique prévoit un front froid avec des températures suffisamment basses pour la neige dès samedi soir et durant toute la semaine, selon Global News."
     },
     {
-      "sujet": "Contrôle aérien États-Unis rôle IA",
-      "fait": "Les États-Unis envisagent de donner un rôle à l'IA dans le contrôle aérien, le secrétaire des Transports ayant signifié qu'il n'avait pas l'intention de remplacer les contrôleurs aériens. (Selon Le Devoir)"
-    },
-    {
-      "sujet": "Mine cuivre Chili suspension opérations",
-      "fait": "L'organisme de surveillance environnementale du Chili a ordonné à la mine de cuivre Anglo American de suspendre ses opérations pendant 10 jours suite à un déversement. (Selon BBC World)"
+      "sujet": "Explosion bombe synagogue Canada",
+      "fait": "Le gouvernement fédéral refuse d'extrader un professeur reconnu coupable d'attentat à la bombe contre une synagogue, ce qui provoque l'indignation de groupes juifs, selon National Post."
     }
   ]
 }
