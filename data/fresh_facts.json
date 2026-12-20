@@ -1,50 +1,54 @@
 {
-  "generated_at": "2026-12-20T00:30:13.556172+00:00",
+  "generated_at": "2026-12-20T17:37:11.672129+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Tensions Iran-États-Unis",
-      "fait": "Téhran avertit les États-Unis de « risques accrus » si les combats reprennent, selon Al Jazeera. La Syrie et le Népal demandent des comptes pour une frappe israélienne ayant tué quatre soldats de la paix népalais."
+      "sujet": "Lac Ontario renommé aux États-Unis",
+      "fait": "La ville de Rochester et le comté de Monroe dans l'État de New York ont poursuivi le président Donald Trump concernant sa décision de renommer le lac Ontario en « lac America », alléguant que cette mesure a causé des préjudices financiers à la région. Selon CBC, les autorités locales dénoncent également un manque de respect envers les peuples autochtones."
     },
     {
-      "sujet": "Protestations anti-gouvernement Israël",
-      "fait": "Des milliers de manifestants se sont rassemblés samedi soir pour le plus grand rassemblement de protestation depuis la prise de fonction du Premier ministre Gadi Eisenkot, selon CBC World."
+      "sujet": "Ambulance aérienne disparue au Canada",
+      "fait": "Le Bureau de la sécurité des transports du Canada rapporte qu'une ambulance aérienne transportant six personnes a signalé un problème électrique avant de perdre contact et de disparaître plus tôt dans l'année. Selon CBC, l'appareil a disparu après avoir communiqué cette défaillance technique."
     },
     {
-      "sujet": "Cyberattaque Alberta Canada",
-      "fait": "Le gouvernement albertain estime que environ 350 000 personnes sont potentiellement affectées par une cyberattaque, avec vol de numéros d'assurance sociale, adresses et téléphones, selon La Presse et Radio-Canada."
+      "sujet": "Restrictions américaines sur les exportations de puces",
+      "fait": "Le Sénat américain a adopté des restrictions d'exportation de puces suite au scandale Nvidia. Selon Radio-Canada et Le Devoir, ces mesures suscitent des préoccupations chez les alliés de Washington qui pourraient être concernés par certaines restrictions, avec risque de riposte de Pékin."
     },
     {
-      "sujet": "Cyberattaques vague mondiale",
-      "fait": "Des entreprises importantes d'Espagne, Suisse et Australie ont été touchées par une nouvelle vague de cyberattaques samedi, selon Radio-Canada."
+      "sujet": "Attaques contre navires en mer Noire",
+      "fait": "Plus de 170 attaques contre le transport commercial ont été signalées en mer Noire et en mer d'Azov depuis juillet 2026. Selon Al Jazeera, ces incidents reflètent les débordements du conflit russo-ukrainien."
     },
     {
-      "sujet": "Effondrement réseau électrique Nigeria",
-      "fait": "Le réseau national d'électricité du Nigeria s'est effondré à nouveau, affectant le pays le plus peuplé et plus grand producteur pétrolier d'Afrique, selon Al Jazeera."
+      "sujet": "Pont de Crimée endommagé par des drones",
+      "fait": "L'armée ukrainienne a revendiqué une attaque massive par drones contre le pont de Crimée, qui a entraîné l'interruption du transport ferroviaire. Selon BBC World et Radio-Canada, les autorités inspectent la structure pour évaluer les dégâts."
     },
     {
-      "sujet": "Intervention USA armement Israël",
-      "fait": "Le Département d'État américain prévoit de vendre 7,8 milliards de dollars d'armes à quatre alliés, dont 6 milliards pour Israël, ce qui provoque l'indignation d'un démocrate de haut rang, selon BBC World."
+      "sujet": "Exécutions en Jordanie pour terrorisme",
+      "fait": "La Jordanie a exécuté neuf personnes condamnées pour crimes liés au terrorisme. Selon Al Jazeera, ces exécutions ont eu lieu le 20 décembre 2026."
     },
     {
-      "sujet": "Incendie hôpital militaire Russie",
-      "fait": "Un incendie dans un hôpital militaire en Russie a tué sept personnes, et une enquête a été ouverte visant des responsables de l'établissement, selon Le Devoir."
+      "sujet": "Température mondiale record en novembre",
+      "fait": "En novembre 2026, la température moyenne mondiale a dépassé pour la première fois le seuil de 2°C au-dessus des niveaux préindustriels. Selon Ars Technica, cette étape a déclenché des alertes dans le monde entier."
     },
     {
-      "sujet": "Rappel gouttes oculaires TheraTears",
-      "fait": "Advantage Solutions Inc. rappelle tous les lots de TheraTears Lubricant Eye Drops en raison de préoccupations concernant la stérilité et le risque d'infection, selon Global News."
+      "sujet": "Décès d'enfants du froid à Gaza",
+      "fait": "Un quatrième nourrisson est décédé des suites du froid extrême à Gaza. Selon Al Jazeera, les ONG avertissent que l'obstruction israélienne de l'aide humanitaire expose les enfants et les familles à des risques."
     },
     {
-      "sujet": "Démission ingénieur Google IA",
-      "fait": "Un deuxième ingénieur de Google a démissionné en raison de préoccupations concernant la sécurité de l'intelligence artificielle, avertissant que l'IA « va trop vite », selon CBC."
+      "sujet": "Incendie résidentiel-commercial à Montréal",
+      "fait": "Un incendie s'est déclaré dans un immeuble résidentiel et commercial situé à proximité des rues Saint-Jacques et Saint-Philippe à Montréal dimanche matin. Selon La Presse, cet incident a ravagé le bâtiment."
     },
     {
-      "sujet": "Feu de forêt et conditions hivernales BC",
-      "fait": "La Colombie-Britannique prévoit un front froid avec des températures suffisamment basses pour la neige dès samedi soir et durant toute la semaine, selon Global News."
+      "sujet": "Amazon ouvre un centre de données au Québec",
+      "fait": "Amazon installe un centre de données à Saint-Eustache. Selon Le Journal de Montréal, cette installation représente un développement technologique majeur pour la région."
     },
     {
-      "sujet": "Explosion bombe synagogue Canada",
-      "fait": "Le gouvernement fédéral refuse d'extrader un professeur reconnu coupable d'attentat à la bombe contre une synagogue, ce qui provoque l'indignation de groupes juifs, selon National Post."
+      "sujet": "OpenAI revendique solution mathématique Millennium",
+      "fait": "OpenAI affirme avoir résolu la conjecture de Birch et Swinnerton-Dyer, l'un des sept problèmes du prix du Millénaire en mathématiques. Selon The Verge, le scientifique Dan Roberts a annoncé ce résultat sur X, à condition de vérification."
+    },
+    {
+      "sujet": "Gel des investissements EV aux États-Unis",
+      "fait": "Le président Donald Trump a signé un décret exécutif suspendant le financement fédéral des stations de recharge pour véhicules électriques au début de son second mandat. Selon The Verge, cette mesure fait partie d'un ordre intitulé « Unleashing American Energy »."
     }
   ]
 }
