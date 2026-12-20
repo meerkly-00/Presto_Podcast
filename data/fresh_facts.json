@@ -1,54 +1,42 @@
 {
-  "generated_at": "2026-12-20T17:37:11.672129+00:00",
+  "generated_at": "2026-12-20T22:08:04.420299+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Lac Ontario renommé aux États-Unis",
-      "fait": "La ville de Rochester et le comté de Monroe dans l'État de New York ont poursuivi le président Donald Trump concernant sa décision de renommer le lac Ontario en « lac America », alléguant que cette mesure a causé des préjudices financiers à la région. Selon CBC, les autorités locales dénoncent également un manque de respect envers les peuples autochtones."
+      "sujet": "Aide financière canadienne à l'Ukraine",
+      "fait": "Le Canada a fourni 3,15 milliards de dollars à l'Ukraine pour son budget 2027, selon le président Zelenskiy rapporté par Reuters."
     },
     {
-      "sujet": "Ambulance aérienne disparue au Canada",
-      "fait": "Le Bureau de la sécurité des transports du Canada rapporte qu'une ambulance aérienne transportant six personnes a signalé un problème électrique avant de perdre contact et de disparaître plus tôt dans l'année. Selon CBC, l'appareil a disparu après avoir communiqué cette défaillance technique."
+      "sujet": "Poursuite contre Trump sur le lac Ontario",
+      "fait": "La ville de Rochester et le comté de Monroe poursuivent le président Trump en justice vendredi pour son décret renommant le lac Ontario en « lac d'Amérique », contestant son pouvoir à effectuer ce changement et alléguant une violation de la loi fédérale, selon Radio-Canada."
     },
     {
-      "sujet": "Restrictions américaines sur les exportations de puces",
-      "fait": "Le Sénat américain a adopté des restrictions d'exportation de puces suite au scandale Nvidia. Selon Radio-Canada et Le Devoir, ces mesures suscitent des préoccupations chez les alliés de Washington qui pourraient être concernés par certaines restrictions, avec risque de riposte de Pékin."
+      "sujet": "Retrait des casques bleus du Liban",
+      "fait": "Les casques bleus des Nations unies vont se retirer du Liban par étapes, tandis que la mission onusienne en Syrie a été prolongée, selon Al Jazeera."
     },
     {
-      "sujet": "Attaques contre navires en mer Noire",
-      "fait": "Plus de 170 attaques contre le transport commercial ont été signalées en mer Noire et en mer d'Azov depuis juillet 2026. Selon Al Jazeera, ces incidents reflètent les débordements du conflit russo-ukrainien."
+      "sujet": "Nouveau ministre du Pétrole iranien",
+      "fait": "Le Parlement iranien a approuvé Hamid Bovard comme ministre du Pétrole au milieu des sanctions américaines croissantes et des pressions énergétiques, selon Al Jazeera."
     },
     {
-      "sujet": "Pont de Crimée endommagé par des drones",
-      "fait": "L'armée ukrainienne a revendiqué une attaque massive par drones contre le pont de Crimée, qui a entraîné l'interruption du transport ferroviaire. Selon BBC World et Radio-Canada, les autorités inspectent la structure pour évaluer les dégâts."
+      "sujet": "Restriction des exportations de puces américaines",
+      "fait": "Le Sénat américain a adopté des restrictions à l'exportation de puces informatiques suite au scandale Nvidia, selon Radio-Canada."
     },
     {
-      "sujet": "Exécutions en Jordanie pour terrorisme",
-      "fait": "La Jordanie a exécuté neuf personnes condamnées pour crimes liés au terrorisme. Selon Al Jazeera, ces exécutions ont eu lieu le 20 décembre 2026."
+      "sujet": "Réforme des sports universitaires américains",
+      "fait": "Le Congrès américain a approuvé une réforme majeure des sports universitaires établissant des règles nationales régissant la rémunération des athlètes et les transferts, selon CBC World."
     },
     {
-      "sujet": "Température mondiale record en novembre",
-      "fait": "En novembre 2026, la température moyenne mondiale a dépassé pour la première fois le seuil de 2°C au-dessus des niveaux préindustriels. Selon Ars Technica, cette étape a déclenché des alertes dans le monde entier."
+      "sujet": "Augmentation des exportations canadiennes non-américaines",
+      "fait": "Le Canada a augmenté ses exportations vers des pays autres que les États-Unis en 2026, incluant la Pologne, le Mexique, la Chine, le Japon, les Philippines et la Turquie comme partenaires stratégiques, selon Le Devoir."
     },
     {
-      "sujet": "Décès d'enfants du froid à Gaza",
-      "fait": "Un quatrième nourrisson est décédé des suites du froid extrême à Gaza. Selon Al Jazeera, les ONG avertissent que l'obstruction israélienne de l'aide humanitaire expose les enfants et les familles à des risques."
+      "sujet": "Frappes russes en eaux roumaines",
+      "fait": "La Russie a effectué des frappes de drones contre trois navires en eaux roumaines, avec le Canada et l'UE condamnant ces attaques, selon Global News."
     },
     {
-      "sujet": "Incendie résidentiel-commercial à Montréal",
-      "fait": "Un incendie s'est déclaré dans un immeuble résidentiel et commercial situé à proximité des rues Saint-Jacques et Saint-Philippe à Montréal dimanche matin. Selon La Presse, cet incident a ravagé le bâtiment."
-    },
-    {
-      "sujet": "Amazon ouvre un centre de données au Québec",
-      "fait": "Amazon installe un centre de données à Saint-Eustache. Selon Le Journal de Montréal, cette installation représente un développement technologique majeur pour la région."
-    },
-    {
-      "sujet": "OpenAI revendique solution mathématique Millennium",
-      "fait": "OpenAI affirme avoir résolu la conjecture de Birch et Swinnerton-Dyer, l'un des sept problèmes du prix du Millénaire en mathématiques. Selon The Verge, le scientifique Dan Roberts a annoncé ce résultat sur X, à condition de vérification."
-    },
-    {
-      "sujet": "Gel des investissements EV aux États-Unis",
-      "fait": "Le président Donald Trump a signé un décret exécutif suspendant le financement fédéral des stations de recharge pour véhicules électriques au début de son second mandat. Selon The Verge, cette mesure fait partie d'un ordre intitulé « Unleashing American Energy »."
+      "sujet": "Projet pilote de drones policiers à Montréal",
+      "fait": "Le Service de police de Montréal s'apprête à tester des drones pour intervenir lors d'appels d'urgence, notamment dans les situations impliquant un tireur actif, selon Le Devoir et La Presse."
     }
   ]
 }
