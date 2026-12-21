@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-21",
+  "kind": "poll",
+  "text": "Ce matin → Le Congrès américain examine des restrictions à l'exportation de puces vers la Chine.\n\nNouveau : La Chambre a voté pour renforcer les mesures et donner au Congrès plus de\n\nSelon toi, qui devrait avoir le dernier mot sur les exportations de technologies sensibles?",
+  "poll": {
+    "options": [
+      "Le pouvoir exécutif",
+      "Le Congrès (législateurs)",
+      "Les deux conjointement",
+      "Les entreprises privées"
+    ],
+    "duration_minutes": 1440
+  }
+}
