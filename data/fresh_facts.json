@@ -1,42 +1,54 @@
 {
-  "generated_at": "2026-12-20T22:08:04.420299+00:00",
+  "generated_at": "2026-12-21T21:27:44.981914+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Aide financière canadienne à l'Ukraine",
-      "fait": "Le Canada a fourni 3,15 milliards de dollars à l'Ukraine pour son budget 2027, selon le président Zelenskiy rapporté par Reuters."
+      "sujet": "Restrictions américaines sur puces informatiques",
+      "fait": "Le Congrès américain examine des restrictions à l'exportation de puces vers la Chine. Donald Trump pourrait opposer son veto présidentiel au texte. Selon Le Devoir."
     },
     {
-      "sujet": "Poursuite contre Trump sur le lac Ontario",
-      "fait": "La ville de Rochester et le comté de Monroe poursuivent le président Trump en justice vendredi pour son décret renommant le lac Ontario en « lac d'Amérique », contestant son pouvoir à effectuer ce changement et alléguant une violation de la loi fédérale, selon Radio-Canada."
+      "sujet": "Vente d'hélicoptères Black Hawk au Canada",
+      "fait": "Les États-Unis approuvent la vente de 15 hélicoptères UH-60M Black Hawk au Canada dans un contrat de 1,8 milliard de dollars. Le projet avait été gelé l'été précédent dans un contexte de guerre commerciale. Selon Radio-Canada et Global News."
     },
     {
-      "sujet": "Retrait des casques bleus du Liban",
-      "fait": "Les casques bleus des Nations unies vont se retirer du Liban par étapes, tandis que la mission onusienne en Syrie a été prolongée, selon Al Jazeera."
+      "sujet": "Sanctions contre responsables port de Beyrouth",
+      "fait": "Six ans après l'explosion du port de Beyrouth, la justice libanaise a émis un mandat d'arrêt contre l'ex-président Michel Aoun et procédé à des arrestations de hauts gradés. Selon Radio-Canada et Le Devoir."
     },
     {
-      "sujet": "Nouveau ministre du Pétrole iranien",
-      "fait": "Le Parlement iranien a approuvé Hamid Bovard comme ministre du Pétrole au milieu des sanctions américaines croissantes et des pressions énergétiques, selon Al Jazeera."
+      "sujet": "Investissements gouvernementaux américains en tech",
+      "fait": "Le gouvernement Trump a engagé plus de 17 milliards de dollars dans 49 transactions impliquant 42 entreprises et quatre fonds dans les secteurs minier, technologique, de la défense et des semiconducteurs. L'engagement fiscal total est estimé à près de 31 milliards de dollars. Selon Ars Technica."
     },
     {
-      "sujet": "Restriction des exportations de puces américaines",
-      "fait": "Le Sénat américain a adopté des restrictions à l'exportation de puces informatiques suite au scandale Nvidia, selon Radio-Canada."
+      "sujet": "Funérailles d'État pour Paul Martin",
+      "fait": "Le premier ministre Mark Carney a annoncé des funérailles d'État pour l'ancien premier ministre Paul Martin, décédé le 13 décembre à 88 ans. La cérémonie se tiendra le 30 janvier 2027. Selon Radio-Canada."
     },
     {
-      "sujet": "Réforme des sports universitaires américains",
-      "fait": "Le Congrès américain a approuvé une réforme majeure des sports universitaires établissant des règles nationales régissant la rémunération des athlètes et les transferts, selon CBC World."
+      "sujet": "Augmentation des tarifs à Halifax Transit",
+      "fait": "Une hausse des tarifs pour autobus et traversiers est entrée en vigueur le 21 décembre à Halifax, coïncidant avec le lancement de la technologie de paiement par contact. Selon Global News."
     },
     {
-      "sujet": "Augmentation des exportations canadiennes non-américaines",
-      "fait": "Le Canada a augmenté ses exportations vers des pays autres que les États-Unis en 2026, incluant la Pologne, le Mexique, la Chine, le Japon, les Philippines et la Turquie comme partenaires stratégiques, selon Le Devoir."
+      "sujet": "Robots dans construction de fermes solaires",
+      "fait": "L'entreprise Maximo Robotics déploie des robots pour la construction de fermes solaires aux États-Unis, augmentant le rendement de 2,5 fois et permettant plus de 600 modules installés par jour par robot. Selon Ars Technica."
     },
     {
-      "sujet": "Frappes russes en eaux roumaines",
-      "fait": "La Russie a effectué des frappes de drones contre trois navires en eaux roumaines, avec le Canada et l'UE condamnant ces attaques, selon Global News."
+      "sujet": "Restrictions de recherche IA chez Anthropic",
+      "fait": "Anthropic introduit les modèles Claude Opus 5.6 et Claude Sonnet 5.6 avec de nouvelles restrictions, notamment en bloquant l'aide pour la recherche sur le préentraînement des modèles de langage. Selon The Verge."
     },
     {
-      "sujet": "Projet pilote de drones policiers à Montréal",
-      "fait": "Le Service de police de Montréal s'apprête à tester des drones pour intervenir lors d'appels d'urgence, notamment dans les situations impliquant un tireur actif, selon Le Devoir et La Presse."
+      "sujet": "Cyberattaque contre infrastructure espagnole",
+      "fait": "L'autorité du trafic routier en Espagne a été victime d'une cyberattaque qui a perturbé ses services. Les informations des citoyens ont été protégées selon les autorités. Cela survient quelques jours après une cyberattaque contre l'opérateur ferroviaire espagnol. Selon Al Jazeera."
+    },
+    {
+      "sujet": "Fin de mission NASA Mars Odyssey",
+      "fait": "La sonde Mars Odyssey de la NASA a terminé sa mission le 7 décembre après 25 ans en orbite autour de Mars, ayant capturé plus de 1,5 million d'images. Les dernières images incluent le cratère Gale exploré par le rover Curiosity. Selon The Verge."
+    },
+    {
+      "sujet": "Vaccination contre influenza COVID-19 Québec",
+      "fait": "Moins d'un tiers des adultes québécois souffrant de maladies chroniques se sont fait vacciner contre l'influenza et la COVID-19. La directrice nationale de santé publique du Québec prévient que le pic pourrait survenir durant les Fêtes. Selon La Presse."
+    },
+    {
+      "sujet": "Privatisation des aéroports canadiens contestée",
+      "fait": "Des travailleurs protestent le 21 décembre contre les plans fédéraux de privatisation dans quatre grands aéroports canadiens qui permettraient à des investisseurs privés de reprendre les opérations. Selon CBC."
     }
   ]
 }
