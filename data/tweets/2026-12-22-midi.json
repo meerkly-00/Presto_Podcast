@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-22",
+  "kind": "poll",
+  "text": "Ce matin → Le Congrès approuve à l'unanimité (331-0) les contrôles d'exportation de puces IA.\n\nNouveau : les marchés boursiers américains reculent sur fond de ces\n\nCes restrictions sur les puces IA devraient-elles prioritairement viser la sécurité ou la compétitivité économique?",
+  "poll": {
+    "options": [
+      "Priorité à la sécurité",
+      "Priorité à la",
+      "Équilibre entre les deux",
+      "Préoccupé par les deux"
+    ],
+    "duration_minutes": 1440
+  }
+}
