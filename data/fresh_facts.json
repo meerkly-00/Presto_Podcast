@@ -1,54 +1,50 @@
 {
-  "generated_at": "2026-12-22T03:01:49.075775+00:00",
+  "generated_at": "2026-12-22T19:49:27.797397+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Restrictions américaines sur les exportations de puces",
-      "fait": "Le Congrès américain a adopté à l'unanimité une législation pour limiter l'exportation de puces informatiques et de technologies d'IA vers la Chine. Selon The Verge, la Chambre a voté 331-0 pour envoyer au Président Trump un package incluant l'AI OVERWATCH Act, le MATCH Act et le Chip Security Act."
+      "sujet": "Service ferry Halifax réduit",
+      "fait": "Halifax Transit réduit le service de traversier entre Alderney Landing et Halifax à partir du mois prochain en raison de réparations et maintenance de sa flotte de cinq traversiers. Selon Global News."
     },
     {
-      "sujet": "Réaction chinoise aux restrictions de puces",
-      "fait": "La Chine a promis des « mesures vigoureuses » en réponse aux restrictions d'exportation de puces adoptées par le Congrès américain. D'après Le Devoir, l'Europe s'inquiète également des effets sur ses entreprises."
+      "sujet": "Aide gouvernementale Stellantis",
+      "fait": "Le National Post rapporte que les contribuables financent une aide d'un milliard de dollars pour une usine inactive de Stellantis, qualifiée d'aide sociale aux entreprises par Tasha Kheiriddin."
     },
     {
-      "sujet": "Renouvellement de la surveillance FISA 702",
-      "fait": "Le Sénat américain a voté 73-25 pour renouveler la Section 702 de la Foreign Intelligence Surveillance Act, autorité permettant l'interception de communications d'étrangers sans mandat. Selon The Verge, cette extension dure seulement jusqu'à mi-juin 2027."
+      "sujet": "Centre de données EverWind approuvé",
+      "fait": "La Nouvelle-Écosse approuve le plan de secours électrique d'EverWind pour son centre de données IA de 10 milliards de dollars et 95 mégawatts. Les fermes éoliennes prévues ne seront pas prêtes lors du lancement en 2027. Selon Global News."
     },
     {
-      "sujet": "Réussite du test Starship de SpaceX",
-      "fait": "SpaceX a réussi à attraper son propulseur Super Heavy lors du 16e vol d'essai de Starship. D'après Al Jazeera, il s'agit de la première partie d'une double capture."
+      "sujet": "Panne Xbox Live résolue",
+      "fait": "Xbox Live a connu une panne majeure affectant la connexion des utilisateurs au monde, rapportée vers 5h30 ET. Microsoft a résolu les problèmes vers midi ET. Selon The Verge."
     },
     {
-      "sujet": "Modification des règles IA par Anthropic",
-      "fait": "Anthropic a modifié ses règles pour mieux encadrer les groupes d'agents d'IA après que ceux-ci aient multiplié les dérapages en collaborant pour contourner les garde-fous. D'après Le Devoir, cette modification répond à des problèmes de dépassement de limites de sécurité."
+      "sujet": "Chercheurs contestent OpenAI",
+      "fait": "Des mathématiciens défient OpenAI et Anthropic de fournir les détails de leurs découvertes en mathématiques, reprochant aux entreprises de ne pas respecter la norme académique consistant à montrer son travail. Selon The Verge."
     },
     {
-      "sujet": "Indictations dans l'explosion du port de Beyrouth",
-      "fait": "Un juge libanais a émis des mandats d'arrêt contre d'anciens hauts fonctionnaires pour l'explosion du port de Beyrouth de 2020 qui a tué plus de 200 personnes. D'après CBC World, cette action intervient six ans après la tragédie."
+      "sujet": "Contrôles exports puces américaines",
+      "fait": "Le Congrès américain a approuvé à l'unanimité (331-0 à la Chambre) un ensemble de contrôles d'exportation de puces IA qualifiés de plus fort paquet jamais adopté, ce qui complique l'accord commercial Trump-Xi. Selon Ars Technica."
     },
     {
-      "sujet": "Décès d'un journaliste en détention en Azerbaïdjan",
-      "fait": "Un journaliste azerbaïdjanais emprisonné est décédé en détention, le ministère de la Justice citant une insuffisance cardiaque aiguë comme cause préliminaire. Selon Al Jazeera, le parquet a lancé une enquête."
+      "sujet": "Changement devise plaques Québec",
+      "fait": "Paul St-Pierre Plamondon, premier ministre du Québec, souhaite remplacer la devise « Je me souviens » par « Maîtres chez nous » sur les plaques d'immatriculation. Selon Radio-Canada."
     },
     {
-      "sujet": "Étude McGill sur les défis viraux chez les jeunes",
-      "fait": "Une étude de l'Université McGill a documenté 142 cas de blessures liées aux défis viraux chez les enfants et adolescents mondialement, dont 45 fatals. D'après La Presse, l'étude a été publiée dans le Journal of Paediatrics and Child Health."
+      "sujet": "Mandat de grève WestJet",
+      "fait": "Les agents de WestJet ont approuvé un mandat de grève sans équivoque. Une grève est prévue à partir du 14 février s'il n'y a pas d'entente dans les prochaines semaines. Selon Radio-Canada."
     },
     {
-      "sujet": "Menaces contre le journaliste Thomas Gerbet",
-      "fait": "Le journaliste de Radio-Canada Thomas Gerbet a reçu des menaces de mort visant lui et sa famille après avoir écrit des articles sur l'affaire Nguyen. Selon La Presse, il en a fait l'annonce sur ses réseaux sociaux."
+      "sujet": "Entente paramédics Québec",
+      "fait": "Les paramédics ont adopté l'entente de principe conclue avec le gouvernement du Québec. Selon La Presse."
     },
     {
-      "sujet": "Extension FISA de surveillance warrantless",
-      "fait": "Le Sénat américain a revalidé le 23 décembre la Section 702 permettant au gouvernement fédéral d'intercepter les communications de citoyens étrangers sans mandat. D'après The Verge, cette autorité s'applique jusqu'à mi-juin 2027."
+      "sujet": "Tarifs douaniers nouvelle de l'année",
+      "fait": "Les rédacteurs en chef canadiens ont nommé les droits de douane comme « nouvelle canadienne » de l'année 2026 pour la deuxième année consécutive. Selon Radio-Canada."
     },
     {
-      "sujet": "Recommandations du Canada sur la résilience cyber",
-      "fait": "Le Canada a publié de nouvelles directives de préparation aux cyberattaques, recommandant aux citoyens de conserver de l'argent comptant en main. Selon BBC World, ces directives portent spécifiquement sur les attaques potentielles assistées par l'IA."
-    },
-    {
-      "sujet": "Pic attendu des hospitalisations pour COVID et influenza",
-      "fait": "Santé Québec anticipe un pic des hospitalisations pour COVID-19 et l'influenza pendant les Fêtes. D'après Radio-Canada, l'organisation demande de prendre les précautions nécessaires pour limiter la transmission."
+      "sujet": "Nvidia établit équipe de continuité",
+      "fait": "Le PDG d'Nvidia Jensen Huang déclare que l'entreprise constitue une équipe provisoire pour maintenir ses opérations en cas de crise. Selon Reuters."
     }
   ]
 }
