@@ -1,0 +1,85 @@
+# Script Presto — mardi 22 décembre 2026
+
+```xml
+<script>
+  <intro>Bonjour, on est le mardi vingt-deux décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : la riposte de la Chine aux nouvelles règles américaines sur l'exportation de puces, un scandale Nvidia qui a uni le Congrès, l'économie et les marchés avant les Fêtes, et plusieurs dossiers québécois, dont la santé et l'éducation.</intro>
+
+  <chapitre titre="Tech">
+    On commence par la tech, où le dossier des semi-conducteurs domine l'actualité. Selon The Verge, le Congrès américain a envoyé trois projets de loi sur le contrôle des exportations de puces au bureau du président Donald Trump, dans la foulée d'un scandale de sécurité majeur chez Nvidia qui a réussi à unir les élus des deux partis en fin d'année. La Chambre des représentants a voté à l'unanimité, trois cent trente et un voix contre zéro, pour envoyer ce train de mesures, qui inclut l'acte AI OVERWATCH, l'acte MATCH et l'acte sur la sécurité des puces. Le Sénat avait déjà adopté le paquet par consentement unanime.
+
+    Selon la BBC, ce train de mesures donnerait au Congrès un pouvoir de surveillance accru sur les exportations de puces et pourrait exiger que les puces avancées exportées incluent des mécanismes de vérification géographique. La Chine a réagi fermement. Selon CBC World, le ministère du Commerce chinois a averti qu'il prendrait des contre-mesures si les États-Unis allaient de l'avant. La Commission européenne a aussi critiqué le projet de loi, toujours selon la BBC.
+
+    Toujours dans l'univers des géants technologiques, Ars Technica rapporte que l'Electronic Frontier Foundation a lancé une extension de navigateur nommée Just the Links, qui retire les résumés générés par intelligence artificielle des résultats de recherche sur Google et Bing pour ne laisser que les liens vers les pages web. L'organisme a aussi profité d'une lettre ouverte à Google pour revenir sur l'entente d'un milliard de dollars conclue avec la Commission fédérale du commerce américaine, à la suite d'allégations voulant que Google ait déployé Gemini auprès d'enfants de moins de treize ans sans consentement adéquat et récolté leurs données.
+
+    Du côté de Meta, The Verge rapporte le lancement du réseau Muse, qui permet aux assistants personnels d'intelligence artificielle de l'entreprise de communiquer entre eux. Concrètement, le Muse d'une personne pourrait coordonner en arrière-plan avec celui d'un proche ou d'un collègue pour organiser un voyage, planifier une fête ou ajuster un horaire familial.
+
+    En aérospatiale, Ars Technica rapporte que SpaceX approche du statut pleinement opérationnel pour sa fusée Starship. Un responsable des lancements de l'entreprise a précisé que le premier vol depuis la Floride est prévu au début de l'an prochain, alors que les seize vols à ce jour sont tous partis de Starbase, au Texas.
+
+    On termine avec deux textes d'opinion publiés dans Nature. Un premier soutient que la responsabilité scientifique ne s'arrête pas à la publication d'un article. Un deuxième avance que les revues scientifiques ne devraient pas pénaliser les auteurs qui utilisent l'intelligence artificielle pour du simple soutien linguistique.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie. Selon Bloomberg, un recul des titres de semi-conducteurs a mis sur pause le rallye boursier de fin d'année qui animait les marchés américains depuis plusieurs jours. Cela survient après que le Standard and Poor's cinq cents eut connu, toujours selon Bloomberg, sa plus longue série de gains depuis le mois d'octobre.
+
+    Du côté bancaire, le Financial Times rapporte un mouvement de vente marqué sur les titres du secteur. En Inde, toujours selon le Financial Times, les actions ont effacé la totalité des pertes de l'année, un mouvement attribué par le journal à ce qu'il décrit comme une opération anti intelligence artificielle de la part des investisseurs.
+
+    Un autre texte de Bloomberg s'attarde à l'endettement généré par l'essor de l'intelligence artificielle : selon le média, les entreprises du secteur ont contracté mille milliards de dollars de dette, une tendance qui, selon Bloomberg, pourrait forcer les taux d'intérêt à continuer de grimper.
+
+    En Argentine, Bloomberg rapporte que l'économie stagne à l'approche de la campagne de réélection du président Javier Milei.
+
+    Au Canada, Mark Carney fait face à une controverse. Selon BNN Bloomberg, le premier ministre essuie des critiques après avoir aboli une politique climatique datant de l'ère Trudeau. Par ailleurs, National Post rapporte que monsieur Carney affirme que le président Trump s'est montré plus respectueux envers le Canada depuis son discours à Davos, une affirmation que certains commentateurs politiques nuancent en se demandant si le premier ministre canadien a atteint son sommet de popularité, toujours selon National Post. L'ambassadeur américain au Canada a de son côté livré un message après une année jugée mouvementée entre les deux pays. Selon BNN Bloomberg, je le cite : « Good neighbours, they don't always agree. » Fin de citation.
+
+    Enfin, selon le Financial Times, les Nations unies s'apprêtent à nommer leur tout premier dirigeant intérimaire en plus de soixante ans.
+  </chapitre>
+
+  <chapitre titre="International">
+    À l'international, plusieurs dossiers retiennent l'attention, à commencer par le Moyen-Orient. Selon CBC, le président Trump rencontre cette semaine en Floride le nouveau premier ministre israélien Gadi Eisenkot pour la première fois depuis son arrivée au pouvoir, succédant à Benjamin Netanyahu. CBC rapporte que leurs positions sur l'Iran, la Cisjordanie et Gaza pourraient converger davantage que ce n'était le cas avec l'ancien premier ministre.
+
+    Au Liban, CBC World rapporte qu'un juge a émis une vague d'actes d'accusation et de mandats d'arrêt contre d'anciens hauts responsables gouvernementaux, en lien avec l'explosion du port de Beyrouth en deux mille vingt, qui avait fait plus de deux cents morts. Les familles des victimes ont célébré la nouvelle, selon CBC World. Par ailleurs, The Economist rapporte que le mouvement Hezbollah conteste actuellement l'autorité du gouvernement libanais, alors que les forces de maintien de la paix de l'ONU, longtemps critiquées, s'apprêtent à quitter le pays.
+
+    En Iran, la BBC rapporte une intensification de la torture et des exécutions contre les personnes détenues depuis la répression de janvier, selon des groupes de défense des droits humains. Par ailleurs, selon Al Jazeera, l'Iran entend saisir le Conseil de sécurité de l'ONU au sujet des déclarations d'un responsable émirati concernant des frappes, après avoir formellement transmis une protestation au gouvernement des Émirats arabes unis.
+
+    En Ukraine, la BBC rapporte une hausse marquée des attaques russes meurtrières contre Zaporijjia, la grande ville ukrainienne la plus rapprochée de la ligne de front.
+
+    Au Japon, Al Jazeera se penche sur un vaste plan de modernisation de la défense évalué à quatre cent dix milliards de dollars, dans un contexte de tensions militaires croissantes en Asie-Pacifique. L'article pose la question à savoir si cette refonte vise d'abord à contrer la Chine.
+
+    Au Pakistan, Al Jazeera rapporte que l'entreprise canadienne Barrick a invoqué la force majeure pour suspendre ses opérations dans une mine de cuivre et d'or importante, à la suite d'une attaque meurtrière. Le Pakistan affirme détenir des preuves impliquant l'Inde et l'Afghanistan.
+
+    En Inde, la BBC rapporte que le gouvernement interdit désormais aux étrangers de participer à des manifestations antigouvernementales, quelques semaines après qu'un acteur de Bollywood eut été sommé de quitter le pays pour avoir pris part à une manifestation.
+
+    Aux États-Unis, CBC World rapporte qu'un homme reconnu coupable d'avoir tué dix personnes dans une épicerie de Buffalo en deux mille vingt-deux, parce qu'elles étaient noires, a été condamné pour crimes haineux, un verdict qui pourrait mener à la peine de mort fédérale.
+
+    Enfin en France, CBC rapporte que des militants ont manifesté dans une gare parisienne pour dénoncer ce qu'ils décrivent comme l'appareil médiatique de l'extrême droite, en bloquant l'accès à un commerce qui vend des publications associées à cette mouvance.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, plusieurs dossiers de société retiennent l'attention ce matin. Selon La Presse, des enseignants du secondaire peinent à s'expliquer la hausse du taux de réussite à l'épreuve ministérielle d'écriture de juin dernier. Une enseignante de français a réagi, je le cite : « Ces chiffres, c'est n'importe quoi. » Fin de citation. Une autre a précisé que, cette année comme l'an dernier, soixante-trois pour cent de ses élèves étaient en situation d'échec dans le critère orthographe. Selon La Presse, le ministère de l'Éducation n'a pas produit d'analyse pour expliquer cet écart.
+
+    Toujours en éducation, Radio-Canada rapporte le cas d'une enseignante, madame Imane, qui doit quitter ses élèves et le Québec après avoir coché la mauvaise case sur un formulaire d'immigration.
+
+    Du côté de la santé, National Post rapporte qu'un père de famille de quarante-sept ans, René-Moïse Tourigny, est décédé d'un anévrisme de l'aorte après une attente de six heures à l'urgence de l'Hôpital de Saint-Jérôme. Un rapport attribue son décès à un manque de communication au sein de l'établissement. Par ailleurs, Le Devoir rapporte que les stations de métro de Montréal ne sont pas toutes équipées de naloxone, l'antidote utilisé contre les surdoses d'opioïdes, même si les constables spéciaux de la Société de transport de Montréal en transportent sur eux.
+
+    En matière de sécurité publique, Global News rapporte qu'une femme dans la trentaine a été accusée de meurtre au premier degré après la mort d'un enfant de cinq ans au Québec. Les services d'urgence avaient été appelés tôt dimanche matin.
+
+    Sur le plan de la cybersécurité, CBC rapporte qu'un groupe de pirates informatiques jusque-là inconnu, nommé Azur, a revendiqué la cyberattaque massive survenue la semaine dernière contre le gouvernement de l'Alberta, qui aurait affecté environ trois cent cinquante mille personnes selon les autorités provinciales. Le Journal de Montréal rapporte par ailleurs qu'une cyberattaque distincte a exposé les données personnelles de clients d'IKEA.
+
+    Du côté des finances personnelles, Radio-Canada rapporte le cas d'une femme, Mieke Maria Peeters, qui peine encore à rétablir son dossier de crédit un an et demi après avoir découvert que des comptes avaient été ouverts frauduleusement en son nom. Toujours selon Radio-Canada, Ottawa a remboursé trois cent sept millions de dollars pour du cannabis médical destiné aux vétérans, qui sont aujourd'hui cinquante fois plus nombreux à en consommer qu'il y a dix ans.
+
+    En matière d'infrastructures, La Presse se penche sur l'électrification de la flotte de camions-nacelles d'Hydro-Québec, un symbole bien connu qui pose des défis technique particuliers.
+
+    Enfin, un mot sur un deuil national : le Journal de Montréal rapporte que l'ancien premier ministre Paul Martin aura droit à des funérailles d'État.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. À Toronto, Sportsnet rapporte que la saison des Maple Leafs a atteint un nouveau creux avec la mise au banc du joueur William Nylander lors du dernier match à domicile avant Noël, dans un contexte de tension grandissante au sein de l'équipe.
+
+    À Vancouver, Sportsnet souligne que les Canucks ont profité d'une rare victoire à domicile, seulement leur troisième de la saison, avant d'entamer une pause de quatre jours pour Noël. L'équipe occupe actuellement le dernier rang de la Ligue nationale de hockey.
+
+    Autour de la ligue, Sportsnet rapporte aussi que le Sénat américain a adopté l'acte sur la protection du sport universitaire, qui pourrait avoir des répercussions importantes sur la NCAA, la Ligue canadienne de hockey junior et la Ligue nationale de hockey. Du côté québécois, TVA Sports rapporte que la Ligue de hockey junior majeur du Québec y voit des conséquences très favorables pour elle.
+
+    En Argentine, Al Jazeera rapporte qu'un tribunal doit annoncer son verdict dans le procès lié à la mort de Diego Maradona en deux mille vingt, qui implique trois médecins, deux infirmières et une psychologue, au terme d'un procès qui a duré six mois.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du vingt-deux décembre. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
