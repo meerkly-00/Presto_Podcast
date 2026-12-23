@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-23",
+  "kind": "poll",
+  "text": "Ce matin → Au moins 12 morts dans des frappes russes à Kyiv, deux jours avant un cessez-le-feu de Noël.\n\nNouveau bilan : au moins 17 personnes tuées mardi soir.\n\nComment vois-tu l'impact des trêves de Noël dans les conflits armés?",
+  "poll": {
+    "options": [
+      "Utiles pour protéger les",
+      "Symboles sans effet",
+      "Outils pour négocier la",
+      "Occasions de"
+    ],
+    "duration_minutes": 1440
+  }
+}
