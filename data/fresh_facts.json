@@ -1,50 +1,54 @@
 {
-  "generated_at": "2026-12-22T19:49:27.797397+00:00",
+  "generated_at": "2026-12-23T01:58:23.831273+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Service ferry Halifax réduit",
-      "fait": "Halifax Transit réduit le service de traversier entre Alderney Landing et Halifax à partir du mois prochain en raison de réparations et maintenance de sa flotte de cinq traversiers. Selon Global News."
+      "sujet": "Décès de Clint Eastwood",
+      "fait": "Le cinéaste et acteur Clint Eastwood est décédé, rapporte le New York Times selon Radio-Canada."
     },
     {
-      "sujet": "Aide gouvernementale Stellantis",
-      "fait": "Le National Post rapporte que les contribuables financent une aide d'un milliard de dollars pour une usine inactive de Stellantis, qualifiée d'aide sociale aux entreprises par Tasha Kheiriddin."
+      "sujet": "Projet de sécurité Snowbirds annulé",
+      "fait": "L'Aviation royale canadienne a discrètement abandonné un projet de sécurité de 3 millions de dollars pour les Snowbirds, selon CBC News."
     },
     {
-      "sujet": "Centre de données EverWind approuvé",
-      "fait": "La Nouvelle-Écosse approuve le plan de secours électrique d'EverWind pour son centre de données IA de 10 milliards de dollars et 95 mégawatts. Les fermes éoliennes prévues ne seront pas prêtes lors du lancement en 2027. Selon Global News."
+      "sujet": "Pénurie de liquidités bancaires Canada",
+      "fait": "Plusieurs succursales bancaires canadiennes signalent des difficultés à retirer de l'argent suite à un avertissement d'urgence fédérale concernant une cyberattaque, selon Global News."
     },
     {
-      "sujet": "Panne Xbox Live résolue",
-      "fait": "Xbox Live a connu une panne majeure affectant la connexion des utilisateurs au monde, rapportée vers 5h30 ET. Microsoft a résolu les problèmes vers midi ET. Selon The Verge."
+      "sujet": "Trump et Eisenkot rencontre Iran",
+      "fait": "Le président américain Donald Trump déclare après une rencontre avec le premier ministre israélien Gadi Eisenkot qu'il n'y a 'aucun plan immédiat' pour une action militaire contre l'Iran, selon CBC."
     },
     {
-      "sujet": "Chercheurs contestent OpenAI",
-      "fait": "Des mathématiciens défient OpenAI et Anthropic de fournir les détails de leurs découvertes en mathématiques, reprochant aux entreprises de ne pas respecter la norme académique consistant à montrer son travail. Selon The Verge."
+      "sujet": "Accusation meurtre explosion Beyrouth",
+      "fait": "Plus de 50 personnes, dont l'ancien premier ministre libanais, sont accusées du meurtre relatif à l'explosion de Beyrouth du 4 août 2020 qui a tué plus de 220 personnes, selon Al Jazeera."
     },
     {
-      "sujet": "Contrôles exports puces américaines",
-      "fait": "Le Congrès américain a approuvé à l'unanimité (331-0 à la Chambre) un ensemble de contrôles d'exportation de puces IA qualifiés de plus fort paquet jamais adopté, ce qui complique l'accord commercial Trump-Xi. Selon Ars Technica."
+      "sujet": "Puces Nvidia dans drones iraniens",
+      "fait": "Des puces Nvidia ont été découvertes dans des drones iraniens, acheminées via l'Asie du Sud-Est et la Chine, selon Radio-Canada et le New York Times."
     },
     {
-      "sujet": "Changement devise plaques Québec",
-      "fait": "Paul St-Pierre Plamondon, premier ministre du Québec, souhaite remplacer la devise « Je me souviens » par « Maîtres chez nous » sur les plaques d'immatriculation. Selon Radio-Canada."
+      "sujet": "Glissement de terrain Pérou",
+      "fait": "Un deuxième glissement de terrain en deux semaines au Pérou a tué au moins 23 personnes à San Gaban dans le département de Puno, selon CBC World."
     },
     {
-      "sujet": "Mandat de grève WestJet",
-      "fait": "Les agents de WestJet ont approuvé un mandat de grève sans équivoque. Une grève est prévue à partir du 14 février s'il n'y a pas d'entente dans les prochaines semaines. Selon Radio-Canada."
+      "sujet": "Restriction puces américaines Chine",
+      "fait": "La Chine avertit qu'elle prendra des 'contre-mesures' si les États-Unis appliquent des restrictions sur les exportations de puces et d'IA votées par le Congrès, selon l'Associated Press."
     },
     {
-      "sujet": "Entente paramédics Québec",
-      "fait": "Les paramédics ont adopté l'entente de principe conclue avec le gouvernement du Québec. Selon La Presse."
+      "sujet": "SpaceX capture Starship orbite",
+      "fait": "SpaceX a rattrapé la fusée Starship à sa tour de lancement après son retour orbital de 22 heures en déployant 24 satellites Starlink, selon Ars Technica."
     },
     {
-      "sujet": "Tarifs douaniers nouvelle de l'année",
-      "fait": "Les rédacteurs en chef canadiens ont nommé les droits de douane comme « nouvelle canadienne » de l'année 2026 pour la deuxième année consécutive. Selon Radio-Canada."
+      "sujet": "Réforme plaque immatriculation Québec",
+      "fait": "Le premier ministre québécois Paul St-Pierre Plamondon propose de changer la devise 'Je me souviens' en 'Maîtres chez nous' sur les plaques immatriculation, selon CBC."
     },
     {
-      "sujet": "Nvidia établit équipe de continuité",
-      "fait": "Le PDG d'Nvidia Jensen Huang déclare que l'entreprise constitue une équipe provisoire pour maintenir ses opérations en cas de crise. Selon Reuters."
+      "sujet": "Visite Plamondon France janvier",
+      "fait": "Le premier ministre québécois Paul St-Pierre Plamondon se rendra en France du 12 au 15 janvier pour rencontrer Emmanuel Macron, selon Le Devoir."
+    },
+    {
+      "sujet": "Accord vente propriété Trump",
+      "fait": "Donald Trump confirme un accord de vente d'une propriété historique près de la Maison-Blanche à sa fondation de bibliothèque pour 25 millions de dollars, selon la BBC."
     }
   ]
 }
