@@ -23,6 +23,17 @@
       <link>https://www.prestopodcast.online</link>
     </image>
     <item>
+      <title>Presto — édition du 23 décembre 2026</title>
+      <description>Au menu : International, Économie et marchés, Actualité québécoise et canadienne, Tech, Sport</description>
+      <pubDate>Wed, 23 Dec 2026 11:01:38 +0000</pubDate>
+      <guid isPermaLink="false">https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-23/2026-12-23.mp3</guid>
+      <enclosure url="https://github.com/meerkly-00/Presto_Podcast/releases/download/2026-12-23/2026-12-23.mp3" type="audio/mpeg" length="8118826"/>
+      <itunes:duration>753</itunes:duration>
+      <itunes:summary>Au menu : International, Économie et marchés, Actualité québécoise et canadienne, Tech, Sport</itunes:summary>
+      <itunes:episode>214</itunes:episode>
+      <itunes:image href="https://www.prestopodcast.online/artwork-v2.jpg"/>
+    </item>
+    <item>
       <title>Presto — édition du 22 décembre 2026</title>
       <description>Au menu : Tech, Économie et marchés, International, Actualité québécoise et canadienne, Sport</description>
       <pubDate>Tue, 22 Dec 2026 11:01:46 +0000</pubDate>

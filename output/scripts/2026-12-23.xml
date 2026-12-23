@@ -1,0 +1,85 @@
+```xml
+<script>
+  <intro>Bonjour, on est le mercredi vingt-trois décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : le décès de Clint Eastwood, les frappes russes en Ukraine à la veille du cessez-le-feu de Noël, la rencontre entre Donald Trump et Gadi Eisenkot, les marchés secoués par le dossier des semi-conducteurs, et un peu de tech et de sport.</intro>
+
+  <chapitre titre="International">
+    On commence par une nouvelle qui touche le monde du cinéma. Selon CBC, l'acteur et réalisateur Clint Eastwood est mort à l'âge de quatre-vingt-seize ans. CBC le décrit comme une figure marquante d'Hollywood, passé du rôle du policier Dirty Harry à une carrière de réalisateur primée aux Oscars, notamment pour Unforgiven et Million Dollar Baby.
+
+    En Ukraine, la situation reste tendue à la veille d'une trêve prévue pour Noël. Selon la BBC et CBC, des frappes russes ont tué au moins douze personnes à Kyiv et dans d'autres villes ukrainiennes cette nuit, à l'aide de missiles balistiques et de drones. Parmi les victimes figurent une mère et ses deux filles, à Zaporijjia, selon la BBC. Les frappes ont aussi coupé l'électricité à des milliers de foyers à Kyiv. Ces attaques surviennent deux jours avant l'entrée en vigueur d'un cessez-le-feu pour les Fêtes.
+
+    Au Moyen-Orient, le président Trump a rencontré mardi le nouveau premier ministre israélien Gadi Eisenkot pour la première fois depuis son arrivée au pouvoir. Selon la BBC et CBC, Trump a affirmé qu'il n'existe « no immediate plan » pour une nouvelle action militaire contre l'Iran. En anglais, je le cite : "best friend of Israel". Fin de citation, c'est ainsi qu'Eisenkot a décrit Trump lors de cette rencontre. Al Jazeera rapporte que des analystes évoquent un changement de stratégie des États-Unis et d'Israël envers l'Iran, misant davantage sur les sanctions, les assassinats ciblés et le sabotage plutôt que sur une confrontation militaire directe.
+
+    À Gaza, Al Jazeera rapporte que des frappes israéliennes ont tué au moins quatre personnes. Le Hamas accuse le Board of Peace, dirigé par les États-Unis, d'ignorer les morts à Gaza, tandis qu'Israël exige un désarmement du mouvement dans un délai de trois mois.
+
+    En Afghanistan, selon Al Jazeera, le gouvernement taliban affirme qu'une attaque pakistanaise a tué douze personnes, en majorité des femmes et des enfants.
+
+    Ailleurs, la Serbie a franchi une étape politique. Selon la BBC, le mouvement étudiant qui a mené à la destitution de l'ancien président Vučić il y a deux mois s'est finalement entendu sur un choix de premier ministre, soit Dejan Šoškić, ancien gouverneur de la Banque nationale de Serbie.
+
+    Du côté de la santé publique, CBC rapporte que le Kenya a déclaré la fin de son éclosion d'Ebola après une période de quarante-deux jours sans nouveau cas. Cette éclosion faisait partie d'une épidémie plus large centrée en République démocratique du Congo, la deuxième en importance jamais enregistrée dans le monde.
+
+    Enfin, au Liban, Al Jazeera souligne un développement pour les infrastructures du pays : le premier vol commercial a décollé de l'aéroport René Mouawad, qui devient un deuxième pôle de vols internationaux pour le pays.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où le dossier des semi-conducteurs continue de dominer les marchés. Selon Bloomberg, les actions américaines s'apprêtent à mettre fin à une séquence de quatre jours de hausse en raison d'un resserrement attendu des règles encadrant l'exportation de puces. Reuters rapporte que Wall Street a clôturé en baisse, les inquiétudes entourant l'intelligence artificielle s'ajoutant à la hausse des prix du pétrole provoquée par des attaques contre des navires au Moyen-Orient.
+
+    Toujours selon CBC, le président Trump se retrouve pris entre deux feux sur ce dossier : signer les nouvelles règles de contrôle à l'exportation de puces risquerait d'aggraver la guerre commerciale avec la Chine dans le secteur des hautes technologies, mais refuser de les signer l'exposerait à une nouvelle réprimande bipartisane du Congrès.
+
+    Du côté de l'énergie, Bloomberg rapporte que les prix du pétrole se maintiennent à un niveau élevé alors que les attaques contre des navires se multiplient, ce qui menace l'approvisionnement mondial. Selon Reuters, qui cite le chef de l'Agence internationale de l'énergie dans les pages du Financial Times, la guerre entre les États-Unis et l'Iran provoque un changement profond sur les marchés de l'énergie. En parallèle, Bloomberg note que les métaux industriels ont reculé, dans un contexte où l'appétit pour le risque diminue sur l'ensemble des marchés.
+
+    Au Canada, Bloomberg et Reuters rapportent que le pays diversifie ses échanges commerciaux vers des secteurs exempts de droits de douane, alors que les manufacturiers canadiens continuent d'éprouver des difficultés. Le dollar canadien demeure sous le seuil de soixante-dix cents américains, selon BNN Bloomberg, les perspectives de taux d'intérêt au Canada et aux États-Unis continuant de peser sur le huard.
+
+    En Ontario, Radio-Canada rapporte que l'alcool américain continuera d'être banni des tablettes de la LCBO. Malgré la possibilité d'une entente commerciale à tout moment entre le Canada et les États-Unis, le ministre des Finances ontarien reste catégorique sur ce point.
+
+    Du côté des entreprises, CBC rapporte que l'industrie du cinéma a connu en deux mille vingt-six sa meilleure année depuis la pandémie, une bonne nouvelle pour les salles de cinéma, dont Cineplex, dont le président-directeur général souligne que le public s'est déplacé autant pour les grandes franchises que pour les films indépendants.
+
+    Un dernier mot sur un cas de fraude résolu : selon CBC, l'entreprise Rogers, propriétaire de la marque Fido, reconnaît qu'un compte frauduleux avait été ouvert au nom d'une femme d'Ottawa et affirme prendre des mesures pour corriger son dossier de crédit, après presque dix-huit mois de démarches de la part de la victime.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, plusieurs dossiers de société retiennent l'attention à l'approche de Noël. Radio-Canada rapporte le cas de Liana, une femme dont la famille sera expulsée vers la Colombie malgré une demande humanitaire toujours en cours, une situation qui illustre les enjeux liés aux déportations pendant la période des Fêtes.
+
+    La Presse publie un dossier sur les jeunes qui dépensent des sommes importantes dans le jeu en ligne, parfois de l'argent qu'ils ne possèdent pas. Des centres de thérapie offrent maintenant des conseils aux familles touchées, et de nouveaux outils technologiques semblent aider à encadrer ce problème, selon La Presse.
+
+    Toujours à Montréal, La Presse publie un texte sur la prévention des féminicides, dans lequel une avocate rend hommage à son amie Lisette, victime d'un féminicide, lors de ses funérailles.
+
+    Du côté de l'environnement, La Presse souligne que plusieurs administrations municipales au Québec privilégient maintenant la protection des arbres plutôt que la capture et le déplacement des castors jugés indésirables.
+
+    Pour les consommateurs, Radio-Canada rappelle les heures d'ouverture des commerces pendant le congé de Noël : les grandes surfaces pourront accueillir les clients jusqu'à vingt et une heures le vingt-quatre décembre, dans le cadre d'un projet-pilote, mais devront demeurer fermées le vingt-cinq décembre. Les pharmacies, elles, pourront servir la clientèle les vingt-quatre, vingt-cinq et vingt-six décembre. Les succursales de la Société des alcools du Québec seront ouvertes jusqu'à dix-sept heures le vingt-quatre décembre, mais fermées le jour de Noël.
+
+    Ailleurs au pays, le Journal de Montréal rapporte les dates de versement de l'Allocation canadienne pour l'épicerie prévues pour l'année deux mille vingt-sept.
+
+    Du côté des tribunaux, le National Post rapporte qu'un juge a qualifié de cas le plus troublant de sa carrière le procès pour homicide involontaire de deux parents de Duncan, en Colombie-Britannique, dont la fille de six ans est morte de malnutrition sans avoir été amenée à l'hôpital.
+
+    Enfin, au Sénat canadien, le National Post rapporte que des sénateurs ont exprimé de profondes réserves avant d'adopter le projet de loi C-trente-neuf, controversé pour ses répercussions sur les peuples autochtones. Un sénateur s'est excusé, selon le National Post, pour l'érosion de la confiance que ce vote pourrait entraîner.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, SpaceX a franchi une étape importante. Selon Ars Technica, le vaisseau Starship a complété avec succès un vol de près de vingt-trois heures, incluant quatorze orbites autour de la Terre et le déploiement de vingt-quatre satellites Starlink, avant d'être récupéré par les bras mécaniques de la tour de lancement au Texas. Il s'agit de la deuxième fois que l'entreprise réussit cette manœuvre de récupération.
+
+    En parallèle, la Station spatiale internationale fait face à un problème technique. Selon Ars Technica, la NASA a programmé des sorties spatiales d'urgence, possiblement jusqu'à trois, pour réparer une boucle de refroidissement tombée en panne lundi. L'agence précise que la station demeure fonctionnelle grâce à la deuxième boucle de refroidissement, toujours opérationnelle.
+
+    Du côté de l'intelligence artificielle, The Verge rapporte que des mathématiciens demandent à OpenAI et Anthropic de faire la preuve de leurs prétendues avancées sur certains des plus grands problèmes mathématiques non résolus. Selon The Verge, les deux entreprises annoncent des résultats sans fournir de détails vérifiables, ce qui frustre la communauté scientifique.
+
+    Toujours en intelligence artificielle, Nature rapporte les propos du responsable de la recherche chez Google, Yossi Matias, qui soutient que l'IA accélère la découverte scientifique au point où les systèmes universitaires devront s'adapter en conséquence.
+
+    Du côté judiciaire, The Verge rapporte que l'entreprise Superhuman, propriétaire de Grammarly, a accepté de verser entre trois et trois virgule cinq millions de dollars pour régler un recours collectif. La poursuite, intentée par la journaliste Julia Angwin, alléguait que la fonction d'intelligence artificielle « Expert Review » utilisait sans permission les noms de journalistes et d'experts, dont des membres du personnel de The Verge.
+
+    En sécurité informatique, Ars Technica rapporte la découverte d'une faille dans le noyau Linux, surnommée Dirty Wrap, qui permet à des utilisateurs non privilégiés d'obtenir un accès root en quelques secondes. La faille existe depuis deux mille dix-huit et touche plusieurs distributions, dont Debian, Fedora, et plusieurs installations Ubuntu demeurent vulnérables.
+
+    Finalement, The Verge présente un nouveau téléphone à quatre-vingt-dix-neuf dollars américains, le Violet Phone, dont le système d'exploitation ouvert permet aux utilisateurs de coder eux-mêmes leurs applications à l'aide de l'intelligence artificielle.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. À Toronto, Sportsnet rapporte que les Maple Leafs ont subi une sixième défaite consécutive, cette fois à Detroit. Le gardien Sergei Bobrovsky, âgé de trente-huit ans, a maintenant perdu douze départs de suite.
+
+    À Montréal, Sportsnet souligne que les Canadiens ont laissé filer un point lors d'une défaite à Columbus, qui clôt un voyage difficile marqué par un manque de constance.
+
+    À Winnipeg, Global News rapporte que les Jets ont vaincu les Predators de Nashville trois à deux en tirs de barrage. Mark Scheifele a marqué le but vainqueur lors de son millième match dans la Ligue nationale de hockey.
+
+    À Toronto toujours, mais du côté du basketball, Sportsnet souligne que les Raptors ont connu la meilleure soirée de la carrière d'Immanuel Quickley, qui n'a toutefois pas suffi à éviter la défaite contre les Wizards de Washington.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du mercredi vingt-trois décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
