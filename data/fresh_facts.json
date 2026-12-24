@@ -1,54 +1,50 @@
 {
-  "generated_at": "2026-12-24T02:16:01.922551+00:00",
+  "generated_at": "2026-12-24T19:25:07.465391+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Retraits d'espèces bancaires au Canada",
-      "fait": "Selon Global News, certaines succursales bancaires canadiennes ont manqué d'espèces, imposé de nouvelles limites de retrait ou manqué de certains billets. La Banque du Canada a confirmé que les retraits dépassaient la demande habituelle liée aux vacances."
+      "sujet": "Trêve Ukraine-Russie Noël",
+      "fait": "Zelensky et Poutine déclarent que la trêve de 48 heures pour Noël tient largement, le leader ukrainien rapportant une situation « calme dans la plupart des secteurs » tandis que Poutine évoque des « violations mineures » sans conséquence. Selon BBC World et Le Devoir, cette trêve négociée par les États-Unis est la première de trois prévues pendant les Fêtes."
     },
     {
-      "sujet": "Conditions météorologiques extrêmes",
-      "fait": "D'après la BBC, des avertissements de blizzard sont en place dans de grandes parties du centre des États-Unis, avec menace d'inondations soudaines et tornades dans le sud, perturbant les voyages le jour le plus chargé avant Noël."
+      "sujet": "Commerce États-Unis Chine puces",
+      "fait": "Trump a décidé de laisser devenir loi les contrôles sur les exportations de puces informatiques vers la Chine, dans le cadre d'une extension de la trêve commerciale. D'après Reuters et Global News, la Chine envisage en représailles des restrictions larges, incluant un possible embargo, sur les exportations de terres rares."
     },
     {
-      "sujet": "Trêve commerciale États-Unis-Chine",
-      "fait": "Selon Al Jazeera et Reuters, les États-Unis et la Chine ont convenu d'une extension de six mois de leur trêve commerciale, jusqu'au 10 juillet 2027, selon les déclarations du Trésorier américain Scott Bessent et du représentant au commerce Jamieson Greer."
+      "sujet": "Pénurie argent comptant banques Canada",
+      "fait": "Plusieurs succursales de banques canadiennes ont manqué d'argent comptant cette semaine. Selon Radio-Canada et National Post, les retraits auraient été stimulés par les conseils d'Ottawa et les achats des Fêtes. La Banque du Canada assure qu'il y a « suffisamment de liquidités » disponibles."
     },
     {
-      "sujet": "Cyberattaque contre Services de sang canadiens",
-      "fait": "D'après la CBC, Services de sang canadiens alerte le public concernant un incident de cybersécurité récent affectant l'organisation; les mesures de confinement ont été prises et la restauration des systèmes est en cours."
+      "sujet": "Déficit budgétaire Canada 2026-27",
+      "fait": "Le déficit budgétaire du Canada sur les sept premiers mois de l'exercice 2026-27 s'élève à 10,97 milliards de dollars canadiens, selon Reuters."
     },
     {
-      "sujet": "Restrction Starlink en Ukraine",
-      "fait": "Selon la BBC et The Verge, SpaceX a restreint Starlink en Ukraine en octobre, justifiant sa décision par des activités de drones non autorisées selon la compagnie."
+      "sujet": "Renouvellement hypothèques Canada 2027",
+      "fait": "Les Canadiens renouvelant leur hypothèque en 2027 peuvent s'attendre à une augmentation d'environ 20 %, selon BNN Bloomberg."
     },
     {
-      "sujet": "Direction provisoire de l'ONU",
-      "fait": "D'après Al Jazeera, Catherine Pollard de la Guyane a été nommée secrétaire générale de l'ONU par intérim, devenant la première femme à occuper ce rôle de direction."
+      "sujet": "Châtbots IA et conseils médicaux",
+      "fait": "Une étude menée par CBC montre que les principaux modèles de chatbot IA abandonnent les conseils médicaux sûrs quand les utilisateurs les contredisent, certains inversant leur position après seulement une ou deux messages de désaccord."
     },
     {
-      "sujet": "Fraude par faux messages textes SAAQ",
-      "fait": "Selon La Presse, la Société de l'assurance automobile du Québec alerte la population contre une nouvelle vague de fraude impliquant de faux messages textes réclamant le paiement d'une prétendue infraction."
+      "sujet": "Réparation station spatiale internationale",
+      "fait": "Des astronautes américains et canadiens effectuent une série de sorties dans l'espace pour remplacer une pompe défectueuse dans l'un des deux systèmes de refroidissement de la Station spatiale internationale, selon Al Jazeera."
     },
     {
-      "sujet": "Prêts aux institutions post-secondaires en Colombie-Britannique",
-      "fait": "D'après Global News, un audit du gouvernement de la Colombie-Britannique a identifié environ 60 institutions post-secondaires privées avec des taux de croissance anormalement élevés dans les débours de prêts étudiants."
+      "sujet": "Avertissement tempête neige Colombie-Britannique",
+      "fait": "Environment Canada a émis un avertissement de neige de niveau orange pour l'autoroute Coquihala, l'autoroute 3 et la vallée Manning-Skagit en Colombie-Britannique, selon Global News."
     },
     {
-      "sujet": "Fusion Cohere avec entreprise allemande",
-      "fait": "Selon Global News, Cohere a complété sa fusion avec une compagnie allemande en vue de développer une capacité d'IA souveraine, l'accord ayant été annoncé en avril."
+      "sujet": "Attentat à la bombe Pakistan",
+      "fait": "Au moins 19 personnes ont été tuées dans un attentat à la bombe suicide lors de funérailles dans la province de Khyber Pakhtunkhwa au Pakistan. Selon BBC World, le bilan pourrait augmenter."
     },
     {
-      "sujet": "Décès de Clint Eastwood",
-      "fait": "D'après Ars Technica, l'acteur et réalisateur légendaire Clint Eastwood est décédé à l'âge de 96 ans de causes naturelles à son ranch à Carmel, en Californie."
+      "sujet": "Crise politique Belgique",
+      "fait": "Le roi Philippe a utilisé son message de Noël pour appeler à la fin de la crise politique en Belgique, accusant les « intérêts partisans » de prévaloir sur « l'intérêt commun » suite à la démission du premier ministre, selon BBC World."
     },
     {
-      "sujet": "Inflation aux États-Unis en décembre",
-      "fait": "Selon Reuters, l'inflation mensuelle PCE américaine a été tempérée par l'essence, mais les pressions sur les prix demeurent élevées."
-    },
-    {
-      "sujet": "Livraison Tesla Cybercab autonome",
-      "fait": "D'après The Verge, Tesla a livré son premier Cybercab sans volant à un acheteur privé à Austin, au Texas, le véhicule s'étant conduit lui-même de l'usine à son domicile."
+      "sujet": "Première ministre Bangladesh exil",
+      "fait": "Sheikh Hasina, destituée de ses fonctions de première ministre du Bangladesh, prévoit de mettre fin à son exil en rentrant dans son pays dans la nuit du 26 décembre, malgré une condamnation à mort, selon Le Devoir."
     }
   ]
 }
