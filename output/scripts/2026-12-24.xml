@@ -1,0 +1,61 @@
+```xml
+<script>
+  <intro>Bonjour, on est le jeudi vingt-quatre décembre deux mille vingt-six. Joyeux réveillon à toutes et à tous. Voici votre Presto en environ quinze minutes. Au menu : la trêve de Noël en Ukraine, la prolongation de la trêve commerciale entre les États-Unis et la Chine, les marchés, la tech, et un dossier québécois sur les agents correctionnels de Sorel-Tracy.</intro>
+
+  <chapitre titre="International">
+    On commence par l'Ukraine. Selon Radio-Canada, la Russie accuse l'Ukraine d'avoir violé le cessez-le-feu de Noël, une trêve de quarante-huit heures qui doit être la première de trois prévues au cours des deux prochaines semaines. CBC World rapporte que l'heure prévue du début de cette trêve est passée après une journée de bombardements russes meurtriers. Selon Al Jazeera, ces frappes ont fait au moins vingt morts à travers l'Ukraine dans les heures précédant l'entrée en vigueur du cessez-le-feu.
+
+    Du côté diplomatique, la BBC rapporte que Kyiv, avec plusieurs alliés dont le Royaume-Uni et la France, demande que cette trêve de quarante-huit heures soit prolongée de deux semaines, voire davantage. Al Jazeera souligne que l'histoire des précédents accords de ce type suggère qu'ils tiennent rarement.
+
+    Toujours dans ce dossier, la BBC rapporte que SpaceX a confirmé avoir délibérément ralenti le service Starlink en Ukraine, invoquant une utilisation jugée non autorisée et extensive de drones par les forces ukrainiennes. The Verge précise que l'entreprise a tenté de clarifier la distinction entre le service commercial Starlink et le réseau militaire Starshield, sans toutefois préciser si la décision venait d'Elon Musk ou de Donald Trump. Ars Technica ajoute que SpaceX a publié cette déclaration alors que le Congrès américain s'apprête à tenir des audiences sur la question.
+
+    Au Moyen-Orient, Al Jazeera rapporte qu'une frappe israélienne a tué un homme et sa femme à Gaza, blessant leurs enfants, alors que le générateur d'un hôpital pédiatrique est tombé en panne. Toujours selon Al Jazeera, une force internationale de stabilisation doit être déployée à Gaza d'ici février. Par ailleurs, Reuters rapporte que le pétrole a reculé après que Donald Trump eut écarté une action militaire immédiate contre l'Iran.
+
+    Du côté américain, l'Associated Press rapporte qu'un juge fédéral a bloqué le projet de l'administration Trump de déporter des milliers de réfugiés somaliens. CBC World précise que l'administration prévoyait le renvoi d'environ quatre mille quatre cents Somaliens déjà vérifiés mais sans statut de résident permanent, une mesure dénoncée par les communautés somaliennes aux États-Unis comme une forme de discrimination. En parallèle, Al Jazeera et la BBC rapportent que des tempêtes hivernales sévères perturbent les déplacements à travers les États-Unis en cette période de pointe des voyages des Fêtes, avec alertes au blizzard et risques d'inondations éclair et de tornades dans le sud du pays.
+
+    Ailleurs, CBC World rapporte une controverse entourant la candidature au poste de secrétaire général des Nations unies, les observateurs évoquant un désaccord rarement vu dans ce type d'élection, ce qui inquiète quant à l'avenir de l'organisation. Et CBC World souligne que l'Espagne boycottera l'édition deux mille vingt-sept du concours Eurovision pour protester contre la participation d'Israël, après avoir déjà boycotté l'édition de deux mille vingt-six.
+
+    Enfin, un mot de deuil pour le monde du cinéma. Comme on le mentionnait hier, l'acteur et réalisateur Clint Eastwood est mort à l'âge de quatre-vingt-seize ans. L'Associated Press le décrit comme une figure marquante du cinéma américain, passée du rôle de dur à cuire à une carrière de réalisateur primée aux Oscars.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, dominée ce matin par une nouvelle de détente commerciale. Selon Radio-Canada, Pékin et Washington prolongent leur trêve commerciale de six mois, malgré des tensions persistantes. L'Associated Press et le Financial Times confirment cette prolongation. La BBC précise que cette décision survient alors que Donald Trump envisage un resserrement des restrictions américaines sur l'exportation de puces, une mesure critiquée par Pékin. Selon Radio-Canada, le secrétaire au Trésor américain justifie cette prolongation par la volonté d'éviter des interruptions évitables à l'économie.
+
+    Cette nouvelle a donné un élan aux marchés. Selon Reuters, la trêve commerciale a procuré un sursaut de Noël aux actions américaines. Bloomberg rapporte que les marchés asiatiques devraient progresser à l'ouverture, portés à la fois par cette trêve et par un rebond du secteur technologique. Reuters précise que Wall Street a terminé la séance précédente en hausse, portée par Nvidia, dans un contexte d'échanges heurtés après la publication de données sur l'inflation qui ont incité à la prudence.
+
+    Sur ce front, Reuters rapporte que l'indice des prix des dépenses personnelles de consommation aux États-Unis a été tempéré par les prix de l'essence, mais que les pressions sur les prix demeurent élevées par ailleurs. Du côté de l'or, Reuters souligne que le métal précieux s'approche d'un creux d'un mois, les investisseurs continuant de parier sur une hausse des taux américains malgré des données d'inflation plus modérées que prévu.
+
+    Au Canada, Statistique Canada rapporte, selon BNN Bloomberg, que le produit intérieur brut réel a progressé de zéro virgule deux pour cent en octobre, porté par une poussée de l'extraction de ressources. Mais Bloomberg précise que l'économie canadienne s'oriente vers un recul au quatrième trimestre, cette expansion d'octobre se situant sous les prévisions de la Banque du Canada. Par ailleurs, Reuters rapporte que les délibérations de la Banque du Canada montrent qu'un consensus clair s'était formé pour hausser le taux directeur afin de réduire les risques inflationnistes.
+
+    Du côté des entreprises, Reuters rapporte que EssilorLuxottica, le fabricant des lunettes Ray-Ban, va faire l'acquisition du groupe canadien New Look Vision. Et le Financial Times rapporte que des investisseurs appuyés par un membre influent de la famille royale des Émirats arabes unis se retirent d'une entreprise de cryptomonnaie liée à Donald Trump.
+
+    Un mot aussi sur une situation qui a fait réagir au pays : selon CBC, certaines banques canadiennes ont manqué de liquidités cette semaine après que le gouvernement fédéral eut recommandé aux citoyens de garder suffisamment d'argent comptant pour couvrir leurs besoins essentiels pendant soixante-douze heures. Des experts cités par CBC avancent que des inquiétudes liées à de récentes cyberattaques, combinées à une hausse des retraits pour les achats des Fêtes, pourraient expliquer cette pression sur les liquidités. Global News précise que la Banque du Canada a dû clarifier que ces retraits dépassaient la demande habituelle des Fêtes, et BNN Bloomberg rapporte que les craintes de perturbations informatiques ont stimulé la demande de petites coupures aux guichets automatiques.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise">
+    Au Québec, La Presse rapporte que les agents correctionnels de l'établissement de détention de Sorel-Tracy se disent à bout de ressources. Plus de deux cents griefs ont été déposés contre l'employeur en trois ans, accompagnés d'une douzaine de plaintes à la Commission des normes, de l'équité, de la santé et de la sécurité du travail et de deux interventions du Tribunal administratif du travail en un seul mois. Les agents dénoncent un recours répété aux heures supplémentaires obligatoires. De son côté, l'employeur dénonce ce que La Presse qualifie de moyens de pression illégaux.
+
+    Toujours selon La Presse, l'homme soupçonné d'avoir allumé l'incendie qui a coûté la vie à sept personnes dans un immeuble patrimonial du Vieux-Montréal aurait agi par vengeance. C'est ce qu'allègue le propriétaire de l'immeuble dans une poursuite civile.
+
+    Autre dossier à surveiller avant les cadeaux : La Presse rapporte un cas possible de fraude aux faux lingots d'or. Selon le Service de police de l'agglomération de Longueuil, plusieurs bijoutiers pourraient avoir été victimes au cours des derniers mois d'un stratagème impliquant des imitations de lingots vendues comme de l'or véritable.
+
+    Par ailleurs, un débat d'actualité à Montréal : le Journal de Montréal rapporte que le maire de Côte-Saint-Luc ne voit pas de problème à régler dans le dossier de symboles juifs installés à l'hôtel de ville.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, Tesla a franchi une étape symbolique. Selon The Verge, un Cybercab de Tesla, sans volant, a livré de façon autonome un agent immobilier à son domicile à Austin, au Texas, une première livraison de ce type à un acheteur privé. The Verge précise que l'entreprise tentait aussi de remporter un pari contre le youtubeur Marques Brownlee, qui s'était engagé à se raser la tête si Tesla livrait un Cybercab à moins de trente mille dollars américains avant le début de deux mille vingt-sept.
+
+    Toujours en tech, Ars Technica rapporte que la sonde européenne BepiColombo a été incapable de larguer un bouclier solaire après son arrivée en orbite autour de Mercure le mois dernier, un problème qui pourrait limiter une partie des opérations scientifiques prévues pour cette mission évaluée à deux milliards de dollars. Les ingénieurs étudient le problème, mais la proximité de Mercure avec le Soleil interrompra bientôt les communications avec l'engin pour plusieurs semaines.
+
+    Par ailleurs, Ars Technica rapporte qu'un juge britannique responsable des tribunaux du travail en Angleterre et au pays de Galles observe une hausse marquée des plaintes rédigées par intelligence artificielle. Selon lui, je le cite : "putting treacle rather than oil into a machine." Fin de citation. Les demandes de redressement provisoire, rarement accordées, sont passées d'une vingtaine par année à des dizaines chaque semaine.
+
+    Enfin, Bloomberg rapporte un mécontentement grandissant chez les acheteurs des Fêtes face à ce que plusieurs qualifient de contenu généré par intelligence artificielle qui s'infiltre dans les marchés de Noël, une tendance qui alimente les critiques envers la qualité de certains produits vendus en ligne.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. Sportsnet rapporte que les Raptors de Toronto n'ont pas pu suivre le rythme des Grizzlies de Memphis mercredi soir, l'équipe du Tennessee ayant connu une séquence de tirs particulièrement efficace. Et à l'approche du Championnat mondial junior de hockey de deux mille vingt-sept, Sportsnet propose un survol des joueurs à surveiller dans chacune des dix équipes participantes.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du vingt-quatre décembre. Joyeux Noël à vous et vos proches. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
