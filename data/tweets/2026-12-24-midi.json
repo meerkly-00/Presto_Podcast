@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-24",
+  "kind": "poll",
+  "text": "Ce matin → La trêve de 48h tient, selon Zelensky et Poutine.\n\nNouveau : Al Jazeera rapporte que Zelensky et l'UE appellent à transformer ces pauses temporaires en processus de paix durable.\n\nLes cessez-le-feu de courte durée peuvent-ils mener à une paix stable?",
+  "poll": {
+    "options": [
+      "Oui, ce sont des étapes",
+      "Non, sans accord global",
+      "Dépend des négociations",
+      "Incertain à ce stade"
+    ],
+    "duration_minutes": 1440
+  }
+}
