@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-25",
+  "kind": "poll",
+  "text": "Ce matin → La trêve de Noël tient, malgré des accusations croisées.\n\nNouveau : deux personnes tuées en Ukraine lors d'une attaque russe vendredi, selon Global News.\n\nSelon toi, comment évaluer cette trêve de 48 heures?",
+  "poll": {
+    "options": [
+      "Un progrès significatif",
+      "Une pause temporaire",
+      "Insuffisant vu les",
+      "Trop fragile pour"
+    ],
+    "duration_minutes": 1440
+  }
+}
