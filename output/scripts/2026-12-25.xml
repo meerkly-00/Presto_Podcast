@@ -1,0 +1,69 @@
+```xml
+<script>
+  <intro>Bonjour, on est le vendredi vingt-cinq décembre deux mille vingt-six, joyeux Noël. Voici votre Presto en environ quinze minutes. Au menu : la trêve de Noël qui tient tant bien que mal en Ukraine, les inondations meurtrières à Kinshasa, un attentat au Pakistan, les marchés en mode optimisme commercial à la veille du congé, et quelques dossiers de chez nous, dont les pannes d'électricité du réveillon.</intro>
+
+  <chapitre titre="International">
+    On commence par l'Ukraine, où la trêve de Noël négociée par les États-Unis tient dans l'ensemble, malgré des accusations croisées. Selon la BBC, le pape a prié pour, je le cite, "la paix de Noël" alors que ce cessez-le-feu de quarante-huit heures entre la Russie et l'Ukraine semble largement respecté. CBC World rapporte que ni Kyiv ni Moscou n'ont signalé d'assaut majeur depuis le début de la trêve jeudi, même si chaque camp accuse l'autre de violations. Kyiv fait notamment état de tirs d'artillerie, d'armes légères et de drones russes. Cette première des trois trêves de quarante-huit heures prévues pendant les Fêtes survient au lendemain de frappes russes qui avaient fait vingt morts, selon CBC World.
+
+    Toujours sur le front, la BBC rapporte que des troupes positionnées près de Soumy disent rester en alerte de combat constante et qu'elles n'hésiteront pas à agir si des signes de préparatifs d'attaque russes apparaissent.
+
+    En Afrique, la situation est grave en République démocratique du Congo. Selon l'Associated Press, au moins cent quinze personnes sont mortes à Kinshasa après plusieurs jours d'inondations dans la capitale.
+
+    Au Soudan, l'armée affirme avoir repoussé une attaque transfrontalière de combattants des Forces de soutien rapide en provenance de l'Éthiopie, une escalade qui alimente les tensions dans la région, selon Al Jazeera.
+
+    Au Pakistan, un attentat suicide a fait au moins dix-neuf morts lors de funérailles dans le district de Khyber, selon la BBC et CBC World. Le bilan pourrait s'alourdir selon des médias locaux. Le président pakistanais Asif Ali Zardari a qualifié l'attaque visant des personnes en deuil de, je le cite, "an act of extreme cowardice and inhumanity." Fin de citation.
+
+    Au Bangladesh, Al Jazeera rapporte que les autorités ont renforcé la sécurité aux frontières en prévision d'un possible retour de l'ancienne première ministre déchue Sheikh Hasina, actuellement en Inde.
+
+    En Israël, une enquête militaire a conclu que l'armée israélienne a probablement tué par erreur l'un de ses propres soldats retenus captif à Gaza. Selon Al Jazeera, le sergent Tamir Nimrodi est mort le neuf octobre deux mille vingt-trois lors d'un bombardement israélien jugé indiscriminé sur Gaza. Par ailleurs, Al Jazeera rapporte qu'une photo virale montrant deux policiers israéliens des frontières prenant un égoportrait aux côtés d'une femme palestinienne âgée et affaissée relance les critiques sur ce type de publications jugées dégradantes.
+
+    Du côté diplomatique, le Canada, le Royaume-Uni et les États-Unis réclament la libération du magnat des médias et militant Jimmy Lai, emprisonné à Hong Kong, après l'annonce de son hospitalisation le vingt-trois décembre, selon des informations du Financial Times et de médias de Hong Kong rapportées par CBC.
+
+    Enfin, un peu de légèreté : La Presse rapporte, en citant le système de traçage du NORAD, que le père Noël est entré dans l'espace aérien canadien à bord de son traîneau.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, les conditions météorologiques ont perturbé le réveillon de Noël. Selon La Presse, plus de trente-cinq mille ménages étaient privés de courant jeudi après-midi, touchant la quasi-totalité des régions de la province. Radio-Canada précise que la Montérégie et l'Estrie figurent parmi les régions les plus touchées par ces pannes.
+
+    Le premier ministre Mark Carney a livré son message de Noël aux Canadiens. Selon La Presse, il a rappelé que le pays est plus fort lorsqu'il est uni, je le cite : "Ensemble, nous sommes plus forts." Fin de citation.
+
+    Au Journal de Montréal, le Bureau des enquêtes indépendantes enquête sur le décès d'une personne survenu lors d'une intervention de la Sûreté du Québec.
+
+    En Saskatchewan, le premier ministre Scott Moe affirme ne planifier aucune élection anticipée, selon Global News, alors que son parti commence déjà à recruter des candidats en vue du scrutin prévu à l'automne de deux mille vingt-huit.
+
+    Du côté bancaire, le National Post rapporte que des critiques visent Ottawa après des scènes de cohue dans des succursales bancaires, dans un contexte d'alertes à la cyberattaque. La Banque du Canada assure cependant qu'il y a des liquidités adéquates pour répondre à la demande accrue.
+
+    Et en Colombie-Britannique, Global News rapporte qu'une communauté est privée d'eau courante pour Noël, le fournisseur privé Bonnevier Water ayant indiqué que les réparations sont prévues pour le quatre ou le cinq janvier seulement.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie. Selon Reuters, Wall Street a clôturé en hausse la veille de Noël, portée par l'optimisme commercial et les gains des grandes capitalisations technologiques. Toujours selon Reuters, le dollar américain a reculé alors que le président Trump s'apprêtait à signer un resserrement des règles d'exportation de puces électroniques, un dossier qui domine les marchés depuis le début de la semaine.
+
+    Du côté du pétrole, Reuters rapporte que les prix sont demeurés stables, les craintes entourant l'Iran s'étant atténuées. Le brut se dirige vers un gain annuel d'environ quarante pour cent.
+
+    À Cuba, Le Devoir rapporte que le président Trump a affirmé qu'il déciderait dans les prochaines semaines d'une éventuelle intervention militaire contre l'île, qui est soumise depuis janvier à un quasi-blocus pétrolier imposé par Washington.
+
+    En Asie, The Economist décrit la stratégie chinoise visant l'unification avec Taïwan comme une tactique de resserrement progressif, Pékin déployant ses garde-côtes tout autour de l'île pour accentuer la pression.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, un tribunal néerlandais a interdit la vente des lunettes connectées de Meta aux Pays-Bas en raison de préoccupations liées à la protection de la vie privée, selon l'Associated Press.
+
+    Toujours chez Meta, The Verge rapporte que des documents judiciaires dévoilés dans le cadre d'un litige sur les droits d'auteur opposant le magazine Entrepreneur à l'entreprise révèlent que des employés internes reconnaissaient les risques posés par l'intelligence artificielle pour les éditeurs de contenu. Un employé aurait notamment reconnu, je le cite : "we're benefitting from their content without sharing the benefits." Fin de citation. D'autres employés cités dans les documents affirment que l'entreprise, je le cite, "drive(s) traffic away from publishers' links." Fin de citation.
+
+    À Toronto, CBC rapporte que l'entreprise Waymo entame son expansion avec des voitures autonomes, mais que des experts anticipent des défis importants liés aux hivers rigoureux de la ville, notamment pour la détection de la chaussée enneigée.
+
+    Enfin, Ars Technica revient sur les prédictions spatiales formulées pour deux mille vingt-six : SpaceX a réussi à récupérer son vaisseau Starship en orbite, deux entreprises chinoises ont réussi à faire atterrir des étages de fusée orbitaux, une première en dehors de SpaceX et Blue Origin, tandis que les fusées New Glenn de Blue Origin et Vulcan de United Launch Alliance ont connu des défaillances.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. En football américain, Sportsnet rapporte que le quart-arrière C. J. Stroud des Texans de Houston a connecté avec le receveur Marvin Harrison fils pour un majeur de vingt-neuf verges à quarante-six secondes de la fin, complétant une remontée spectaculaire contre les Eagles de Philadelphie.
+
+    La Ligue nationale de football a présenté cinq jours consécutifs d'activité cette semaine, incluant un programme de trois matchs le jour de Noël, selon Sportsnet. Du côté de la NBA, la journée de Noël a mis en vedette plusieurs favoris au titre de joueur par excellence, un affrontement revanche de finale et le retour d'une ancienne vedette, selon Sportsnet.
+
+    Et au hockey junior, le National Post rapporte que plusieurs premiers ministres provinciaux canadiens, dont Doug Ford en Ontario, se disent mécontents que les chandails de l'équipe canadienne au championnat mondial junior ne porteront pas la feuille d'érable, qualifiant la situation de, je le cite, "ridiculous." Fin de citation.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du vendredi vingt-cinq décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, joyeux Noël, bonne journée, et à demain.</outro>
+</script>
+```
