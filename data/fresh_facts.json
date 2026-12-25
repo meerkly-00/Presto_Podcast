@@ -1,50 +1,54 @@
 {
-  "generated_at": "2026-12-25T02:11:36.319809+00:00",
+  "generated_at": "2026-12-25T19:12:28.910790+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Tempêtes hivernales nord-américaines",
-      "fait": "Des tempêtes hivernales affectent le Canada et les États-Unis. Selon Radio-Canada, plus de 6600 vols ont été retardés et plus de 700 annulés aux États-Unis le 24 décembre. Des avertissements de crues sont en place pour les zones côtières du Connecticut et d'autres régions, selon la BBC."
+      "sujet": "Cyberattaques au Canada en 2026",
+      "fait": "Le nombre de cyberattaques a augmenté d'environ 25 % au Canada en 2026, affectant toutes sortes d'entités. Selon Radio-Canada."
     },
     {
-      "sujet": "Retraits d'argent comptant au Canada",
-      "fait": "Selon la BBC, certaines succursales de banques canadiennes ont manqué de billets cette semaine suite aux avertissements du gouvernement sur un risque de cyberattaque. Radio-Canada précise que la Banque du Canada affirme disposer de suffisamment d'argent comptant pour répondre à la demande."
+      "sujet": "Record spatial canadien",
+      "fait": "L'astronaute Joshua Kutryk est devenu le Canadien ayant passé le plus de temps dans l'espace avec un total de 20 heures et 30 minutes, dépassant le précédent record de Dave Williams. Selon Le Devoir."
     },
     {
-      "sujet": "Réouverture aéroport Tripoli Libye",
-      "fait": "La Libye a rouvert l'aéroport international de Tripoli après 12 années de fermeture, selon Al Jazeera. Le premier ministre Dbeibah indique que le terminal 1 est opérationnel et que la construction d'un second terminal doit débuter."
+      "sujet": "Tensions commerciales Chine-États-Unis",
+      "fait": "La Chine promet de riposter face aux restrictions américaines sur les puces, craignant que ces mesures ravissent les tensions entre les deux premières économies mondiales. Selon Le Devoir."
     },
     {
-      "sujet": "Trêve Noël Ukraine Russie",
-      "fait": "Selon l'Associated Press, la Russie et l'Ukraine s'accusent mutuellement de violer la trêve de Noël. La BBC rapporte que les troupes près de Sumy déclarent être en alerte constante et prêtes à réagir si les forces russes semblent préparer une attaque."
+      "sujet": "Objet abattu en Finlande",
+      "fait": "Le président finlandais a déclaré que l'objet abattu était très probablement un missile de croisière russe, sans raison de croire qu'il s'agissait d'un acte délibéré dirigé contre la Finlande. Selon Global News."
     },
     {
-      "sujet": "Intervention militaire États-Unis Cuba",
-      "fait": "Selon Radio-Canada et Le Devoir, Trump a déclaré qu'il déciderait dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba. Le président ne semble pas envisager une action avant la fin de l'année."
+      "sujet": "Trêve de Noël Ukraine-Russie",
+      "fait": "Une trêve de 48 heures négociée par les États-Unis s'est déroulée du 23 au 25 décembre, avec deux autres cessez-le-feu de 48 heures prévus pour les Fêtes, bien que les deux camps s'accusent mutuellement de violations. Selon Radio-Canada."
     },
     {
-      "sujet": "Détention Jimmy Lai Hong Kong",
-      "fait": "Selon la CBC, le Canada, le Royaume-Uni et les États-Unis demandent la libération du militant et magnat des médias Jimmy Lai après l'annonce de son hospitalisation le 23 décembre par le Financial Times et les médias hongkongais."
+      "sujet": "Fuite de données Corée du Sud",
+      "fait": "Une attaque informatique supposément basée sur l'IA a compromis les données de 860 000 voyageurs se rendant en Corée du Sud, incluant noms, dates de naissance et détails des passeports. Selon Al Jazeera."
     },
     {
-      "sujet": "Sortie spatiale Station orbitale",
-      "fait": "Selon la BBC, deux astronautes ont effectué une sortie spatiale le 24 décembre pour une mission urgente, mais n'ont pas pu débrancher l'une des quatre lignes d'ammoniac du système de refroidissement défaillant de la Station spatiale internationale."
+      "sujet": "Tempêtes aux États-Unis le 25 décembre",
+      "fait": "Des tempêtes aux États-Unis ont laissé plus de 200 000 personnes sans électricité, avec plus de 1 800 vols retardés et 360 annulés. Selon BBC World."
     },
     {
-      "sujet": "Foudre match football Afrique du Sud",
-      "fait": "Selon Reuters, six personnes ont été tuées après qu'un éclair a frappé un match de football en Afrique du Sud."
+      "sujet": "Évacuations inondations Québec",
+      "fait": "Des dizaines de résidants de Sainte-Brigitte-de-Laval et de Beauport ont été évacués préventivement en raison du niveau élevé de la rivière Montmorency, la situation se stabilisant vendredi. Selon La Presse."
     },
     {
-      "sujet": "Coupures d'électricité Québec Noël",
-      "fait": "Selon La Presse, plus de 36 000 adresses étaient privées d'électricité le jeudi 24 décembre dans la quasi-totalité des régions du Québec en raison des conditions météorologiques."
+      "sujet": "Avertissement du roi Charles sur l'IA",
+      "fait": "Le roi Charles a averti dans son message de Noël que l'IA ne doit pas éclipser l'humanité, soulignant que les changements technologiques risquent de nous faire perdre de vue ce qui nous unit. Selon Reuters et Global News."
     },
     {
-      "sujet": "Élections Saskatchewan 2028",
-      "fait": "Selon Global News, le premier ministre Moe indique qu'aucune élection anticipée n'est prévue. Le Saskatchewan Party débute le recrutement de candidats en vue de l'élection prévue à l'automne 2028."
+      "sujet": "Stampede au Nigeria le jour de Noël",
+      "fait": "Une bousculade lors d'un événement caritatif de Noël au Nigeria a tué 19 personnes, Amnesty Nigeria appelant à une enquête sur ce drame survenu dans un contexte de pauvreté croissante. Selon Al Jazeera."
     },
     {
-      "sujet": "Rappel produit chocolat chaud",
-      "fait": "Selon Les Affaires, une guimauve gourmande chocolat chaud de marque Terra Cafe est rappelée en raison de la présence non déclarée de soja."
+      "sujet": "Alertes météo Québec 25 décembre",
+      "fait": "Un système météorologique provoquant neige, pluie et vent s'est déplacé au Québec, causant des pannes de courant affectant plus de 17 000 adresses. Selon Radio-Canada."
+    },
+    {
+      "sujet": "Pape Léon message Noël 2026",
+      "fait": "Le pape Léon a adressé un appel d'alerte à Noël concernant l'IA et les guerres mondiales, priant pour les enfants en Ukraine, Gaza et Soudan. Selon Reuters."
     }
   ]
 }
