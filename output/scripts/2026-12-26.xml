@@ -1,0 +1,59 @@
+```xml
+<script>
+  <intro>Bonjour, on est le samedi vingt-six décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : l'Ukraine où les frappes russes ont repris après la fin de la trêve de Noël, les tensions entre Washington et Cuba, les puces chinoises, l'économie et un mot de tech.</chapitre>
+
+  <chapitre titre="International">
+On commence par l'Ukraine. Selon la BBC, la Russie a repris ses frappes à travers le pays après la fin du cessez-le-feu de Noël. Une personne est morte et treize autres ont été blessées dans une frappe à Kyiv, avec des attaques rapportées aussi à Zaporijjia et à Odessa. Plus tôt, CBC World rapportait que la Russie et l'Ukraine s'étaient mutuellement accusées de plusieurs violations de cette première des trois trêves prévues pour la période des fêtes, même si le Kremlin affirmait vendredi respecter la trêve.
+
+En parallèle, le premier ministre canadien Mark Carney a condamné ce qu'il a décrit comme étant, fortement probable, un missile de croisière russe ayant pénétré l'espace aérien finlandais. Selon CBC World, Carney qualifie cet incident de dernière provocation russe, un rappel des menaces continues auxquelles le Canada et ses alliés font face des années après l'invasion de l'Ukraine par la Russie.
+
+Ailleurs, les tensions entre les États-Unis et Cuba s'intensifient. Selon Al Jazeera, le navire de guerre américain USS Hershel Woody Williams a été aperçu près des eaux cubaines, quelques jours après des informations faisant état d'exercices militaires américains près de la base de Guantanamo. Toujours selon Al Jazeera, le ministère chinois des Affaires étrangères a condamné les menaces américaines envers Cuba et exige que Washington cesse ce qu'il appelle ses menaces contre La Havane.
+
+Du côté de l'Afrique de l'Ouest, CBC World rapporte qu'une attaque de Boko Haram dans la région du lac Tchad a fait cinquante-six morts parmi les soldats tchadiens et cent quarante-cinq blessés, selon un porte-parole de l'armée. La BBC précise que cette attaque survient dans un contexte de résurgence de la violence djihadiste touchant plusieurs pays d'Afrique de l'Ouest.
+
+Au Bangladesh, Al Jazeera rapporte que des milliers de personnes manifestent alors que l'ancienne première ministre destituée, Sheikh Hasina, prévoit un retour au pays lundi. La police évalue à quinze mille le nombre de partisans de Hasina ayant participé à un rassemblement, certains bloquant des autoroutes et lançant des cocktails Molotov.
+
+Sur la frontière entre le Soudan et l'Éthiopie, Al Jazeera rapporte que le Soudan accuse l'Éthiopie de cibler son territoire par l'intermédiaire des Forces de soutien rapide. Addis-Abeba rejette cette accusation et demande un cessez-le-feu.
+
+Enfin, aux États-Unis, la BBC rapporte que des tempêtes ont laissé des milliers de foyers sans électricité et perturbé les déplacements le jour de Noël. Le nord-est du pays a été le plus touché, avec plus de deux mille sept cents vols retardés et quatre cents annulés.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+Au Québec, Le Devoir rapporte qu'un homme a été tué à l'arme blanche dans les rues de Montréal le soir de Noël. Il s'agit du vingt-deuxième meurtre de l'année dans la métropole, a précisé le Service de police de la Ville de Montréal.
+
+Toujours selon Le Devoir, la Chine a promis de riposter face à ce qu'elle qualifie de chaos entourant les nouvelles restrictions américaines sur les semiconducteurs. Ces restrictions pourraient raviver les tensions entre les deux plus grandes économies du monde. Dans la même veine, BNN Bloomberg rapporte que le président Trump a affirmé qu'il signerait un projet de loi visant à restreindre l'accès de la Chine aux puces informatiques avancées américaines.
+
+Par ailleurs, selon un sondage Ipsos relayé par Global News, cinquante-cinq pour cent des Canadiens souhaitent que la conclusion d'une entente commerciale avec les États-Unis soit retardée jusqu'au départ de Donald Trump. Ce résultat survient alors que le Canada se prépare à de nouveaux tarifs douaniers américains en début d'année.
+
+Du côté de la cybersécurité, Le Devoir rapporte que des pirates informatiques ont accédé aux données de clients de l'entreprise HelloFresh. Ces informations pourraient inclure les noms, les adresses et les numéros de téléphone des clients touchés.
+
+Radio-Canada, de son côté, fait le bilan d'une première année d'application du Code d'épicerie, auquel ont adhéré Loblaw, Metro, Empire-Sobeys, Walmart et Costco. Les avis sont partagés : certains fournisseurs continuent de se plaindre de problèmes dans leurs relations avec les détaillants.
+
+Un mot aussi sur le Brésil, où le Journal de Montréal rapporte qu'un incendie dans une maison de retraite a fait au moins treize morts.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+On passe à l'économie, toujours dominée par le dossier des semiconducteurs. Selon BNN Bloomberg, Donald Trump a confirmé qu'il signerait bientôt un projet de loi limitant l'accès de la Chine aux puces informatiques avancées fabriquées aux États-Unis. La Chine, par la voix de son ministère des Affaires étrangères rapportée par Le Devoir, promet de répliquer face à ce qu'elle décrit comme un chaos imposé par Washington.
+
+Du côté des marchés financiers, le Financial Times revient sur une année mouvementée pour l'or. Selon des banques de Wall Street citées par le quotidien britannique, le métal précieux devrait se redresser en deux mille vingt-sept après une chute sévère en fin d'année. Toujours selon le Financial Times, la Chine est en voie d'enregistrer un record de revenus d'impôt sur le revenu d'environ trois cents milliards de dollars américains, à la suite d'un resserrement du contrôle fiscal visant les contribuables les plus fortunés.
+
+En bonne nouvelle pour les Québécois, Les Affaires rapporte qu'un gros lot historique de quatre-vingt-dix millions de dollars au Lotto Max doit être tiré pour clore l'année.
+  </chapitre>
+
+  <chapitre titre="Tech">
+Du côté de la tech, The Verge revient sur une année difficile pour Nvidia et son fondateur Jensen Huang. Le média rappelle que Huang est revenu à la tête de l'entreprise après une démission, avant de connaître un témoignage difficile devant le Congrès américain. The Verge décrit une situation où Huang semble, selon les mots du média, détaché de la réalité.
+
+Toujours en tech, The Verge s'attarde sur les difficultés du constructeur automobile allemand Volkswagen. L'entreprise fait face à une perte trimestrielle d'environ six milliards et demi de dollars américains, et certains observateurs se demandent, selon The Verge, si le groupe survivra jusqu'à son quatre-vingt-dixième anniversaire l'an prochain. Le média compare la situation actuelle à celle du scandale Dieselgate, dont les pénalités avaient atteint environ trente-trois milliards de dollars américains, sans jamais véritablement menacer les activités centrales de l'entreprise à l'époque.
+
+Enfin, l'astronaute canadien Joshua Kutryk doit effectuer une quatrième sortie dans l'espace, selon un avis aux médias relayé par Les Affaires.
+  </chapitre>
+
+  <chapitre titre="Sport">
+Rapidement en sport. En football américain, Sportsnet rapporte que les Seahawks de Seattle ont profité d'un pari risqué raté des Rams pour l'emporter vingt à treize vendredi soir, Jarran Reed et Byron Murphy deuxième ayant arrêté Matthew Stafford sur une tentative de quatrième essai. Dans un autre match, les Bills de Buffalo l'ont emporté grâce à un touché de quarante-six verges de Josh Allen vers DJ Moore en fin de match.
+
+En basketball, Sportsnet rapporte que Shai Gilgeous-Alexander a inscrit trente-huit points et sept passes, et Jared McCain en a ajouté trente et un, pour aider le Thunder à vaincre les Timberwolves cent quatorze à cent sept. Gilgeous-Alexander a aussi réalisé deux blocs déterminants en fin de rencontre pour protéger l'avance de son équipe.
+  </chapitre>
+
+  <outro>Voilà pour ce Presto du samedi vingt-six décembre deux mille vingt-six. Si ce briefing vous est utile, le meilleur coup de main que vous pouvez nous donner, c'est de le partager à une personne qui aime rester informée. Et selon votre plateforme : un abonnement sur Spotify ou Apple Podcasts, un pouce bleu et un abonnement sur YouTube, ça prend deux secondes et ça aide vraiment Presto à grandir. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
