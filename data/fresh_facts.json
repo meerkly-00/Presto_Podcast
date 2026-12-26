@@ -1,54 +1,46 @@
 {
-  "generated_at": "2026-12-25T19:12:28.910790+00:00",
+  "generated_at": "2026-12-26T02:02:27.204717+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Cyberattaques au Canada en 2026",
-      "fait": "Le nombre de cyberattaques a augmenté d'environ 25 % au Canada en 2026, affectant toutes sortes d'entités. Selon Radio-Canada."
+      "sujet": "Attaque russe après trêve Noël",
+      "fait": "Une attaque aux missiles balistiques russes a visé Kyiv le 26 décembre après l'expiration d'une trêve de 48 heures. Selon Al Jazeera et Radio-Canada, le maire Vitali Klitschko a signalé des explosions et des dégâts à une infrastructure ainsi qu'à un immeuble résidentiel."
     },
     {
-      "sujet": "Record spatial canadien",
-      "fait": "L'astronaute Joshua Kutryk est devenu le Canadien ayant passé le plus de temps dans l'espace avec un total de 20 heures et 30 minutes, dépassant le précédent record de Dave Williams. Selon Le Devoir."
+      "sujet": "Violation russe espace aérien finlandais",
+      "fait": "La Finlande a abattu un engin volant mercredi et soupçonne une nouvelle violation de son espace aérien. D'après Radio-Canada et Reuters, l'objet abattu était 'très probablement' un missile de croisière russe."
     },
     {
-      "sujet": "Tensions commerciales Chine-États-Unis",
-      "fait": "La Chine promet de riposter face aux restrictions américaines sur les puces, craignant que ces mesures ravissent les tensions entre les deux premières économies mondiales. Selon Le Devoir."
+      "sujet": "Trêve Noël Ukraine-Russie",
+      "fait": "Une trêve de 48 heures entre la Russie et l'Ukraine a expiré le 26 décembre. Selon Radio-Canada, deux autres cessez-le-feu ont été convenus : du 31 décembre au 2 janvier pour le Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe."
     },
     {
-      "sujet": "Objet abattu en Finlande",
-      "fait": "Le président finlandais a déclaré que l'objet abattu était très probablement un missile de croisière russe, sans raison de croire qu'il s'agissait d'un acte délibéré dirigé contre la Finlande. Selon Global News."
+      "sujet": "Faille sécurité HelloFresh",
+      "fait": "Des pirates informatiques ont accédé aux données de clients de HelloFresh en utilisant l'intelligence artificielle. D'après Radio-Canada, les informations compromises incluent noms, adresses, courriels et numéros de téléphone, mais pas les données de paiement complètes."
     },
     {
-      "sujet": "Trêve de Noël Ukraine-Russie",
-      "fait": "Une trêve de 48 heures négociée par les États-Unis s'est déroulée du 23 au 25 décembre, avec deux autres cessez-le-feu de 48 heures prévus pour les Fêtes, bien que les deux camps s'accusent mutuellement de violations. Selon Radio-Canada."
+      "sujet": "Réactions diplomatiques missiles russes",
+      "fait": "Le premier ministre canadien Mark Carney a qualifié l'incursion du missile de croisière en Finlande de 'dernière provocation de la Russie'. Selon CBC World, Carney l'a présentée comme un avertissement des menaces continues contre le Canada et ses alliés."
     },
     {
-      "sujet": "Fuite de données Corée du Sud",
-      "fait": "Une attaque informatique supposément basée sur l'IA a compromis les données de 860 000 voyageurs se rendant en Corée du Sud, incluant noms, dates de naissance et détails des passeports. Selon Al Jazeera."
+      "sujet": "Tempêtes États-Unis Noël",
+      "fait": "Des tempêtes dans le nord-est américain ont laissé des milliers de personnes sans électricité le jour de Noël. D'après BBC World, plus de 2 700 vols ont été retardés et 400 annulés."
     },
     {
-      "sujet": "Tempêtes aux États-Unis le 25 décembre",
-      "fait": "Des tempêtes aux États-Unis ont laissé plus de 200 000 personnes sans électricité, avec plus de 1 800 vols retardés et 360 annulés. Selon BBC World."
+      "sujet": "Intempéries Québec Noël",
+      "fait": "Un système météo produisant neige, pluie et vent s'est déplacé au Québec le jour de Noël, causant inondations et pannes de courant. Radio-Canada rapporte ces conditions météorologiques pour le 25 décembre."
     },
     {
-      "sujet": "Évacuations inondations Québec",
-      "fait": "Des dizaines de résidants de Sainte-Brigitte-de-Laval et de Beauport ont été évacués préventivement en raison du niveau élevé de la rivière Montmorency, la situation se stabilisant vendredi. Selon La Presse."
+      "sujet": "Impact économique Noël Canada",
+      "fait": "Le mois de décembre représente pour les ventes au détail canadiennes un chiffre d'affaires de près de 75 milliards de dollars. D'après Le Devoir, c'est le volume associé au mois festif."
     },
     {
-      "sujet": "Avertissement du roi Charles sur l'IA",
-      "fait": "Le roi Charles a averti dans son message de Noël que l'IA ne doit pas éclipser l'humanité, soulignant que les changements technologiques risquent de nous faire perdre de vue ce qui nous unit. Selon Reuters et Global News."
+      "sujet": "Déclaration pontificale IA et guerres",
+      "fait": "Le Pape Léon a émis un appel de 'réveil' à Noël concernant l'intelligence artificielle et les guerres mondiales. Reuters rapporte cette intervention."
     },
     {
-      "sujet": "Stampede au Nigeria le jour de Noël",
-      "fait": "Une bousculade lors d'un événement caritatif de Noël au Nigeria a tué 19 personnes, Amnesty Nigeria appelant à une enquête sur ce drame survenu dans un contexte de pauvreté croissante. Selon Al Jazeera."
-    },
-    {
-      "sujet": "Alertes météo Québec 25 décembre",
-      "fait": "Un système météorologique provoquant neige, pluie et vent s'est déplacé au Québec, causant des pannes de courant affectant plus de 17 000 adresses. Selon Radio-Canada."
-    },
-    {
-      "sujet": "Pape Léon message Noël 2026",
-      "fait": "Le pape Léon a adressé un appel d'alerte à Noël concernant l'IA et les guerres mondiales, priant pour les enfants en Ukraine, Gaza et Soudan. Selon Reuters."
+      "sujet": "Tensions commerciales puces électroniques",
+      "fait": "La Chine avertit que les contrôles américains sur les puces causeraient des 'chocs massifs' aux chaînes d'approvisionnement. D'après Financial Times, cet avertissement a été émis."
     }
   ]
 }
