@@ -41,7 +41,11 @@ jobs:
           # passer publierait l'épisode une heure trop tôt — soit exactement ce
           # que le passage à 6h corrige. Le déclencheur du Worker, lui, arrive
           # en workflow_dispatch et n'est jamais concerné.
-          if [ "$EVENT" = "schedule" ] && [ "$HEURE" -lt 6 ]; then
+          # Presto a pris fin : dernière édition le 2027-01-05.
+          if [[ "$DATE" > "2027-01-05" ]]; then
+            echo "::notice::Presto est terminé (dernière édition le 2027-01-05) : on saute."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif [ "$EVENT" = "schedule" ] && [ "$HEURE" -lt 6 ]; then
             echo "::notice::Filet de sécurité déclenché à ${HEURE}h à Montréal — avant 6h, on saute."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           elif [ "$FORCE" != "true" ] && [ -f "output/scripts/$DATE.xml" ]; then

@@ -10,6 +10,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from .aggregate import aggregate
+from .fin_presto import appliquer_avis_fin
 from .generate import generate_script, load_system_prompt, load_recent_context, save_context, _format_date_fr, _MOIS
 from .tts import generate_audio
 from .feed import add_episode, prune_old_episodes
@@ -85,6 +86,7 @@ def run(
         duree_cible=duree_cible,
         context_recent=context_recent,
     )
+    script_xml = appliquer_avis_fin(script_xml, date.date() if hasattr(date, "date") else date)
 
     script_path = scripts_dir / f"{date_slug}.xml"
     script_path.write_text(script_xml, encoding="utf-8")
