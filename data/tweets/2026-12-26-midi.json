@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-26",
+  "kind": "poll",
+  "text": "Ce matin → La Russie a repris ses frappes en Ukraine après la trêve de Noël.\n\nNouveau : selon Ukraine, la Russie a utilisé des missiles nord-coréens contre une centrale électrique de Kyiv.\n\nComment réagir face à l'intensification des frappes russes?",
+  "poll": {
+    "options": [
+      "Renforcer l'aide",
+      "Privilégier les",
+      "Augmenter les sanctions",
+      "Combinaison d'approches"
+    ],
+    "duration_minutes": 1440
+  }
+}
