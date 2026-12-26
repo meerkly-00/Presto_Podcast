@@ -27,6 +27,12 @@ INTRO_DERNIERE = (
 )
 
 
+AIDE = (
+    "Et si vous avez besoin d'un coup de main pour monter votre revue de presse, "
+    "écrivez-nous à prestopodcast arobas gmail point com, ça va nous faire plaisir de vous aider."
+)
+
+
 def _decompte(jours_restants: int) -> str:
     if jours_restants == 1:
         return "Il reste une seule édition, celle de demain, la dernière."
@@ -43,6 +49,7 @@ def _outro_avis(jours_restants: int) -> str:
         "Il peut vous préparer un briefing comme celui-ci, à votre goût. "
         "Sur prestopodcast point online, vous trouverez un texte tout prêt à copier-coller "
         "dans Muse pour qu'il vous fasse la même chose. "
+        + AIDE + " "
         "Merci du fond du cœur d'avoir écouté Presto, de l'avoir partagé et de nous avoir "
         "fait une place dans vos matins. Ça a été toute une expérience. "
         "Sur ce, bonne journée, et à demain."
@@ -54,6 +61,7 @@ OUTRO_DERNIERE = (
     "Presto s'arrête ici. Pour continuer chaque matin, Muse, l'agent d'intelligence "
     "artificielle personnel de Meta, peut vous préparer votre propre revue de presse. "
     "Le texte à copier-coller vous attend sur prestopodcast point online. "
+    + AIDE + " "
     "Toutes les éditions restent en ligne. "
     "Merci d'avoir écouté, d'avoir partagé et de nous avoir fait une place dans vos matins "
     "depuis le printemps. Ça a été toute une expérience. "
