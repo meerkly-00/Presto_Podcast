@@ -1,46 +1,50 @@
 {
-  "generated_at": "2026-12-26T02:02:27.204717+00:00",
+  "generated_at": "2026-12-26T17:55:57.777155+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Attaque russe après trêve Noël",
-      "fait": "Une attaque aux missiles balistiques russes a visé Kyiv le 26 décembre après l'expiration d'une trêve de 48 heures. Selon Al Jazeera et Radio-Canada, le maire Vitali Klitschko a signalé des explosions et des dégâts à une infrastructure ainsi qu'à un immeuble résidentiel."
+      "sujet": "Frappes russes sur Kiev après trêve",
+      "fait": "Des missiles russes ont frappé Kiev vendredi soir après la fin d'une trêve de Noël, tuant une personne et en blessant plus de a douzaine. Selon Global News, des dégâts ont touché des centrales électriques, le réseau électrique et une station de pompage, laissant des milliers d'immeubles sans chauffage."
     },
     {
-      "sujet": "Violation russe espace aérien finlandais",
-      "fait": "La Finlande a abattu un engin volant mercredi et soupçonne une nouvelle violation de son espace aérien. D'après Radio-Canada et Reuters, l'objet abattu était 'très probablement' un missile de croisière russe."
+      "sujet": "Cyberattaque contre Rogers",
+      "fait": "Rogers a signalé un incident de cybersécurité compromettant les données de clients, incluant noms, adresses civiques et adresses électroniques. Selon Le Devoir et Radio-Canada, l'entreprise assure que les mots de passe et informations financières ne sont pas affectés."
     },
     {
-      "sujet": "Trêve Noël Ukraine-Russie",
-      "fait": "Une trêve de 48 heures entre la Russie et l'Ukraine a expiré le 26 décembre. Selon Radio-Canada, deux autres cessez-le-feu ont été convenus : du 31 décembre au 2 janvier pour le Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe."
+      "sujet": "Statut et politiques autochtones au Canada",
+      "fait": "Selon Radio-Canada, le ministre des Affaires autochtones Mandy Gull-Masty a plusieurs dossiers en suspens pour 2027 incluant le statut d'Indien, l'accès à l'eau potable, la protection de l'enfance et le projet de loi C-39."
     },
     {
-      "sujet": "Faille sécurité HelloFresh",
-      "fait": "Des pirates informatiques ont accédé aux données de clients de HelloFresh en utilisant l'intelligence artificielle. D'après Radio-Canada, les informations compromises incluent noms, adresses, courriels et numéros de téléphone, mais pas les données de paiement complètes."
+      "sujet": "Homicides à Montréal en 2026",
+      "fait": "Selon La Presse, le SPVM rapporte 22 homicides en 2026, moins que l'année précédente, mais cinq féminicides dans un contexte de violence conjugale, le total le plus élevé depuis 2021."
     },
     {
-      "sujet": "Réactions diplomatiques missiles russes",
-      "fait": "Le premier ministre canadien Mark Carney a qualifié l'incursion du missile de croisière en Finlande de 'dernière provocation de la Russie'. Selon CBC World, Carney l'a présentée comme un avertissement des menaces continues contre le Canada et ses alliés."
+      "sujet": "Allègement fiscal pour véhicules électriques",
+      "fait": "Selon CBC, les Canadiens ont réclamé plus de 460 millions de dollars en rabais pour véhicules électriques entre le réinvestissement du programme et novembre 2026, bien que les ventes restent lentes."
     },
     {
-      "sujet": "Tempêtes États-Unis Noël",
-      "fait": "Des tempêtes dans le nord-est américain ont laissé des milliers de personnes sans électricité le jour de Noël. D'après BBC World, plus de 2 700 vols ont été retardés et 400 annulés."
+      "sujet": "Menaces contre intérêts américains en Irak",
+      "fait": "Selon CBC et Le Devoir, l'Irak a mis ses forces de sécurité en alerte maximale après que la milice pro-iranienne Kataib Hezbollah a menacé les habitants près de l'ambassade américaine à Bagdad et les partenaires commerciaux du premier ministre Ali al-Zaidi."
     },
     {
-      "sujet": "Intempéries Québec Noël",
-      "fait": "Un système météo produisant neige, pluie et vent s'est déplacé au Québec le jour de Noël, causant inondations et pannes de courant. Radio-Canada rapporte ces conditions météorologiques pour le 25 décembre."
+      "sujet": "Violation d'espace aérien finlandais",
+      "fait": "Selon BBC World et Reuters, la Finlande accuse la Russie d'une violation d'espace aérien et rapporte avoir abattu un objet qualifié de 'très probablement' un missile de croisière russe."
     },
     {
-      "sujet": "Impact économique Noël Canada",
-      "fait": "Le mois de décembre représente pour les ventes au détail canadiennes un chiffre d'affaires de près de 75 milliards de dollars. D'après Le Devoir, c'est le volume associé au mois festif."
+      "sujet": "Accord commercial et pression sur Cuba",
+      "fait": "Selon Al Jazeera, des législateurs américains avertissent de plus en plus le président Trump contre une intervention militaire à Cuba, invoquant les craintes d'une nouvelle intervention américaine en Amérique latine."
     },
     {
-      "sujet": "Déclaration pontificale IA et guerres",
-      "fait": "Le Pape Léon a émis un appel de 'réveil' à Noël concernant l'intelligence artificielle et les guerres mondiales. Reuters rapporte cette intervention."
+      "sujet": "Prix immobiliers mondiaux en déclin",
+      "fait": "Selon Financial Times, les prix réels des maisons à l'échelle mondiale connaissent leur plus longue série de pertes depuis 2008."
     },
     {
-      "sujet": "Tensions commerciales puces électroniques",
-      "fait": "La Chine avertit que les contrôles américains sur les puces causeraient des 'chocs massifs' aux chaînes d'approvisionnement. D'après Financial Times, cet avertissement a été émis."
+      "sujet": "Retour prévu de Sheikh Hasina au Bangladesh",
+      "fait": "Selon BBC World et Associated Press, l'ancienne première ministre du Bangladesh Sheikh Hasina doit revenir lundi alors que les tensions montent, avec des barrages routiers érigés par des militants de la Ligue Awami."
+    },
+    {
+      "sujet": "Prétentions territoriales sur le Groenland",
+      "fait": "Selon The Economist, un an après le début de l'épisode, les prétentions du président Trump sur le Groenland ont endommagé la crédibilité de l'Amérique."
     }
   ]
 }
