@@ -1,50 +1,54 @@
 {
-  "generated_at": "2026-12-26T22:38:23.327066+00:00",
+  "generated_at": "2026-12-27T18:21:18.602326+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Militarisation américaine près de Cuba",
-      "fait": "L'armée américaine a déployé environ 20 avions ravitailleurs vers des bases en Floride au cours des 24 dernières heures, en provenance de bases situées dans plusieurs États. Selon Radio-Canada, ces mouvements interviennent alors que Donald Trump a affirmé qu'il déciderait dans les prochaines semaines d'une éventuelle intervention militaire américaine à Cuba."
+      "sujet": "Himalaya : avalanches et glissements de terrain",
+      "fait": "Au moins 12 personnes sont mortes dans la région himalayenne en 48 heures en raison de chutes de neige et de pluies record. Selon BBC World, les experts lient cette précipitation accrue au phénomène El Niño."
     },
     {
-      "sujet": "Israël frappe un commandant du Hezbollah",
-      "fait": "Israël a visé le chef d'état-major du Hezbollah au Liban par une frappe aérienne. Selon la BBC, cela marque l'attaque israélienne la plus importante sur le Hezbollah depuis que Gadi Eisenkot est devenu premier ministre plus tôt ce mois-ci."
+      "sujet": "Lobby pétrolier auprès du gouvernement Carney",
+      "fait": "Le gouvernement Carney a rencontré des lobbyistes pétroliers et gaziers 1092 fois au cours de la dernière année, selon Radio-Canada et Le Devoir."
     },
     {
-      "sujet": "Violations d'espace aérien russe",
-      "fait": "La Pologne et la Finlande ont signalé de nouvelles violations de l'espace aérien militaire russe. Selon Al Jazeera, ces incidents suscitent des préoccupations quant à une possible propagation de la guerre en Ukraine vers les pays membres de l'OTAN."
+      "sujet": "Épidémie d'Ebola en République Démocratique du Congo",
+      "fait": "Le nombre de cas d'Ebola en RDC a atteint 14 000, représentant une augmentation importante par rapport aux chiffres du jour précédent, selon Al Jazeera."
     },
     {
-      "sujet": "Incident de cybersécurité Rogers Canada",
-      "fait": "Rogers a signalé un incident de cybersécurité ayant touché certains clients d'internet et télévision, avec accès à des noms, adresses civiques et adresses électroniques. Selon Reuters, les mots de passe et informations financières ne seraient pas compromis."
+      "sujet": "Réparations de la Station spatiale internationale",
+      "fait": "L'astronaute canadien Joshua Kutryk a effectué sa quatrième sortie dans l'espace dimanche pour poursuivre les réparations d'un système de refroidissement défectueux, selon Radio-Canada et La Presse."
     },
     {
-      "sujet": "Hezbollah bloque l'aéroport de Beyrouth",
-      "fait": "Le Hezbollah a bloqué l'aéroport de Beyrouth après la pause de Noël, forçant la suspension de vols. Selon la BBC, les partisans du mouvement ont à maintes reprises entravé les principales artères de la capitale."
+      "sujet": "Attaques russes en Ukraine",
+      "fait": "Des attaques russes ont tué 10 à 12 personnes en Ukraine dimanche. Le président Zelenskyy a déclaré que la Russie avait lancé plus de 1750 drones d'attaque et près de 1000 bombes guidées au cours de la semaine précédente, selon CBC, Le Devoir et Global News."
     },
     {
-      "sujet": "Prévisions météorologiques neige Québec",
-      "fait": "Dès lundi après-midi, le sud et le centre du Québec pourraient recevoir d'importantes quantités de neige après un Noël sans précipitations. Selon Environnement Canada, le passage à la nouvelle année pourrait s'accompagner de bordées significatives dans certaines régions."
+      "sujet": "Frappes ukrainiennes avec missiles domestiques",
+      "fait": "Le président ukrainien Zelenskyy a déclaré que l'Ukraine a frappé la Russie en utilisant uniquement des missiles domestiques pour la première fois, selon Reuters."
     },
     {
-      "sujet": "Décès de Nelson Skalbania",
-      "fait": "Nelson Skalbania, magnate et premier patron de Wayne Gretzky, est décédé à 88 ans. Selon Global News, sa carrière s'est déroulée sur la base de poignées de mains, d'ententes sur napkins et de voyages en jet privé."
+      "sujet": "Hezbollah : décès d'un commandant",
+      "fait": "Un commandant senior de la branche militaire du Hezbollah a été tué dans une frappe israélienne près de Beyrouth samedi, la plus proche attaque israélienne de la capitale libanaise en plusieurs mois, selon BBC World et CBC."
     },
     {
-      "sujet": "Frappe russe sur Kyiv après trêve",
-      "fait": "La Russie a frappé Kyiv avec des missiles après la fin d'une trêve de Noël, tuant au moins une personne. Selon Associated Press, cette attaque intervient après une pause dans les combats."
+      "sujet": "Stampede à Yaoundé, Cameroun",
+      "fait": "Au moins 21 personnes ont été tuées et 31 autres blessées lors d'une bousculade avant un concert du rappeur français Tiakola à Yaoundé, selon BBC World et CBC."
     },
     {
-      "sujet": "Menaces contre l'ambassade US à Bagdad",
-      "fait": "La milice Kataib Hezbollah soutenue par l'Iran a menacé les habitants près de l'ambassade américaine à Bagdad et les partenaires commerciaux du Premier ministre Ali al-Zaidi. Selon la CBC, l'Irak a placé ses forces de sécurité et militaires en alerte maximum."
+      "sujet": "Intervention américaine à Cuba envisagée",
+      "fait": "Radio-Canada rapporte que l'administration Trump pourrait préparer une intervention à Cuba, en s'appuyant sur un précédent au Venezuela."
     },
     {
-      "sujet": "Bousculade mortelle au Nigeria",
-      "fait": "Au moins 20 personnes, principalement des femmes, ont été tuées lors d'une bousculade dans l'État de Bauchi au Nigeria pendant une distribution de cadeaux de Noël. Selon Global News, le gouverneur de l'État a confirmé le bilan des victimes."
+      "sujet": "Médiation caribéenne entre États-Unis et Cuba",
+      "fait": "Le bloc commercial CARICOM a proposé d'agir comme « interlocuteur » pour faciliter un « processus diplomatique constructif » entre les États-Unis et Cuba, selon Global News."
     },
     {
-      "sujet": "Trump revendique le Groenland",
-      "fait": "Donald Trump affirme que le Groenland est américain. Selon The Economist, un an après cet épisode, la crédibilité américaine a été endommagée."
+      "sujet": "Inflation en Iran sous budget de guerre",
+      "fait": "Le budget de guerre iranien prévoit des augmentations de salaires, mais elles ne suivent pas l'inflation, parmi les plus élevées au monde, selon Al Jazeera."
+    },
+    {
+      "sujet": "Investissement fédéral dans l'IA : Cohere",
+      "fait": "Le gouvernement fédéral canadien a investi jusqu'à 1,6 milliard de dollars dans la société d'IA Cohere, suscitant des questions sans réponse chez certains critiques, selon Global News."
     }
   ]
 }
