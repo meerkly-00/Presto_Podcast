@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-27",
+  "kind": "poll",
+  "text": "Ce matin → Les États-Unis déploient des avions près de Cuba et l'ambassadeur américain la décrit comme « instable ».\n\nNouveau : La République dominicaine a saisi 265 000 litres de diesel à bord d'un navire\n\nFace aux tensions USA-Cuba, quelle approche te semble plus appropriée?",
+  "poll": {
+    "options": [
+      "Dialogue et médiation",
+      "Renforcement des mesures",
+      "Intervention militaire",
+      "Non-ingérence aux"
+    ],
+    "duration_minutes": 1440
+  }
+}
