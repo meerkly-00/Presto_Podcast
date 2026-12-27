@@ -1,54 +1,46 @@
 {
-  "generated_at": "2026-12-27T18:21:18.602326+00:00",
+  "generated_at": "2026-12-27T22:46:43.844168+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Himalaya : avalanches et glissements de terrain",
-      "fait": "Au moins 12 personnes sont mortes dans la région himalayenne en 48 heures en raison de chutes de neige et de pluies record. Selon BBC World, les experts lient cette précipitation accrue au phénomène El Niño."
+      "sujet": "Conflit israélo-palestinien à Gaza",
+      "fait": "Au moins 84 Palestiniens ont été tués depuis l'arrivée au pouvoir du gouvernement de Gadi Eisenkot le 10 décembre, selon Le Devoir."
     },
     {
-      "sujet": "Lobby pétrolier auprès du gouvernement Carney",
-      "fait": "Le gouvernement Carney a rencontré des lobbyistes pétroliers et gaziers 1092 fois au cours de la dernière année, selon Radio-Canada et Le Devoir."
+      "sujet": "Contrôles d'exportation américains sur les puces",
+      "fait": "Le président Trump a déclaré qu'il refuse de signer la législation sur les contrôles d'exportation de puces informatiques avancées, mais permettra à celle-ci de devenir loi le 1er janvier, selon CBC."
+    },
+    {
+      "sujet": "Tensions États-Unis et Cuba",
+      "fait": "La République dominicaine a saisi 70 000 gallons (265 000 litres) de diesel à destination de Cuba, dans le contexte d'une campagne de pression de l'administration Trump contre le gouvernement communiste cubain, selon CBC."
+    },
+    {
+      "sujet": "Élection présidentielle en Serbie",
+      "fait": "Le candidat soutenu par le mouvement étudiant Radomir Saičić a remporté 83,7 % des votes selon les données préliminaires du sondeur CRTA, selon Reuters."
     },
     {
       "sujet": "Épidémie d'Ebola en République Démocratique du Congo",
-      "fait": "Le nombre de cas d'Ebola en RDC a atteint 14 000, représentant une augmentation importante par rapport aux chiffres du jour précédent, selon Al Jazeera."
+      "fait": "L'épidémie d'Ebola au Congo dépasse les 14 000 cas, ce qui en fait la deuxième plus mortelle au monde, selon Global News."
     },
     {
-      "sujet": "Réparations de la Station spatiale internationale",
-      "fait": "L'astronaute canadien Joshua Kutryk a effectué sa quatrième sortie dans l'espace dimanche pour poursuivre les réparations d'un système de refroidissement défectueux, selon Radio-Canada et La Presse."
+      "sujet": "Réparations à la Station spatiale internationale",
+      "fait": "L'astronaute canadien Joshua Kutryk a effectué une sortie dans l'espace pour réparer un système de refroidissement défectueux, avec une troisième intervention prévue selon la NASA, selon La Presse."
     },
     {
-      "sujet": "Attaques russes en Ukraine",
-      "fait": "Des attaques russes ont tué 10 à 12 personnes en Ukraine dimanche. Le président Zelenskyy a déclaré que la Russie avait lancé plus de 1750 drones d'attaque et près de 1000 bombes guidées au cours de la semaine précédente, selon CBC, Le Devoir et Global News."
+      "sujet": "Avalanches et glissements de terrain himalayens",
+      "fait": "Au moins 12 personnes sont mortes dans la région himalayenne en 48 heures, les experts attribuant les précipitations accrues au phénomène El Niño, selon BBC World."
     },
     {
-      "sujet": "Frappes ukrainiennes avec missiles domestiques",
-      "fait": "Le président ukrainien Zelenskyy a déclaré que l'Ukraine a frappé la Russie en utilisant uniquement des missiles domestiques pour la première fois, selon Reuters."
+      "sujet": "Brassage dans les élections albertaines",
+      "fait": "Les sondages montrent que les conservateurs de Danielle Smith détiennent une avance modeste en préparation d'une année électorale en Alberta, selon Le Devoir."
     },
     {
-      "sujet": "Hezbollah : décès d'un commandant",
-      "fait": "Un commandant senior de la branche militaire du Hezbollah a été tué dans une frappe israélienne près de Beyrouth samedi, la plus proche attaque israélienne de la capitale libanaise en plusieurs mois, selon BBC World et CBC."
+      "sujet": "Lobbying pétrolier auprès du gouvernement canadien",
+      "fait": "Le gouvernement Carney a rencontré 1092 fois des lobbyistes du pétrole et du gaz dans la dernière année, selon Radio-Canada."
     },
     {
-      "sujet": "Stampede à Yaoundé, Cameroun",
-      "fait": "Au moins 21 personnes ont été tuées et 31 autres blessées lors d'une bousculade avant un concert du rappeur français Tiakola à Yaoundé, selon BBC World et CBC."
-    },
-    {
-      "sujet": "Intervention américaine à Cuba envisagée",
-      "fait": "Radio-Canada rapporte que l'administration Trump pourrait préparer une intervention à Cuba, en s'appuyant sur un précédent au Venezuela."
-    },
-    {
-      "sujet": "Médiation caribéenne entre États-Unis et Cuba",
-      "fait": "Le bloc commercial CARICOM a proposé d'agir comme « interlocuteur » pour faciliter un « processus diplomatique constructif » entre les États-Unis et Cuba, selon Global News."
-    },
-    {
-      "sujet": "Inflation en Iran sous budget de guerre",
-      "fait": "Le budget de guerre iranien prévoit des augmentations de salaires, mais elles ne suivent pas l'inflation, parmi les plus élevées au monde, selon Al Jazeera."
-    },
-    {
-      "sujet": "Investissement fédéral dans l'IA : Cohere",
-      "fait": "Le gouvernement fédéral canadien a investi jusqu'à 1,6 milliard de dollars dans la société d'IA Cohere, suscitant des questions sans réponse chez certains critiques, selon Global News."
+      "sujet": "Ukraine utilise missiles nationaux contre la Russie",
+      "fait": "Le président Zelenskiy a déclaré que l'Ukraine a frappé la Russie en utilisant uniquement des missiles domestiques pour la première fois, selon Reuters."
     }
   ]
 }
