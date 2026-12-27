@@ -1,0 +1,73 @@
+```xml
+<script>
+  <intro>Bonjour, on est le dimanche vingt-sept décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : les tensions au Moyen-Orient et en Israël, la situation en Ukraine, les mouvements américains près de Cuba, l'économie et la tech, puis un mot sur le hockey. Petit avis avant de commencer : Presto tire à sa fin. La dernière édition sera diffusée le mardi cinq janvier. On vous explique tout à la fin de l'épisode.</intro>
+
+  <chapitre titre="International">
+On commence par Israël, où une nuit de violences a secoué Tel-Aviv. Selon la BBC, des centaines de manifestants pro-Netanyahu ont forcé des barrages policiers pour envahir l'autoroute principale de la ville. La police israélienne a utilisé des grenades assourdissantes face à la foule. Selon CBC World, la police a rapporté, je le cite, "severe violence" durant ces affrontements survenus tôt dimanche matin, après que des milliers de personnes convoquées par l'ancien premier ministre Benjamin Netanyahu se sont heurtées aux policiers.
+
+Toujours selon Reuters, des dizaines de blessés ont été rapportés dans ces échauffourées avec la police. Ces manifestations surviennent dans un climat politique tendu en Israël.
+
+Par ailleurs, la situation reste explosive au Liban. Selon la BBC, l'armée israélienne a tué le commandant militaire du Hezbollah, Hajj Abou Issa, dans une frappe aérienne. La BBC précise qu'il s'agit de l'attaque israélienne la plus importante contre le Hezbollah depuis l'arrivée au pouvoir de Gadi Eisenkot comme premier ministre plus tôt ce mois-ci. Selon Al Jazeera, cette frappe survient alors que le mouvement libanais mène de vastes manifestations contre le gouvernement du Liban, manifestations maintenant suspendues.
+
+À Gaza, selon CBC World, des frappes israéliennes ont tué huit Palestiniens samedi, dont un enfant, selon la défense civile palestinienne.
+
+En Irak, selon CBC World, les forces de sécurité ont été placées en état d'alerte maximale après que la milice Kataib Hezbollah, soutenue par l'Iran, a demandé aux résidents près de l'ambassade américaine à Bagdad de quitter les lieux et a menacé des partenaires d'affaires du premier ministre irakien Ali al-Zaidi.
+
+Au Yémen, Al Jazeera rapporte que les forces gouvernementales yéménites, appuyées par la coalition saoudienne, affirment avoir mené une série d'attaques contre des cibles houthies dans plusieurs provinces.
+
+On passe à l'Ukraine. Selon Le Devoir, le président Volodymyr Zelensky appelle à la désescalade alors que des milliers d'immeubles restent sans chauffage à Kiev. Des missiles russes ont endommagé des centrales électriques, le réseau d'électricité et une station de pompage. Selon la BBC, Zelensky a mis en garde contre d'éventuelles frappes russes massives avant la prochaine trêve prévue. Cette mise en garde fait suite à une attaque qui a fait une personne morte et treize blessées à Kyiv, avec des attaques aussi rapportées à Zaporijjia et à Odessa.
+
+Ailleurs dans les Amériques, Le Devoir rapporte que les États-Unis déploient des avions près de Cuba, dans un contexte de spéculations sur une possible intervention militaire américaine sur l'île. Selon la BBC, l'ambassadeur américain à l'ONU, Mike Waltz, a qualifié le régime cubain de, je le cite, "shaky", fin de citation, alors que l'activité militaire américaine attire l'attention dans la région. De son côté, Al Jazeera rapporte que Cuba a approuvé un médicament développé localement contre la maladie d'Alzheimer, nommé NeuralCIM, alors que le système de santé du pays fonctionne sous le poids d'un blocus américain sur le carburant.
+
+Au Brésil, Al Jazeera rapporte qu'un incendie dans une résidence pour personnes âgées dans le sud du pays a tué au moins quatorze personnes le jour de Noël.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+On passe à l'économie. Selon Bloomberg, le groupe boursier chinois a appelé à un soutien coordonné des marchés financiers du pays, un signe des inquiétudes persistantes à Pékin sur la santé de la bourse chinoise.
+
+En Amérique du Sud, Bloomberg rapporte que le nouveau gouvernement colombien, dirigé par de la Espriella, vise une réduction de quarante pour cent des dépenses publiques.
+
+Au Chili, selon Reuters, un tribunal a ordonné la prolongation de la fermeture de la mine de cuivre d'Anglo American dans le pays.
+
+Du côté commercial, The Economist revient sur l'épisode du Groenland, où Donald Trump considère maintenant le territoire comme américain. Le magazine soutient que cet épisode, un an plus tard, a nui à la crédibilité des États-Unis sur la scène internationale.
+
+En Afrique, toujours selon The Economist, le Kenya se joint à un groupe croissant de producteurs pétroliers africains, un développement qui pourrait, selon le magazine, aider l'économie du pays à long terme.
+
+Au Canada, Radio-Canada rapporte que Postes Canada songe à confier la gestion de son régime de retraite à une entreprise d'origine américaine. Une vingtaine de postes pourraient être éliminés, les employés touchés étant transférés vers d'autres fonctions.
+
+Toujours selon Radio-Canada, l'effet des politiques de Donald Trump continue de se faire sentir sur le transport aérien : Air Canada et WestJet continuent d'annuler des liaisons vers les États-Unis, invoquant une baisse de la demande.
+
+Et BNN Bloomberg se penche sur l'avenir du Boxing Day comme événement commercial majeur, alors que les habitudes de magasinage continuent d'évoluer au Canada.
+  </chapitre>
+
+  <chapitre titre="Tech">
+Du côté de la tech, The Verge rapporte que l'entreprise The Metals Company a obtenu une certification de l'administration Trump pour ses projets d'exploitation minière en haute mer. Le média précise qu'une nouvelle loi bipartisane sur les infrastructures, récemment adoptée, rendrait plus difficile pour de futures administrations de révoquer les permis accordés par l'administration actuelle. Des élus démocrates et des législateurs d'autres pays ont critiqué l'administration Trump pour avoir tenté, selon leurs mots, d'autoriser unilatéralement des entreprises minières à exploiter les fonds marins alors que des négociations internationales sur des normes communes sont toujours en cours.
+
+Toujours selon The Verge, l'Europe se positionne dans la course aux véhicules électriques haut de gamme. Le média a testé le nouveau BMW iX3 et le Mercedes-Benz GLC électrique, deux modèles offrant une autonomie supérieure à celle de la Tesla Model Y Performance. The Verge note que le prix que devront payer les consommateurs américains pour ces modèles européens reste incertain dans le contexte tarifaire actuel.
+
+Sur l'intelligence artificielle, The Economist soutient que l'ère de la facturation à l'heure dans les services professionnels tire à sa fin. Selon le magazine, l'intelligence artificielle rend le temps un indicateur de moins en moins fiable de la valeur d'un travail, et les cabinets de services professionnels devront apprendre à facturer des résultats plutôt que des heures.
+
+Au Canada, Radio-Canada publie son bilan annuel des mots qui ont marqué l'année en matière de désinformation et de technologies, une liste qui inclut des termes liés à l'intelligence artificielle, à l'accélération technologique et à la réglementation.
+
+Et du côté de la défense, CBC rapporte que l'Armée canadienne teste actuellement l'utilisation de chiens robots pour la neutralisation d'explosifs. Un exercice mené en octobre à la base de Gagetown, au Nouveau-Brunswick, a permis de mettre à l'essai le robot surnommé Spot.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+Au Québec, Le Devoir rapporte que d'importantes quantités de neige pourraient tomber sur le sud et le centre de la province dès lundi après-midi.
+
+Sur un tout autre registre, Radio-Canada rappelle que les centres de prévention du suicide demeurent ouverts en tout temps, y compris pendant la période des Fêtes.
+
+Enfin, La Presse publie son bilan annuel en archéologie : les recherches de deux mille vingt-six ont notamment porté sur des découvertes en Éthiopie remontant à deux virgule six millions d'années, ainsi que sur des sites en Asie centrale et sur la conquête romaine de l'Angleterre.
+  </chapitre>
+
+  <chapitre titre="Sport">
+Rapidement en sport. En hockey, Sportsnet rapporte que les Canucks de Vancouver se sont inclinés face aux Flames de Calgary dans un match disputé avec intensité. Selon Global News, Simon Nemec a inscrit un but et une aide, pendant que le gardien Dustin Wolf a stoppé vingt-trois tirs pour les Flames, qui l'ont emporté deux à un.
+
+À Montréal, Global News rapporte que Zachary Bolduc a marqué en prolongation pour donner une victoire de trois à deux au Canadien face aux Maple Leafs de Toronto. Sportsnet souligne toutefois que la montée du Canadien vers ses objectifs de saison se complique après des blessures à Juraj Slafkovsky et Dylan Larkin.
+
+Et au Championnat mondial junior de hockey, Sportsnet rapporte que le Canada a profité d'une foule survoltée à Edmonton pour signer une victoire dominante contre la Suisse en match d'ouverture du tournoi de deux mille vingt-sept.
+  </chapitre>
+
+  <outro>Avant de vous laisser, une nouvelle qui nous concerne. Presto tire à sa fin : la dernière édition sera diffusée le mardi cinq janvier. Il reste neuf éditions après celle-ci. Pour continuer à recevoir votre revue de presse chaque matin, on vous suggère Muse, l'agent d'intelligence artificielle personnel de Meta, gratuit pour l'essentiel. Il peut vous préparer un briefing comme celui-ci, à votre goût. Sur prestopodcast point online, vous trouverez un texte tout prêt à copier-coller dans Muse pour qu'il vous fasse la même chose. Et si vous avez besoin d'un coup de main pour monter votre revue de presse, écrivez-nous à prestopodcast arobas gmail point com, ça va nous faire plaisir de vous aider. Merci du fond du cœur d'avoir écouté Presto, de l'avoir partagé et de nous avoir fait une place dans vos matins. Ça a été toute une expérience. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
