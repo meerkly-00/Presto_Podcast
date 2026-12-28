@@ -1,46 +1,54 @@
 {
-  "generated_at": "2026-12-27T22:46:43.844168+00:00",
+  "generated_at": "2026-12-28T23:12:20.931320+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Conflit israélo-palestinien à Gaza",
-      "fait": "Au moins 84 Palestiniens ont été tués depuis l'arrivée au pouvoir du gouvernement de Gadi Eisenkot le 10 décembre, selon Le Devoir."
+      "sujet": "Frappes américaines contre Cuba",
+      "fait": "Les États-Unis ont lancé une frappe militaire de précision contre une installation militaire à Cuba dans la nuit du 27 au 28 décembre, selon Radio-Canada et Al Jazeera. Trump a invoqué la doctrine Monroe et affirmé que les frappes étaient nécessaires pour la sécurité intérieure américaine."
     },
     {
-      "sujet": "Contrôles d'exportation américains sur les puces",
-      "fait": "Le président Trump a déclaré qu'il refuse de signer la législation sur les contrôles d'exportation de puces informatiques avancées, mais permettra à celle-ci de devenir loi le 1er janvier, selon CBC."
+      "sujet": "Réaction internationale aux frappes cubaines",
+      "fait": "Le ministre canadien Carney s'est dit très préoccupé par les frappes sans les condamner directement, selon Radio-Canada. Des protestations ont éclaté dans le monde suite aux frappes, selon Al Jazeera."
     },
     {
-      "sujet": "Tensions États-Unis et Cuba",
-      "fait": "La République dominicaine a saisi 70 000 gallons (265 000 litres) de diesel à destination de Cuba, dans le contexte d'une campagne de pression de l'administration Trump contre le gouvernement communiste cubain, selon CBC."
+      "sujet": "Missile russe en Finlande",
+      "fait": "Le président russe Poutine a admis qu'un missile de croisière russe a violé l'espace aérien finlandais la semaine précédente et a blâmé un dysfonctionnement technique, selon CBC World."
     },
     {
-      "sujet": "Élection présidentielle en Serbie",
-      "fait": "Le candidat soutenu par le mouvement étudiant Radomir Saičić a remporté 83,7 % des votes selon les données préliminaires du sondeur CRTA, selon Reuters."
+      "sujet": "Décès de Palestiniens à Gaza",
+      "fait": "Le bilan des morts palestiniens dans la guerre d'Israël à Gaza s'élève à 75 000 depuis octobre 2023, selon Al Jazeera."
     },
     {
-      "sujet": "Épidémie d'Ebola en République Démocratique du Congo",
-      "fait": "L'épidémie d'Ebola au Congo dépasse les 14 000 cas, ce qui en fait la deuxième plus mortelle au monde, selon Global News."
+      "sujet": "Services canadiens de transfusion sanguine",
+      "fait": "Canadian Blood Services a lancé un appel urgent aux donneurs de marche après un incident de cybersécurité qui a forcé la mise hors ligne de ses systèmes de réservation, selon CBC et Global News."
     },
     {
-      "sujet": "Réparations à la Station spatiale internationale",
-      "fait": "L'astronaute canadien Joshua Kutryk a effectué une sortie dans l'espace pour réparer un système de refroidissement défectueux, avec une troisième intervention prévue selon la NASA, selon La Presse."
+      "sujet": "Accident automobile à Montréal",
+      "fait": "Un homme de 36 ans a été tué et un enfant de 4 ans gravement blessé après qu'une voiture conduite par un homme de 85 ans ait percuté des piétons dans le parc Macdonald à Montréal, selon CBC."
     },
     {
-      "sujet": "Avalanches et glissements de terrain himalayens",
-      "fait": "Au moins 12 personnes sont mortes dans la région himalayenne en 48 heures, les experts attribuant les précipitations accrues au phénomène El Niño, selon BBC World."
+      "sujet": "Ressortissants canadiens au Mexique",
+      "fait": "Un citoyen canadien a été retrouvé mort au Mexique et trois autres citoyens canadiens ont été arrêtés. Affaires mondiales Canada confirme fournir une assistance consulaire, selon Radio-Canada et CBC."
     },
     {
-      "sujet": "Brassage dans les élections albertaines",
-      "fait": "Les sondages montrent que les conservateurs de Danielle Smith détiennent une avance modeste en préparation d'une année électorale en Alberta, selon Le Devoir."
+      "sujet": "Production d'électricité aux États-Unis",
+      "fait": "Selon Ars Technica, le charbon ne représente que 15% de la production d'électricité américaine en octobre 2026, en baisse de 6% par rapport à la même période l'année précédente, contrairement aux promesses de l'administration Trump."
     },
     {
-      "sujet": "Lobbying pétrolier auprès du gouvernement canadien",
-      "fait": "Le gouvernement Carney a rencontré 1092 fois des lobbyistes du pétrole et du gaz dans la dernière année, selon Radio-Canada."
+      "sujet": "Marchés boursiers et frappes cubaines",
+      "fait": "Le Nasdaq a baissé suite aux frappes sur Cuba, selon le Wall Street Journal et Bloomberg."
     },
     {
-      "sujet": "Ukraine utilise missiles nationaux contre la Russie",
-      "fait": "Le président Zelenskiy a déclaré que l'Ukraine a frappé la Russie en utilisant uniquement des missiles domestiques pour la première fois, selon Reuters."
+      "sujet": "Opération de recherche en Alberta",
+      "fait": "La GRC de l'Alberta recherche un homme de 21 ans soupçonné d'avoir tiré sur un adolescent de 16 ans et tenté une embuscade contre des officiers dans la région de High Prairie près de Slave Lake, selon Global News."
+    },
+    {
+      "sujet": "Frappes russes en Ukraine",
+      "fait": "Des frappes russes sur l'Ukraine ont tué 4 personnes et causé de nouvelles coupures d'électricité avant une cessation des hostilités prévue, selon Associated Press."
+    },
+    {
+      "sujet": "Neige attendue à Montréal",
+      "fait": "Montréal s'attend à recevoir 10 à 15 cm de neige lundi soir et mardi, ce qui pourrait déclencher la première opération de déneigement de l'hiver, selon La Presse."
     }
   ]
 }
