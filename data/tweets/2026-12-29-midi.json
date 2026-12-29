@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-29",
+  "kind": "poll",
+  "text": "Ce matin → Les frappes américaines sur Cuba se poursuivent. Nouveauté : le Conseil de sécurité de l'ONU s'est réuni en urgence.\n\nSelon toi, les frappes américaines contre Cuba respectent-elles le droit international?",
+  "poll": {
+    "options": [
+      "Oui, légitime défense",
+      "Non, violation du droit",
+      "Situation trop complexe",
+      "Incertain"
+    ],
+    "duration_minutes": 1440
+  }
+}
