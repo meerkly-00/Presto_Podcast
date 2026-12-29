@@ -1,0 +1,67 @@
+```xml
+<script>
+  <intro>Bonjour, on est le mardi vingt-neuf décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : les suites des frappes américaines contre Cuba, la tempête hivernale qui balaie le Québec, les marchés et le dossier des semiconducteurs, et un mot sur la tech et le sport. Petit avis avant de commencer : Presto tire à sa fin. La dernière édition sera diffusée le mardi cinq janvier. On vous explique tout à la fin de l'épisode.</intro>
+
+  <chapitre titre="International">
+    On commence par Cuba, où la situation continue d'évoluer au lendemain des frappes américaines. Selon Radio-Canada, qui cite Flightradar vingt-quatre, une dizaine d'avions militaires américains volaient toujours dans le ciel près de l'île ce matin.
+
+    Sur le terrain, Al Jazeera a recueilli des témoignages de Cubains qui décrivent des éclats d'obus tombant sur des maisons pendant l'attaque américaine.
+
+    La pression politique monte aussi aux États-Unis. Selon CBC, la Maison-Blanche fait face à une demande renouvelée de preuves démontrant que Cuba représentait une menace suffisante pour justifier les frappes de lundi. Des élus démocrates contestent la justification avancée par Donald Trump, et des alliés américains demandent de la retenue.
+
+    Toujours selon Radio-Canada, les démocrates du Congrès ont promis de limiter le recours à la force par Donald Trump dès qu'ils prendront le contrôle du Congrès la semaine prochaine, en menaçant de bloquer le financement des opérations militaires et en envisageant des résolutions pour y mettre fin. Le sénateur Chuck Schumer a affirmé que le Gang of Eight, le groupe d'élus traditionnellement informé des opérations militaires sensibles, n'avait pas été consulté avant les frappes. Selon la BBC, les démocrates poussent une mesure sur les pouvoirs de guerre, se disant insatisfaits des justifications données par l'administration Trump.
+
+    Du côté international, des manifestations ont eu lieu un peu partout dans le monde en réaction aux frappes, selon CBC, d'Ottawa à Paris en passant par Istanbul, avec des slogans demandant de ne pas toucher à Cuba. À Santiago, au Chili, des groupes de manifestants aux positions opposées se sont affrontés devant l'ambassade américaine, certains condamnant l'action de l'administration Trump, d'autres réclamant la chute du gouvernement cubain.
+
+    L'Iran a aussi réagi. Selon Al Jazeera, de hauts responsables iraniens ont dénoncé l'attaque américaine contre Cuba et averti d'une menace urgente pour la paix, accusant Washington de bafouer le droit international et affirmant leur solidarité avec La Havane.
+
+    Au Canada, selon The Hub, ces frappes pourraient provoquer une réaction canadienne plus forte que celle observée lors des événements au Venezuela, et elles compliquent davantage les chances d'une entente commerciale entre le Canada et les États-Unis avant le premier janvier.
+
+    Ailleurs dans le monde, la Russie a aussi fait les manchettes. Selon la BBC et Reuters, le président russe Vladimir Poutine a admis qu'un missile de croisière russe était entré dans l'espace aérien finlandais, évoquant une défaillance technique. Il s'est excusé auprès du président finlandais Alexander Stubb lors d'un appel téléphonique, selon CBC. The Economist note que cet incident, combiné à une explosion en Serbie, ressemble à des représailles russes liées à l'Ukraine, dans un contexte où Moscou multiplie les actions dans cette zone grise.
+
+    Justement en Ukraine, l'Associated Press rapporte que des frappes russes ont fait quatre morts et causé de nouvelles pannes de courant, à l'approche d'un cessez-le-feu prévu.
+
+    Un mot aussi sur un accident aérien. Selon la BBC, un pilote ukrainien compte parmi les quatre personnes tuées dans un écrasement d'avion près d'un aéroport au Nigeria. Une personne a survécu et a été retrouvée par les autorités.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, une tempête hivernale frappe fort. Selon Radio-Canada, le ministère des Transports a conseillé aux automobilistes de faire preuve de prudence alors que la neige, le grésil et des vents violents touchent une grande partie de la province. La Presse rapporte que plus de trente-cinq mille foyers étaient privés d'électricité ce matin à travers le Québec.
+
+    Sur un autre registre, National Post rapporte qu'un nombre grandissant de Canadiens seraient prêts à abandonner la monarchie britannique comme chef d'État. Selon le sondage cité par le média, la bataille québécoise autour du serment au roi, combinée à des commentaires de la gouverneure générale sur Israël, pourrait nuire à l'image de la Couronne au Canada, selon Jack Jedwab, président de l'Association d'études canadiennes.
+
+    Du côté de la société, le Journal de Montréal rapporte que trois personnes sont mortes happées par un véhicule, dont un père et sa fille d'un an. Toujours selon le Journal de Montréal, les urgences sont frappées de plein fouet par une vague de virus après Noël, une situation qui, selon le média, devrait encore s'aggraver.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, dominée à la fois par les suites de Cuba et par le dossier des semiconducteurs. Selon Reuters, les marchés boursiers ont progressé mardi, semblant hausser les épaules face aux frappes américaines contre Cuba. Bloomberg confirme que les actions avancent, portées par le secteur technologique, pendant que les obligations du Trésor américain et le dollar reculent légèrement.
+
+    Ce rebond fait suite à une séance plus nerveuse la veille. Selon Reuters, Wall Street avait terminé en baisse lundi, l'attaque contre Cuba ayant refroidi l'appétit pour le risque. Bloomberg notait aussi que le dollar avait progressé et que les contrats à terme sur actions avaient reculé au moment des frappes, un mouvement renforcé par les nouvelles restrictions américaines sur les semiconducteurs destinés à la Chine. Toujours selon Bloomberg, les actions des marchés émergents ont été particulièrement affectées par la combinaison de ces deux dossiers.
+
+    Justement, sur les puces informatiques, The Verge rapporte que Donald Trump a confirmé qu'il ne signera pas le projet de loi plus sévère limitant l'accès de la Chine aux semiconducteurs d'intelligence artificielle avancés, mais qu'il laissera tout de même le texte devenir loi. Sur Truth Social, Donald Trump a qualifié cette législation de mal avisée et a averti qu'elle causerait, je le cite : "serious damage to our relationship with China." Fin de citation. Le Congrès avait pourtant adopté à l'unanimité cette loi, portée notamment par des inquiétudes sur la contrebande de puces et par l'affaire impliquant le fondateur de Nvidia Jensen Huang et une présumée espionne chinoise.
+
+    Du côté chinois, The Economist rapporte que Pékin a publiquement rejeté les nouvelles restrictions américaines sur les semiconducteurs, tout en multipliant les menaces de représailles, un signe, selon le média, des inquiétudes réelles de la Chine sur ce dossier.
+
+    Toujours dans ce dossier, BNN Bloomberg rapporte que Singapour a porté des accusations contre l'entreprise Megaspeed pour des transferts présumés illégaux de puces d'intelligence artificielle de Nvidia.
+
+    Au Canada, BNN Bloomberg revient sur les changements à venir pour les cotisations au Régime de pensions du Canada en la nouvelle année.
+
+    Et selon The Hub, certains observateurs avertissent que la prochaine crise de la dette au Canada pourrait être pire que celle des années mille neuf cent quatre-vingt-dix, un expert cité par le média affirmant qu'il n'y aura pas de deuxième chance cette fois.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, Ars Technica se penche sur l'énergie aux États-Unis. Selon un rapport de l'agence américaine d'information sur l'énergie, la demande d'électricité a augmenté de trois pour cent par rapport à l'an dernier. Mais malgré les promesses de l'administration Trump de soutenir le charbon, son usage a chuté de plus de six pour cent, ne représentant plus que quinze pour cent de la production totale. Le solaire, lui, a progressé de plus d'un pour cent.
+
+    Toujours en tech, The Verge rapporte que les sites web de l'éditeur scientifique Springer Nature sont hors ligne depuis plusieurs jours après une cyberattaque détectée le vingt-quatre décembre. Selon Ars Technica, cette panne prive les chercheurs d'un accès à des milliers d'articles scientifiques parmi les plus cités au monde, incluant ceux de la revue Nature. L'entreprise affirme qu'il n'y a pour l'instant aucune preuve que des données de clients aient été compromises.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. En basketball, Global News rapporte que RJ Barrett, originaire de Mississauga en Ontario, a mené tous les marqueurs avec vingt-sept points, aidant les Raptors de Toronto à dominer les Pelicans de La Nouvelle-Orléans cent huit à quatre-vingt-quinze, mettant fin à une série de trois défaites.
+
+    En hockey, Global News rapporte que Macklin Celebrini a inscrit un but et une aide, établissant une nouvelle marque pour sa franchise, pendant que les Sharks de San Jose ont signé une septième victoire consécutive en battant les Jets de Winnipeg cinq à zéro. Sportsnet rapporte aussi que les Oilers d'Edmonton ont vu leur manque de robustesse exposé dans une défaite face aux Capitals de Washington, et que les Canucks de Vancouver ont été coulés par leurs lacunes offensives face aux Kings.
+
+    Toujours en hockey, Sportsnet souligne la performance de Maddox Schultz, un joueur canadien de seize ans, qui a réussi un tour du chapeau historique au Championnat mondial junior.
+  </chapitre>
+
+  <outro>Avant de vous laisser, une nouvelle qui nous concerne. Presto tire à sa fin : la dernière édition sera diffusée le mardi cinq janvier. Il reste sept éditions après celle-ci. Pour continuer à recevoir votre revue de presse chaque matin, on vous suggère Muse, l'agent d'intelligence artificielle personnel de Meta, gratuit pour l'essentiel. Il peut vous préparer un briefing comme celui-ci, à votre goût. Sur prestopodcast point online, vous trouverez un texte tout prêt à copier-coller dans Muse pour qu'il vous fasse la même chose. Et si vous avez besoin d'un coup de main pour monter votre revue de presse, écrivez-nous à prestopodcast arobas gmail point com, ça va nous faire plaisir de vous aider. Merci du fond du cœur d'avoir écouté Presto, de l'avoir partagé et de nous avoir fait une place dans vos matins. Ça a été toute une expérience. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
