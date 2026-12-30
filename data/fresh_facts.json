@@ -1,50 +1,54 @@
 {
-  "generated_at": "2026-12-30T02:27:37.076740+00:00",
+  "generated_at": "2026-12-30T21:05:42.848888+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Frappes américaines sur Cuba",
-      "fait": "Dans la nuit du 29 décembre, les forces armées américaines ont mené des frappes contre une installation militaire au port de La Havane. Le président Trump a justifié l'opération en affirmant que Cuba détenait des drones menaçant la sécurité nationale. Selon Radio-Canada et BBC World."
+      "sujet": "Jeux d'argent en ligne en Alberta",
+      "fait": "Le ministre responsable des jeux de l'Alberta déclare que le lancement des jeux de hasard en ligne réglementés a révélé que plus d'Albertains que prévu faisaient des paris non réglementés. Selon Global News."
     },
     {
-      "sujet": "Réunion d'urgence du Conseil de sécurité",
-      "fait": "Le Conseil de sécurité de l'ONU s'est réuni en urgence le 29 décembre à la demande de la Chine et de la Russie pour examiner les frappes américaines contre Cuba. Le secrétaire général António Guterres a accusé les États-Unis de violation du droit international. Selon BBC World."
+      "sujet": "Interdiction des réseaux sociaux en Grèce",
+      "fait": "La Grèce appliquera une interdiction des réseaux sociaux pour les moins de 15 ans à partir du 1er janvier 2027. D'après Al Jazeera, d'autres pays comme l'Australie, le Royaume-Uni, l'Italie, la France et la Norvège ont déjà adopté ou annoncé des mesures similaires."
     },
     {
-      "sujet": "Positions diplomatiques sur Cuba",
-      "fait": "La Russie a accusé Washington d'imposer des « diktats néocoloniaux » et la Chine a appelé les États-Unis à « cesser immédiatement » leurs opérations militaires. Le Conseil de sécurité a clôturé la réunion sans prendre aucune mesure. Selon Radio-Canada."
+      "sujet": "Politiques scientifiques sous Trump",
+      "fait": "L'administration Trump propose des réductions drastiques du financement de la recherche scientifique et déclare la guerre aux universités, tout en promettant une 'révolution scientifique' et un 'âge d'or de la science'. Selon Ars Technica."
     },
     {
-      "sujet": "Réaction canadienne aux frappes",
-      "fait": "Mark Carney, premier ministre du Canada, ne s'est pas rallié aux autres pays qui ont condamné les frappes comme violation du droit international. Des experts pressent Ottawa de réexaminer sa coopération militaire avec le Commandement Sud américain. Selon Le Devoir et La Presse."
+      "sujet": "Pourparlers de paix Ukraine-Russie",
+      "fait": "Le Kremlin déclare que de nouveaux pourparlers de paix sont possibles en janvier 2027. Selon Al Jazeera, le président Poutine a appelé le président Trump pour demander un règlement 'global' et non seulement une pause."
     },
     {
-      "sujet": "Tempête hivernale au Québec",
-      "fait": "Au plus fort des pannes mardi, environ 120 000 foyers ont été privés de courant au Québec. Les provinces maritimes ont également été frappées par des vents violents et des pluies abondantes. Selon Radio-Canada et La Presse."
+      "sujet": "Rappels de produits alimentaires Canada",
+      "fait": "Santé Canada a rappelé le mélange à chocolat chaud Terra Marshmallow Bliss, le plat Vegan Tikka Masala de Farm Boy et les barres Dairy Milk Oreo format de friandise depuis la veille de Noël. Selon Global News."
     },
     {
-      "sujet": "Urgences du Québec surcharges",
-      "fait": "Le taux d'occupation des civières dans les urgences du Québec a atteint 132 % mardi. À Laval et en Montérégie, les taux étaient respectivement de 171 % et 167 %. La durée d'attente moyenne pour une civière était de 17 heures 48 minutes. Selon Radio-Canada."
+      "sujet": "Suspension d'un joueur Lightning",
+      "fait": "Le Lightning suspend Nikita Kucherov après une interaction apparemment houleuse avec l'entraîneur-chef Jon Cooper lors d'une défaite en fusillade contre Nashville mardi. Selon Sportsnet."
     },
     {
-      "sujet": "Cyberattaque contre Google",
-      "fait": "Google a annoncé que du code IA de pointe a été volé lors d'une cyberattaque survenue à Noël. Cette brèche s'ajoute à une vague d'attaques liées à l'émergence de nouveaux systèmes d'IA avancés. Selon BBC World."
+      "sujet": "Vols à l'aide d'applications de rencontre",
+      "fait": "Deux personnes ont été accusées dans une série de vols à Calgary où des victimes attirées via une application de rencontre auraient été menacées d'armes, droguées et forcées de remettre de l'argent. Selon Global News."
     },
     {
-      "sujet": "Déclarations de dirigeant IA de Meta",
-      "fait": "Alexandr Wang, chef de l'IA de Meta, a déclaré lors d'un événement privé que l'IA « dépasserait évidemment » les capacités humaines et que les humains étaient « stupides ». Selon The Verge, citant The New York Times."
+      "sujet": "Attaques de drones en Colombie",
+      "fait": "Le président colombien Abelardo de la Espriella blâme Cuba pour son soutien aux groupes rebelles derrière une série d'attaques aux drones qui ont tué trois soldats. Selon Al Jazeera."
     },
     {
-      "sujet": "Risques aux routes maritimes énergétiques",
-      "fait": "Les frappes américaines sur Cuba mettent en question la sécurité des routes maritimes majeures pour les expéditions de gaz naturel liquéfié. 94 % du LNG américain passe par les détroits près de Cuba. Selon The Verge."
+      "sujet": "Frappes israéliennes au Liban",
+      "fait": "Israël a frappé Tripoli, marquant la première attaque dans le nord du Liban depuis juin. L'armée israélienne dit avoir visé une livraison d'armes pour le Hezbollah, mais l'armée libanaise affirme qu'aucune arme n'a été trouvée. Selon Al Jazeera."
     },
     {
-      "sujet": "Arrêt d'un homme d'affaires lié au Venezuela",
-      "fait": "Le département américain de la Justice a arrêté Walid Badih El Hage, accusé de corruption pour l'acquisition de contrats pendant l'ère Maduro au Venezuela. Selon Al Jazeera."
+      "sujet": "Interdiction des paris sur la mort",
+      "fait": "Le président Trump a signé une loi élargissant l'interdiction des contrats qu'offrent les marchés de prédiction agréés comme Kalshi et Polymarket, incluant les paris sur la mort d'individus. Selon The Verge."
     },
     {
-      "sujet": "Mesures de télétravail fédéral canadien",
-      "fait": "À partir de janvier 2027, les sous-ministres des ministères fédéraux devront rapporter la conformité des employés aux règles de présence au bureau. Selon National Post."
+      "sujet": "Minutes de réunion de la Réserve fédérale",
+      "fait": "Les minutes de décembre de la Réserve fédérale américaine montrent une forte tendance vers des augmentations de taux d'intérêt plus importantes et une préoccupation accrue concernant l'inflation. Selon Reuters Business."
+    },
+    {
+      "sujet": "Tentatives de piratage chez Anthropic",
+      "fait": "Anthropic a enregistré des tentatives de piratage infructueuses à peu près au moment de la faille de sécurité chez Google AI, selon une source citée par Reuters."
     }
   ]
 }
