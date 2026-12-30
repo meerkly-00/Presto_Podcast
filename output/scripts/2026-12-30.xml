@@ -1,0 +1,85 @@
+```xml
+<script>
+  <intro>Bonjour, on est le mercredi trente décembre deux mille vingt-six. Voici votre Presto en environ quinze minutes. Au menu : les suites des frappes américaines sur Cuba, les marchés qui attendent les minutes de la Fed, le piratage de l'intelligence artificielle de Google, et la pression record sur les urgences du Québec. Petit avis avant de commencer : Presto tire à sa fin. La dernière édition sera diffusée le mardi cinq janvier. On vous explique tout à la fin de l'épisode.</intro>
+
+  <chapitre titre="International">
+    On commence par Cuba, où la diplomatie s'active au lendemain des frappes américaines. Selon Reuters, Donald Trump a défendu son attaque lors d'un sommet d'alliés latino-américains, promettant, je le cite : "free Cuba". Fin de citation. Le président américain a affirmé que les États-Unis sont en contact avec Cuba, je le cite : "on a daily basis". Fin de citation, selon la BBC.
+
+    L'attaque continue toutefois de soulever la critique internationale. Selon la BBC, le secrétaire général des Nations unies, Antonio Guterres, a qualifié la frappe de violation du droit international. Associated Press rapporte que les diplomates américains et cubains se sont affrontés directement devant l'Organisation des Nations unies au sujet des frappes aériennes.
+
+    Sur le terrain, l'inquiétude domine. Selon la BBC, les habitants de Cuba expriment de l'anxiété quant à ce qui pourrait suivre, après qu'une frappe a visé un chantier naval à La Havane. CBC souligne que les frappes américaines rappellent l'invasion ratée de la Baie des Cochons en dix-neuf cent soixante et un, l'un des plus grands échecs de politique étrangère de l'histoire américaine.
+
+    La contestation déborde aussi à l'international. Al Jazeera rapporte qu'Amsterdam est devenue la dernière ville en date à voir des manifestations contre l'intervention militaire américaine à Cuba.
+
+    Au Canada, le dossier cause des remous politiques. Selon The Hub, les frappes sur Cuba exposent des failles dans la coalition du premier ministre Mark Carney.
+
+    Ailleurs au Moyen-Orient, Al Jazeera rapporte que l'Iran a averti la Corée du Sud de conséquences si elle étend ses opérations navales près du détroit d'Hormuz. Toujours selon Al Jazeera, les Nations unies signalent que de fortes pluies aggravent la crise humanitaire à Gaza, où l'inondation de seize sites de déplacement affecte plus de trois mille cent personnes, les équipes sur place manquant de pompes et de carburant.
+
+    En Asie du Sud, Al Jazeera rapporte que le Bangladesh a lancé une opération de sécurité après le retour manqué de l'ancienne première ministre Sheikh Hasina, un événement qui avait déclenché de la violence. Les autorités affirment que l'opération vise à éliminer le terrorisme.
+
+    Du côté de la Turquie, Reuters rapporte que les systèmes de défense russes S-quatre cents ont quitté le pays.
+
+    Et en Corée du Sud, la BBC rapporte que le pays va terminer l'année sans aucune adoption internationale, une première en soixante-dix ans. Depuis les années mille neuf cent cinquante, environ cent soixante-dix mille enfants avaient été envoyés à l'étranger pour adoption, selon le diffuseur.
+  </chapitre>
+
+  <chapitre titre="Économie et marchés">
+    On passe à l'économie, où les marchés restent prudents avant la publication des minutes de la Réserve fédérale américaine. Selon Bloomberg, les obligations du Trésor américain et le dollar sont demeurés stables en attendant ce document. Reuters confirme que les actions mondiales et le dollar sont restés stables dans la même attente.
+
+    Du côté du pétrole, Reuters rapporte que les prix ont reculé de plus de un pour cent, les investisseurs semblant hausser les épaules face aux récentes attaques. The Verge souligne toutefois que les frappes sur Cuba font planer un risque sur des routes maritimes énergétiques clés : les États-Unis sont le plus grand exportateur mondial de gaz naturel liquéfié, et la quasi-totalité de ces cargaisons transite près de Cuba. Selon une carte publiée par la Maison-Blanche, quatre-vingt-quatorze pour cent du gaz naturel liquéfié passe par le détroit de Floride et le canal du Yucatan.
+
+    En parallèle, le Wall Street Journal rapporte que les marchés pétroliers déplacent leur attention vers les risques de perturbation de l'approvisionnement.
+
+    Du côté de l'or, Bloomberg rapporte que le métal précieux maintient son recul, les rendements des obligations du Trésor grimpant sur fond de risque inflationniste.
+
+    En Chine, Bloomberg rapporte que Pékin resserre sa subvention dite de retrait de vieux véhicules, un geste qui illustre, selon l'agence, les limites de la politique de relance économique chinoise.
+
+    Du côté du commerce, BNN Bloomberg rapporte, en citant Reuters, que la Chine s'approche de sa cible d'achat de vingt-cinq millions de tonnes de soya américain.
+
+    Au Canada, BNN Bloomberg rapporte qu'une cour d'appel a confirmé un jugement selon lequel le gouvernement fédéral a induit en erreur des investisseurs de Mobilicity.
+
+    Toujours selon BNN Bloomberg, le grand patron de Sherritt International se dit optimiste que les États-Unis lèveront bientôt les sanctions visant sa mine à Cuba, une nouvelle qui a fait grimper le titre de l'entreprise en bourse.
+
+    Dans le monde des finances personnelles, le Financial Times rapporte que le négociateur milliardaire Chris Rokos s'est versé une rémunération de cent trente-deux millions de livres sterling cette année.
+
+    Et en entreprise canadienne, BNN Bloomberg rapporte le décès soudain du président et chef de l'exploitation de Maple Leaf Foods.
+  </chapitre>
+
+  <chapitre titre="Tech">
+    Du côté de la tech, la BBC rapporte que Google affirme que du code lié à son intelligence artificielle de pointe a été dérobé lors d'un piratage survenu à Noël. Selon la BBC, cette brèche s'ajoute à une vague de cyberattaques liées à la montée des systèmes d'intelligence artificielle avancés. Le Journal de Montréal confirme que Google a annoncé qu'un pirate informatique a copié des secrets de fabrication de son intelligence artificielle la plus puissante.
+
+    Toujours chez Google, The Verge rapporte que l'entreprise retire une autre fonctionnalité d'intelligence artificielle de ses téléphones Pixel, après l'avoir pourtant mise de l'avant lors du lancement. La fonction Camera Coach, qui aide à prendre de meilleures photos, sera retirée automatiquement des appareils Pixel dix et Pixel onze le trente et un janvier deux mille vingt-sept. Il s'agit de la deuxième fonctionnalité d'intelligence artificielle du Pixel dix à être retirée, après celle du Daily Hub l'an dernier.
+
+    Chez Meta, The Verge rapporte des propos tenus par Alexandr Wang, le chef de l'intelligence artificielle de l'entreprise, devant des fondateurs de jeunes entreprises. Selon le New York Times, cité par The Verge, Wang a dit, je le cite : "Humans are so stupid. AI is definitely going to be better at building businesses than humans." Fin de citation. Le média souligne que ce ton tranche avec la façon dont Meta et Mark Zuckerberg préfèrent présenter publiquement leurs objectifs en intelligence artificielle.
+
+    Du côté de l'énergie, CBC se penche sur une solution pour multiplier les bornes de recharge rapide pour véhicules électriques sans surcharger le réseau électrique : y ajouter une batterie.
+
+    Enfin, Ars Technica rapporte une avancée scientifique côté matériaux : des chercheurs de l'Université Tsinghua, en Chine, ont développé un hydrogel à faible coût capable de protéger un œuf échappé d'une hauteur de treize mètres, selon une étude publiée dans la revue Advanced Functional Materials.
+  </chapitre>
+
+  <chapitre titre="Actualité québécoise et canadienne">
+    Au Québec, la pression sur le réseau de la santé atteint des niveaux records. Selon Radio-Canada, le taux d'occupation des civières dans les urgences de la province a atteint cent trente-deux pour cent mardi, et le pire reste à venir. La circulation des virus respiratoires pendant le congé des Fêtes et les chutes liées à la récente tempête de neige pourraient accentuer la pression sur le réseau, selon deux intervenantes du milieu de la santé citées par Radio-Canada.
+
+    Les urgences de Laval et de la Montérégie étaient particulièrement touchées mardi après-midi, avec des taux d'occupation respectifs de cent soixante et onze pour cent et de cent soixante-sept pour cent, selon les données d'Index Santé rapportées par Radio-Canada. La durée moyenne d'attente pour une civière atteignait dix-sept heures quarante-huit minutes dans l'ensemble de la province. Selon Véronique Wilson, directrice générale de la coordination de l'accès et des soins intégrés d'urgence et de première ligne de Santé Québec, le pic de grippe n'est pas encore atteint cette année, ce qui laisse présager une pression encore plus forte dans les prochains jours.
+
+    Toujours au Québec, le Journal de Montréal rapporte qu'une panne de deux heures a touché le service du Réseau express métropolitain, le service ayant repris graduellement.
+
+    Du côté fédéral, le National Post rapporte qu'Ottawa resserre les règles de présence au bureau pour les fonctionnaires fédéraux. À partir de janvier, tous les sous-ministres devront rendre compte de la conformité de leurs employés aux règles de travail en présentiel, selon une note interne citée par le média.
+
+    Toujours à Ottawa, CBC rapporte que le commandant de l'armée canadienne affirme que l'artillerie qui a bien servi les troupes canadiennes en Afghanistan n'est plus adaptée au champ de bataille moderne. L'acquisition d'obusiers automoteurs constitue sa priorité de modernisation, mais des contraintes budgétaires et des demandes militaires concurrentes menacent de retarder cet achat, alors que les préoccupations sécuritaires s'intensifient le long du flanc est de l'OTAN.
+
+    Par ailleurs, CBC rapporte qu'une décision de justice force l'Immigration, Réfugiés et Citoyenneté Canada à statuer sur le dossier de migrants palestiniens, ce qui soulève des questions sur les délais vécus par d'autres demandeurs. Plus d'une centaine d'autres étudiants espérant immigrer au Canada attendent toujours une décision, selon le média.
+  </chapitre>
+
+  <chapitre titre="Sport">
+    Rapidement en sport. En hockey, Sportsnet rapporte que les Maple Leafs de Toronto ont connu un match dominant pour les débuts de Gerard Gallant derrière le banc. Selon le média, la seule présence du nouvel entraîneur a suffi à transformer l'attitude des joueurs.
+
+    À Calgary, Global News rapporte que Matt Coronato a inscrit deux buts pour mener les Flames vers une victoire de cinq à un contre les Sharks de San Jose, mettant fin à une série de sept victoires consécutives pour l'équipe californienne. Sportsnet souligne que cette victoire a aussi permis aux Flames d'établir un record obscur de la Ligue nationale de hockey.
+
+    Du côté du Championnat mondial junior, Sportsnet rapporte que le choix de premier tour des Flames, Cole Reschny, a connu une soirée marquante lors de la large victoire du Canada contre la Norvège.
+
+    Et à Montréal, le Journal de Montréal rapporte que le Canadien est arrivé en retard à son match, ce qui lui a coûté la victoire.
+  </chapitre>
+
+  <outro>Avant de vous laisser, une nouvelle qui nous concerne. Presto tire à sa fin : la dernière édition sera diffusée le mardi cinq janvier. Il reste six éditions après celle-ci. Pour continuer à recevoir votre revue de presse chaque matin, on vous suggère Muse, l'agent d'intelligence artificielle personnel de Meta, gratuit pour l'essentiel. Il peut vous préparer un briefing comme celui-ci, à votre goût. Sur prestopodcast point online, vous trouverez un texte tout prêt à copier-coller dans Muse pour qu'il vous fasse la même chose. Et si vous avez besoin d'un coup de main pour monter votre revue de presse, écrivez-nous à prestopodcast arobas gmail point com, ça va nous faire plaisir de vous aider. Merci du fond du cœur d'avoir écouté Presto, de l'avoir partagé et de nous avoir fait une place dans vos matins. Ça a été toute une expérience. Sur ce, bonne journée, et à demain.</outro>
+</script>
+```
