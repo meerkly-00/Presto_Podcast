@@ -1,54 +1,50 @@
 {
-  "generated_at": "2026-12-29T20:38:20.148253+00:00",
+  "generated_at": "2026-12-30T02:27:37.076740+00:00",
   "window_hours": 8,
   "faits": [
     {
       "sujet": "Frappes américaines sur Cuba",
-      "fait": "Le président Trump a ordonné des frappes aériennes sur Cuba. Selon le BBC, le secrétaire général de l'ONU António Guterres a accusé les États-Unis de violation du droit international. D'après Al Jazeera, la Chine et la Russie ont averti que les États-Unis déstabilisaient l'ordre international."
+      "fait": "Dans la nuit du 29 décembre, les forces armées américaines ont mené des frappes contre une installation militaire au port de La Havane. Le président Trump a justifié l'opération en affirmant que Cuba détenait des drones menaçant la sécurité nationale. Selon Radio-Canada et BBC World."
     },
     {
-      "sujet": "Réaction internationale frappes Cuba",
-      "fait": "Selon Reuters, la France et le Royaume-Uni ont pris une position rare en se démarquant des États-Unis à l'ONU concernant les frappes sur Cuba. D'après Radio-Canada, l'ambassadeur américain Mike Waltz a défendu les frappes devant le Conseil de sécurité."
+      "sujet": "Réunion d'urgence du Conseil de sécurité",
+      "fait": "Le Conseil de sécurité de l'ONU s'est réuni en urgence le 29 décembre à la demande de la Chine et de la Russie pour examiner les frappes américaines contre Cuba. Le secrétaire général António Guterres a accusé les États-Unis de violation du droit international. Selon BBC World."
     },
     {
-      "sujet": "Justifications Trump frappes Cuba",
-      "fait": "Selon Le Devoir, les images publiées par les États-Unis montrent des drones cubains peu puissants, non un arsenal sophistiqué tel que Trump l'a prétendu. D'après Global News, les dirigeants mondiaux sont sceptiques face aux justifications offertes par Trump pour les frappes aériennes."
+      "sujet": "Positions diplomatiques sur Cuba",
+      "fait": "La Russie a accusé Washington d'imposer des « diktats néocoloniaux » et la Chine a appelé les États-Unis à « cesser immédiatement » leurs opérations militaires. Le Conseil de sécurité a clôturé la réunion sans prendre aucune mesure. Selon Radio-Canada."
     },
     {
-      "sujet": "Politiques canadiennes frappes Cuba",
-      "fait": "Selon le CBC, un ancien conseiller en politique étrangère de Justin Trudeau recommande que le gouvernement du premier ministre Mark Carney révise sa coopération militaire avec le Commandement sud américain suite aux frappes sur Cuba."
+      "sujet": "Réaction canadienne aux frappes",
+      "fait": "Mark Carney, premier ministre du Canada, ne s'est pas rallié aux autres pays qui ont condamné les frappes comme violation du droit international. Des experts pressent Ottawa de réexaminer sa coopération militaire avec le Commandement Sud américain. Selon Le Devoir et La Presse."
     },
     {
-      "sujet": "Montée des prix passeport argentain",
-      "fait": "Selon Al Jazeera, l'Argentine a augmenté le prix de son programme de passeport doré de 350 000 $ à 500 000 $ et a ajouté de nouvelles exigences de résidence pour les investisseurs."
+      "sujet": "Tempête hivernale au Québec",
+      "fait": "Au plus fort des pannes mardi, environ 120 000 foyers ont été privés de courant au Québec. Les provinces maritimes ont également été frappées par des vents violents et des pluies abondantes. Selon Radio-Canada et La Presse."
     },
     {
-      "sujet": "Tempête de neige Québec",
-      "fait": "D'après Radio-Canada, plus de 100 000 foyers sont privés d'électricité au Québec mardi matin suite à une tempête de neige."
+      "sujet": "Urgences du Québec surcharges",
+      "fait": "Le taux d'occupation des civières dans les urgences du Québec a atteint 132 % mardi. À Laval et en Montérégie, les taux étaient respectivement de 171 % et 167 %. La durée d'attente moyenne pour une civière était de 17 heures 48 minutes. Selon Radio-Canada."
     },
     {
-      "sujet": "Paris suspects Polymarket Cuba",
-      "fait": "Selon Le Devoir, au moins 61 nouveaux comptes ont parié sur une intervention militaire sur Polymarket dans les jours précédant l'annonce des frappes américaines, selon BETINT."
+      "sujet": "Cyberattaque contre Google",
+      "fait": "Google a annoncé que du code IA de pointe a été volé lors d'une cyberattaque survenue à Noël. Cette brèche s'ajoute à une vague d'attaques liées à l'émergence de nouveaux systèmes d'IA avancés. Selon BBC World."
     },
     {
-      "sujet": "Menace aéroport Halifax",
-      "fait": "Selon Global News, la GRC en Nouvelle-Écosse enquête sur une menace impliquant l'aéroport international Stanfield de Halifax."
+      "sujet": "Déclarations de dirigeant IA de Meta",
+      "fait": "Alexandr Wang, chef de l'IA de Meta, a déclaré lors d'un événement privé que l'IA « dépasserait évidemment » les capacités humaines et que les humains étaient « stupides ». Selon The Verge, citant The New York Times."
     },
     {
-      "sujet": "Décès Adam Grogan Maple Leaf",
-      "fait": "Selon le CBC, Adam Grogan, président et chef de l'exploitation de Maple Leaf Foods, est décédé de manière inattendue."
+      "sujet": "Risques aux routes maritimes énergétiques",
+      "fait": "Les frappes américaines sur Cuba mettent en question la sécurité des routes maritimes majeures pour les expéditions de gaz naturel liquéfié. 94 % du LNG américain passe par les détroits près de Cuba. Selon The Verge."
     },
     {
-      "sujet": "Fin adoptions étrangères Corée du Sud",
-      "fait": "Selon le CBC World, la Corée du Sud s'apprête à terminer 2026 sans aucune adoption d'enfants à l'étranger, une première en sept décennies, selon les fonctionnaires gouvernementaux."
+      "sujet": "Arrêt d'un homme d'affaires lié au Venezuela",
+      "fait": "Le département américain de la Justice a arrêté Walid Badih El Hage, accusé de corruption pour l'acquisition de contrats pendant l'ère Maduro au Venezuela. Selon Al Jazeera."
     },
     {
-      "sujet": "Échange prisonniers Ukraine-Russie",
-      "fait": "Selon Radio-Canada, un échange de 1400 prisonniers est prévu entre la Russie et l'Ukraine au cours des deux prochains jours."
-    },
-    {
-      "sujet": "Suspension cliniques MSF Soudan du Sud",
-      "fait": "Selon Al Jazeera, MSF suspend ses opérations dans deux cliniques au Soudan du Sud après que le personnel ait subi des menaces armées et du harcèlement."
+      "sujet": "Mesures de télétravail fédéral canadien",
+      "fait": "À partir de janvier 2027, les sous-ministres des ministères fédéraux devront rapporter la conformité des employés aux règles de présence au bureau. Selon National Post."
     }
   ]
 }
