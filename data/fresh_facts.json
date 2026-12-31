@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-30T21:05:42.848888+00:00",
+  "generated_at": "2026-12-31T02:10:38.772598+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Jeux d'argent en ligne en Alberta",
-      "fait": "Le ministre responsable des jeux de l'Alberta déclare que le lancement des jeux de hasard en ligne réglementés a révélé que plus d'Albertains que prévu faisaient des paris non réglementés. Selon Global News."
+      "sujet": "Cryptographie NSA vulnérabilités",
+      "fait": "La NSA a identifié des algorithmes cryptographiques vulnérables après plusieurs semaines de spéculation. Selon Reuters."
     },
     {
-      "sujet": "Interdiction des réseaux sociaux en Grèce",
-      "fait": "La Grèce appliquera une interdiction des réseaux sociaux pour les moins de 15 ans à partir du 1er janvier 2027. D'après Al Jazeera, d'autres pays comme l'Australie, le Royaume-Uni, l'Italie, la France et la Norvège ont déjà adopté ou annoncé des mesures similaires."
+      "sujet": "Minutes de la Réserve fédérale",
+      "fait": "Les minutes de décembre de la Fed montrent une forte tendance vers des augmentations de taux d'intérêt supplémentaires et des préoccupations accrues concernant l'inflation. Selon Reuters Business."
     },
     {
-      "sujet": "Politiques scientifiques sous Trump",
-      "fait": "L'administration Trump propose des réductions drastiques du financement de la recherche scientifique et déclare la guerre aux universités, tout en promettant une 'révolution scientifique' et un 'âge d'or de la science'. Selon Ars Technica."
+      "sujet": "Marchés boursiers asiatiques",
+      "fait": "Les actions asiatiques devraient baisser suite aux minutes hawkish de la Fed. Selon Bloomberg."
     },
     {
-      "sujet": "Pourparlers de paix Ukraine-Russie",
-      "fait": "Le Kremlin déclare que de nouveaux pourparlers de paix sont possibles en janvier 2027. Selon Al Jazeera, le président Poutine a appelé le président Trump pour demander un règlement 'global' et non seulement une pause."
+      "sujet": "Actions chinoises fin d'année",
+      "fait": "Les actions chinoises terminent une année difficile alors que l'essor de l'IA s'estompe et les dépenses ralentissent. Selon Bloomberg."
     },
     {
-      "sujet": "Rappels de produits alimentaires Canada",
-      "fait": "Santé Canada a rappelé le mélange à chocolat chaud Terra Marshmallow Bliss, le plat Vegan Tikka Masala de Farm Boy et les barres Dairy Milk Oreo format de friandise depuis la veille de Noël. Selon Global News."
+      "sujet": "Stocks mondiaux et incertitude IA",
+      "fait": "Les marchés boursiers mondiaux baissent alors que l'incertitude sur l'IA s'accroît. Selon Reuters."
     },
     {
-      "sujet": "Suspension d'un joueur Lightning",
-      "fait": "Le Lightning suspend Nikita Kucherov après une interaction apparemment houleuse avec l'entraîneur-chef Jon Cooper lors d'une défaite en fusillade contre Nashville mardi. Selon Sportsnet."
+      "sujet": "Archives en ligne EPA",
+      "fait": "L'EPA a décidé de maintenir vivante son archive Web consultable au lieu de fermer le dépôt de dizaines de milliers de documents historiques prévu pour le 31 décembre. Selon The Verge."
     },
     {
-      "sujet": "Vols à l'aide d'applications de rencontre",
-      "fait": "Deux personnes ont été accusées dans une série de vols à Calgary où des victimes attirées via une application de rencontre auraient été menacées d'armes, droguées et forcées de remettre de l'argent. Selon Global News."
+      "sujet": "Trêve Ukraine-Russie Nouvel An",
+      "fait": "Une trêve de 48 heures entre l'Ukraine et la Russie a commencé, avec un échange de 350 prisonniers de chaque côté et doit rester en vigueur jusqu'au soir du 1er janvier. Selon Radio-Canada et BBC World."
     },
     {
-      "sujet": "Attaques de drones en Colombie",
-      "fait": "Le président colombien Abelardo de la Espriella blâme Cuba pour son soutien aux groupes rebelles derrière une série d'attaques aux drones qui ont tué trois soldats. Selon Al Jazeera."
+      "sujet": "Appels police Edmonton Noël",
+      "fait": "La police d'Edmonton a répondu à plus de 1 900 appels au service pendant le week-end de Noël, les signalements de violences familiales et domestiques représentant 15 % de ces appels. Selon Global News."
     },
     {
-      "sujet": "Frappes israéliennes au Liban",
-      "fait": "Israël a frappé Tripoli, marquant la première attaque dans le nord du Liban depuis juin. L'armée israélienne dit avoir visé une livraison d'armes pour le Hezbollah, mais l'armée libanaise affirme qu'aucune arme n'a été trouvée. Selon Al Jazeera."
+      "sujet": "Détention leader opposition Cuba",
+      "fait": "L'ONU appelle à une action urgente concernant la détention d'un leader de l'opposition cubaine, les groupes de défense des droits rapportant une augmentation des arrestations de dissidents et de la surveillance sous le gouvernement cubain. Selon Al Jazeera."
     },
     {
-      "sujet": "Interdiction des paris sur la mort",
-      "fait": "Le président Trump a signé une loi élargissant l'interdiction des contrats qu'offrent les marchés de prédiction agréés comme Kalshi et Polymarket, incluant les paris sur la mort d'individus. Selon The Verge."
+      "sujet": "Chrétiens tués Mozambique",
+      "fait": "Un évêque rapporte que plus de 30 chrétiens ont été décapités au Mozambique, les attaques récentes attirant la condamnation de pays du monde entier. Selon BBC World."
     },
     {
-      "sujet": "Minutes de réunion de la Réserve fédérale",
-      "fait": "Les minutes de décembre de la Réserve fédérale américaine montrent une forte tendance vers des augmentations de taux d'intérêt plus importantes et une préoccupation accrue concernant l'inflation. Selon Reuters Business."
+      "sujet": "Rapport abus Zorro Ranch",
+      "fait": "Un rapport du Nouveau-Mexique blâme les 'défaillances sociétales' pour ne pas avoir enquêté sur les abus au ranch Zorro du défunt Jeffrey Epstein. Selon Associated Press et CBC World."
     },
     {
-      "sujet": "Tentatives de piratage chez Anthropic",
-      "fait": "Anthropic a enregistré des tentatives de piratage infructueuses à peu près au moment de la faille de sécurité chez Google AI, selon une source citée par Reuters."
+      "sujet": "Fémicide présumé Estrie",
+      "fait": "Maxime Tremblay, 42 ans, remis en liberté en novembre malgré 10 accusations incluant séquestration et étranglement, est soupçonné d'avoir tué son ex-partenaire Raphael Desrochers, 30 ans. Selon CBC et Global News."
     }
   ]
 }
