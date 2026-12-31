@@ -1,54 +1,50 @@
 {
-  "generated_at": "2026-12-31T02:10:38.772598+00:00",
+  "generated_at": "2026-12-31T20:25:13.432215+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Cryptographie NSA vulnérabilités",
-      "fait": "La NSA a identifié des algorithmes cryptographiques vulnérables après plusieurs semaines de spéculation. Selon Reuters."
+      "sujet": "Rappels de produits médicaux cybersécurité",
+      "fait": "Santé Canada a rappelé deux produits médicaux pour risque de cybersécurité : un logiciel de gestion des doses de médicaments et des appareils de radiographie mobile. Selon Global News."
     },
     {
-      "sujet": "Minutes de la Réserve fédérale",
-      "fait": "Les minutes de décembre de la Fed montrent une forte tendance vers des augmentations de taux d'intérêt supplémentaires et des préoccupations accrues concernant l'inflation. Selon Reuters Business."
+      "sujet": "Missiles cubains allégués par Trump",
+      "fait": "Des sources du renseignement américain citées par Reuters n'ont trouvé aucune preuve que Cuba développe les missiles cités par Trump. Le président cubain Miguel Díaz-Canel a qualifié ces affirmations de « ridicules » et « complètement diffamatoires et fausses »."
     },
     {
-      "sujet": "Marchés boursiers asiatiques",
-      "fait": "Les actions asiatiques devraient baisser suite aux minutes hawkish de la Fed. Selon Bloomberg."
+      "sujet": "Échanges de prisonniers Russie-Ukraine",
+      "fait": "La Russie et l'Ukraine ont procédé à des échanges de centaines de prisonniers lors d'une trêve de 48 heures pour le Nouvel An. Un adolescent a été tué par un drone russe à Kharkiv le premier jour de la trêve, selon le BBC."
     },
     {
-      "sujet": "Actions chinoises fin d'année",
-      "fait": "Les actions chinoises terminent une année difficile alors que l'essor de l'IA s'estompe et les dépenses ralentissent. Selon Bloomberg."
+      "sujet": "Violations des droits palestiniens en 2026",
+      "fait": "Le Bureau des droits de l'homme des Nations unies déclare que rien n'a changé concernant les violations israéliennes des droits palestiniens en 2026, avec des meurtres, des déplacements et l'annexion de terres persistant jusqu'à décembre. Selon Al Jazeera."
     },
     {
-      "sujet": "Stocks mondiaux et incertitude IA",
-      "fait": "Les marchés boursiers mondiaux baissent alors que l'incertitude sur l'IA s'accroît. Selon Reuters."
+      "sujet": "Interdiction véhicules chinois États-Unis",
+      "fait": "Le président Trump a signé le Connected Vehicle Security Act interdisant l'importation, la fabrication et la vente de véhicules chinois aux États-Unis pendant au moins 15 ans, ainsi que certains logiciels et matériels automobiles liés à la Chine, la Russie, l'Iran ou la Corée du Nord. Selon Le Devoir."
     },
     {
-      "sujet": "Archives en ligne EPA",
-      "fait": "L'EPA a décidé de maintenir vivante son archive Web consultable au lieu de fermer le dépôt de dizaines de milliers de documents historiques prévu pour le 31 décembre. Selon The Verge."
+      "sujet": "Rappels Parcs Canada emplois supplémentaires",
+      "fait": "Parcs Canada va informer 800 membres du personnel que leur emploi est assuré, après avoir annoncé à environ 3000 employés qu'ils devraient changer de fonctions ou voir leur poste supprimé. Selon La Presse."
     },
     {
-      "sujet": "Trêve Ukraine-Russie Nouvel An",
-      "fait": "Une trêve de 48 heures entre l'Ukraine et la Russie a commencé, avec un échange de 350 prisonniers de chaque côté et doit rester en vigueur jusqu'au soir du 1er janvier. Selon Radio-Canada et BBC World."
+      "sujet": "Avalanche Cachemire bilan",
+      "fait": "Au moins 31 personnes sont mortes et des dizaines sont portées disparues après qu'une avalanche massive ait enseveli un village de la vallée du Cachemire. Les opérations de recherche et sauvetage se poursuivent. Selon BBC World."
     },
     {
-      "sujet": "Appels police Edmonton Noël",
-      "fait": "La police d'Edmonton a répondu à plus de 1 900 appels au service pendant le week-end de Noël, les signalements de violences familiales et domestiques représentant 15 % de ces appels. Selon Global News."
+      "sujet": "Réductions d'effectifs gouvernement fédéral",
+      "fait": "Le gouvernement fédéral exige des hauts fonctionnaires qu'ils remettent des rapports sur le respect par leurs collaborateurs des règles de télétravail et du retour au bureau. Selon La Presse."
     },
     {
-      "sujet": "Détention leader opposition Cuba",
-      "fait": "L'ONU appelle à une action urgente concernant la détention d'un leader de l'opposition cubaine, les groupes de défense des droits rapportant une augmentation des arrestations de dissidents et de la surveillance sous le gouvernement cubain. Selon Al Jazeera."
+      "sujet": "Priorisation sécurité Anthropic 2027",
+      "fait": "Le PDG d'Anthropic Dario Amodei a déclaré que la sécurité sera la priorité absolue de l'entreprise en 2027, même si cela ralentit la création de nouveaux modèles. Selon CBC."
     },
     {
-      "sujet": "Chrétiens tués Mozambique",
-      "fait": "Un évêque rapporte que plus de 30 chrétiens ont été décapités au Mozambique, les attaques récentes attirant la condamnation de pays du monde entier. Selon BBC World."
+      "sujet": "Menaces tarifaires Trump Canada",
+      "fait": "Donald Trump a menacé de doubler les droits de douane sur le secteur automobile et l'acier canadien. Selon Radio-Canada."
     },
     {
-      "sujet": "Rapport abus Zorro Ranch",
-      "fait": "Un rapport du Nouveau-Mexique blâme les 'défaillances sociétales' pour ne pas avoir enquêté sur les abus au ranch Zorro du défunt Jeffrey Epstein. Selon Associated Press et CBC World."
-    },
-    {
-      "sujet": "Fémicide présumé Estrie",
-      "fait": "Maxime Tremblay, 42 ans, remis en liberté en novembre malgré 10 accusations incluant séquestration et étranglement, est soupçonné d'avoir tué son ex-partenaire Raphael Desrochers, 30 ans. Selon CBC et Global News."
+      "sujet": "Orages Californie report Rose Parade",
+      "fait": "Les organisateurs de la Rose Parade ont reporté le défilé annuel prévu le 1er janvier à Pasadena en raison de pluies torrentielles et risques d'inondations éclair. Le Service météorologique national prévoit des précipitations extrêmes. Selon The Verge."
     }
   ]
 }
