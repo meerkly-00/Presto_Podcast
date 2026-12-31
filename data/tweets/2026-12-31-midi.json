@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-31",
+  "kind": "poll",
+  "text": "Ce matin → Au moins 28 morts et 60+ disparus dans une avalanche au Cachemire.\n\nDéveloppement : Les opérations de recherche et sauvetage se poursuivent dans la vallée de Gurez.\n\nFace aux catastrophes naturelles de grande ampleur, les priorités doivent-elles être?",
+  "poll": {
+    "options": [
+      "Sauvetage et aide",
+      "Prévention et",
+      "Investigation et",
+      "Plusieurs à la fois"
+    ],
+    "duration_minutes": 1440
+  }
+}
