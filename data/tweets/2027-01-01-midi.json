@@ -1,0 +1,14 @@
+{
+  "date": "2027-01-01",
+  "kind": "poll",
+  "text": "Ce matin → L'UNIFIL quitte le Liban après son mandat.\n\nDéveloppement : Les casques bleus de l'ONU commencent leur retrait. Depuis 1978, ces forces servaient de tampon entre Israël et le Liban.\n\nLe retrait de l'UNIFIL du Liban devrait-il être...",
+  "poll": {
+    "options": [
+      "Immédiat",
+      "Progressif et coordonné",
+      "Reporté jusqu'à",
+      "Remplacé par autre force"
+    ],
+    "duration_minutes": 1440
+  }
+}
