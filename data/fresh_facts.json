@@ -1,54 +1,50 @@
 {
-  "generated_at": "2027-01-01T02:28:19.239056+00:00",
+  "generated_at": "2027-01-01T20:40:59.828170+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Tarifs douaniers américains automobiles canadiennes",
-      "fait": "Donald Trump relève les tarifs sur les automobiles canadiennes de 25 % à 35 %, à appliquer dans une semaine suivant la publication d'un avis au registre fédéral par le secrétaire au Commerce. Selon la BBC et Radio-Canada, ces tarifs pourraient perturber le secteur automobile nord-américain, le deuxième au monde après la Chine."
+      "sujet": "Retrait des casques bleus au Liban",
+      "fait": "Les casques bleus de l'UNIFIL commencent leur retrait du Liban après l'expiration de leur mandat. Selon Al Jazeera, ces forces servent de tampon entre Israël et le Liban depuis 1978."
     },
     {
-      "sujet": "Tarif américain cuivre importations",
-      "fait": "Trump annonce un tarif de 15 % sur les importations de cuivre aux États-Unis, entrant en vigueur vendredi et doublant à 30 % en janvier 2028. Selon Al Jazeera, la Maison-Blanche a déclaré cette mesure."
+      "sujet": "Frappes israéliennes à Gaza",
+      "fait": "Des frappes aériennes israéliennes ont tué au moins 18 Palestiniens à Gaza le jour de l'an. Selon BBC World et Radio-Canada, ces attaques se poursuivent quotidiennement depuis la prise de fonction du Premier ministre israélien Gadi Eisenkot."
     },
     {
-      "sujet": "Loi anticommuniste Cuba États-Unis",
-      "fait": "Trump déclenche la loi anticommuniste de 1954 de l'ère de la Guerre froide visant les liens avec Cuba. Selon Al Jazeera, un mémorandum présidentiel confie au procureur général américain le soin de déterminer comment appliquer cette loi."
+      "sujet": "Interdiction britannique de vente de tabac",
+      "fait": "Le Royaume-Uni a mis en place une interdiction permanente de vente de tabac aux personnes nées à partir du 1er janvier 2009. Selon CBC, cette mesure est entrée en vigueur le 1er janvier 2027."
     },
     {
-      "sujet": "Avalanche Cachemire morts",
-      "fait": "Au moins 60 personnes décèdent après qu'une avalanche ensevelisse un village du Cachemire. Selon la BBC, les opérations de récupération des corps s'avèrent difficiles en raison des conditions météorologiques extrêmes."
+      "sujet": "Augmentation des tarifs douaniers américains",
+      "fait": "Le président américain Donald Trump a signé un décret augmentant les tarifs sur les véhicules automobiles canadiens de 25 % à 35 %. Selon Global News et Radio-Canada, cette hausse affecte les importations canadiennes."
     },
     {
-      "sujet": "Nigeria rappelle ambassadeur Cuba",
-      "fait": "Le Nigeria rappelle son ambassadeur à l'ONU suite à des commentaires attribués à Jimoh Ibrahim condamnant les attaques américaines contre Cuba. Selon Al Jazeera, Abuja prend ses distances avec ces déclarations."
+      "sujet": "Augmentation des prix des Pixel 11",
+      "fait": "Google a augmenté les prix de sa gamme Pixel 11, le modèle 512GB passant de 1 019 $ à 1 099 $, et le Pixel 11 Pro 1TB passant de 1 449 $ à 1 799 $. Selon The Verge, cette hausse de 350 $ fait partie d'une vague d'augmentations dans l'industrie technologique."
     },
     {
-      "sujet": "SCRS données piratées enquêtes",
-      "fait": "Le Service canadien du renseignement de sécurité rejette la recommandation d'un organisme de surveillance lui demandant de cesser d'accéder à des informations piratées, divulguées ou volées sans mandat, sauf justification chartiste. Selon La Presse, le SCRS défend son droit d'utiliser ces données pour ses enquêtes."
+      "sujet": "Données envoyées à tiers par Anthropic",
+      "fait": "Anthropic a reconnu avoir envoyé par inadvertance les titres de chats et les données de localisation de Claude à la plateforme tierce Sift pendant plus de deux ans. Selon The Verge, Anthropic a déclaré que Sift n'avait pas besoin de ces données."
     },
     {
-      "sujet": "Prix pétrole hausse 2026",
-      "fait": "Les prix du pétrole ont augmenté de plus de 40 % au cours de l'année 2026. Selon Radio-Canada, la mobilisation des stocks stratégiques de pétrole a notamment permis au marché mondial de tenir."
+      "sujet": "Avalanche au Cachemire himalayen",
+      "fait": "Une avalanche au Cachemire n'a pas été détectée pendant 4 jours, forçant les habitants à chercher seuls les survivants pendant que les réseaux mobiles étaient hors service. Selon BBC World, les routes étaient également bloquées."
     },
     {
-      "sujet": "Bourses américaines fin 2026",
-      "fait": "Les bourses américaines clôturent 2026 en baisse pour le quatrième jour consécutif, postant une performance inférieure à celle des années précédentes. Selon Reuters et le Financial Times, 2026 marque la pire année pour les marchés boursiers depuis 2022."
+      "sujet": "Accusations contre Cuba concernant des drones",
+      "fait": "Cuba reconnaît avoir fabriqué des drones qu'elle qualifie de défensifs. Selon BBC World, le chef du complexe militaire cubain déclare que l'installation abrite jusqu'à 30 drones aériens et 50 drones navals, aucun destiné à un usage offensif."
     },
     {
-      "sujet": "Royaume-Uni loi génération sans tabac",
-      "fait": "Une loi pionnière interdisant le tabac pour une génération entre en vigueur au Royaume-Uni. Selon le Journal de Montréal, cette mesure prend effet à la nouvelle année."
+      "sujet": "Suspension de la Rose Bowl",
+      "fait": "La Rose Bowl a été reportée pour la première fois de son histoire en raison des tempêtes en Californie du Sud. Selon Sportsnet, le match a été déplacé du vendredi au samedi."
     },
     {
-      "sujet": "Trump ban automobiles chinoises États-Unis",
-      "fait": "Trump signe un projet de loi interdisant les automobiles chinoises aux États-Unis pour au moins 15 ans. Selon Associated Press, cette mesure constitue une victoire pour les constructeurs automobiles américains."
+      "sujet": "Accord commercial Canada-États-Unis",
+      "fait": "Ottawa signale l'urgence de parvenir à un accord commercial avec les États-Unis. Selon Radio-Canada et Le Devoir, les dirigeants démocrates ont mentionné que terminer la guerre commerciale avec le Canada serait une priorité absolue."
     },
     {
-      "sujet": "Assurance médicaments Québec révision",
-      "fait": "Des experts jugent nécessaire de réviser la Politique du médicament du Québec, trois décennies après que la province soit devenue la première au Canada à se doter d'une couverture universelle pour les médicaments d'ordonnance. Selon La Presse, le vieillissement de la population et l'augmentation des prix du médicament justifient cette révision."
-    },
-    {
-      "sujet": "Pétrole baril hausse Iran menace",
-      "fait": "Le baril de pétrole augmente de 7 % sur prospect d'une reprise des frappes aériennes contre l'Iran par les États-Unis. Selon Reuters, Trump envisage de reprendre les opérations militaires contre l'Iran."
+      "sujet": "Plongée du Nouvel An aux Pays-Bas",
+      "fait": "Plus de 10 000 personnes ont plongé dans la mer du Nord aux Pays-Bas pour accueillir la nouvelle année. Selon Al Jazeera, cette tradition annuelle s'est déroulée le 1er janvier 2027."
     }
   ]
 }
