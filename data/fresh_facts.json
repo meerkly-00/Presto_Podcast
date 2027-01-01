@@ -1,50 +1,54 @@
 {
-  "generated_at": "2026-12-31T20:25:13.432215+00:00",
+  "generated_at": "2027-01-01T02:28:19.239056+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Rappels de produits médicaux cybersécurité",
-      "fait": "Santé Canada a rappelé deux produits médicaux pour risque de cybersécurité : un logiciel de gestion des doses de médicaments et des appareils de radiographie mobile. Selon Global News."
+      "sujet": "Tarifs douaniers américains automobiles canadiennes",
+      "fait": "Donald Trump relève les tarifs sur les automobiles canadiennes de 25 % à 35 %, à appliquer dans une semaine suivant la publication d'un avis au registre fédéral par le secrétaire au Commerce. Selon la BBC et Radio-Canada, ces tarifs pourraient perturber le secteur automobile nord-américain, le deuxième au monde après la Chine."
     },
     {
-      "sujet": "Missiles cubains allégués par Trump",
-      "fait": "Des sources du renseignement américain citées par Reuters n'ont trouvé aucune preuve que Cuba développe les missiles cités par Trump. Le président cubain Miguel Díaz-Canel a qualifié ces affirmations de « ridicules » et « complètement diffamatoires et fausses »."
+      "sujet": "Tarif américain cuivre importations",
+      "fait": "Trump annonce un tarif de 15 % sur les importations de cuivre aux États-Unis, entrant en vigueur vendredi et doublant à 30 % en janvier 2028. Selon Al Jazeera, la Maison-Blanche a déclaré cette mesure."
     },
     {
-      "sujet": "Échanges de prisonniers Russie-Ukraine",
-      "fait": "La Russie et l'Ukraine ont procédé à des échanges de centaines de prisonniers lors d'une trêve de 48 heures pour le Nouvel An. Un adolescent a été tué par un drone russe à Kharkiv le premier jour de la trêve, selon le BBC."
+      "sujet": "Loi anticommuniste Cuba États-Unis",
+      "fait": "Trump déclenche la loi anticommuniste de 1954 de l'ère de la Guerre froide visant les liens avec Cuba. Selon Al Jazeera, un mémorandum présidentiel confie au procureur général américain le soin de déterminer comment appliquer cette loi."
     },
     {
-      "sujet": "Violations des droits palestiniens en 2026",
-      "fait": "Le Bureau des droits de l'homme des Nations unies déclare que rien n'a changé concernant les violations israéliennes des droits palestiniens en 2026, avec des meurtres, des déplacements et l'annexion de terres persistant jusqu'à décembre. Selon Al Jazeera."
+      "sujet": "Avalanche Cachemire morts",
+      "fait": "Au moins 60 personnes décèdent après qu'une avalanche ensevelisse un village du Cachemire. Selon la BBC, les opérations de récupération des corps s'avèrent difficiles en raison des conditions météorologiques extrêmes."
     },
     {
-      "sujet": "Interdiction véhicules chinois États-Unis",
-      "fait": "Le président Trump a signé le Connected Vehicle Security Act interdisant l'importation, la fabrication et la vente de véhicules chinois aux États-Unis pendant au moins 15 ans, ainsi que certains logiciels et matériels automobiles liés à la Chine, la Russie, l'Iran ou la Corée du Nord. Selon Le Devoir."
+      "sujet": "Nigeria rappelle ambassadeur Cuba",
+      "fait": "Le Nigeria rappelle son ambassadeur à l'ONU suite à des commentaires attribués à Jimoh Ibrahim condamnant les attaques américaines contre Cuba. Selon Al Jazeera, Abuja prend ses distances avec ces déclarations."
     },
     {
-      "sujet": "Rappels Parcs Canada emplois supplémentaires",
-      "fait": "Parcs Canada va informer 800 membres du personnel que leur emploi est assuré, après avoir annoncé à environ 3000 employés qu'ils devraient changer de fonctions ou voir leur poste supprimé. Selon La Presse."
+      "sujet": "SCRS données piratées enquêtes",
+      "fait": "Le Service canadien du renseignement de sécurité rejette la recommandation d'un organisme de surveillance lui demandant de cesser d'accéder à des informations piratées, divulguées ou volées sans mandat, sauf justification chartiste. Selon La Presse, le SCRS défend son droit d'utiliser ces données pour ses enquêtes."
     },
     {
-      "sujet": "Avalanche Cachemire bilan",
-      "fait": "Au moins 31 personnes sont mortes et des dizaines sont portées disparues après qu'une avalanche massive ait enseveli un village de la vallée du Cachemire. Les opérations de recherche et sauvetage se poursuivent. Selon BBC World."
+      "sujet": "Prix pétrole hausse 2026",
+      "fait": "Les prix du pétrole ont augmenté de plus de 40 % au cours de l'année 2026. Selon Radio-Canada, la mobilisation des stocks stratégiques de pétrole a notamment permis au marché mondial de tenir."
     },
     {
-      "sujet": "Réductions d'effectifs gouvernement fédéral",
-      "fait": "Le gouvernement fédéral exige des hauts fonctionnaires qu'ils remettent des rapports sur le respect par leurs collaborateurs des règles de télétravail et du retour au bureau. Selon La Presse."
+      "sujet": "Bourses américaines fin 2026",
+      "fait": "Les bourses américaines clôturent 2026 en baisse pour le quatrième jour consécutif, postant une performance inférieure à celle des années précédentes. Selon Reuters et le Financial Times, 2026 marque la pire année pour les marchés boursiers depuis 2022."
     },
     {
-      "sujet": "Priorisation sécurité Anthropic 2027",
-      "fait": "Le PDG d'Anthropic Dario Amodei a déclaré que la sécurité sera la priorité absolue de l'entreprise en 2027, même si cela ralentit la création de nouveaux modèles. Selon CBC."
+      "sujet": "Royaume-Uni loi génération sans tabac",
+      "fait": "Une loi pionnière interdisant le tabac pour une génération entre en vigueur au Royaume-Uni. Selon le Journal de Montréal, cette mesure prend effet à la nouvelle année."
     },
     {
-      "sujet": "Menaces tarifaires Trump Canada",
-      "fait": "Donald Trump a menacé de doubler les droits de douane sur le secteur automobile et l'acier canadien. Selon Radio-Canada."
+      "sujet": "Trump ban automobiles chinoises États-Unis",
+      "fait": "Trump signe un projet de loi interdisant les automobiles chinoises aux États-Unis pour au moins 15 ans. Selon Associated Press, cette mesure constitue une victoire pour les constructeurs automobiles américains."
     },
     {
-      "sujet": "Orages Californie report Rose Parade",
-      "fait": "Les organisateurs de la Rose Parade ont reporté le défilé annuel prévu le 1er janvier à Pasadena en raison de pluies torrentielles et risques d'inondations éclair. Le Service météorologique national prévoit des précipitations extrêmes. Selon The Verge."
+      "sujet": "Assurance médicaments Québec révision",
+      "fait": "Des experts jugent nécessaire de réviser la Politique du médicament du Québec, trois décennies après que la province soit devenue la première au Canada à se doter d'une couverture universelle pour les médicaments d'ordonnance. Selon La Presse, le vieillissement de la population et l'augmentation des prix du médicament justifient cette révision."
+    },
+    {
+      "sujet": "Pétrole baril hausse Iran menace",
+      "fait": "Le baril de pétrole augmente de 7 % sur prospect d'une reprise des frappes aériennes contre l'Iran par les États-Unis. Selon Reuters, Trump envisage de reprendre les opérations militaires contre l'Iran."
     }
   ]
 }
