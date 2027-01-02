@@ -1,50 +1,50 @@
 {
-  "generated_at": "2027-01-01T20:40:59.828170+00:00",
+  "generated_at": "2027-01-02T02:26:25.559422+00:00",
   "window_hours": 8,
   "faits": [
     {
-      "sujet": "Retrait des casques bleus au Liban",
-      "fait": "Les casques bleus de l'UNIFIL commencent leur retrait du Liban après l'expiration de leur mandat. Selon Al Jazeera, ces forces servent de tampon entre Israël et le Liban depuis 1978."
+      "sujet": "Frappes américano-israéliennes en Iran",
+      "fait": "Des explosions ont été entendues tôt samedi matin à Téhéran et dans plusieurs autres villes iraniennes, notamment Mashhad, Isfahan, Karaj et Sanandaj. Selon Global News, Trump a déclaré que les frappes contre l'Iran ont repris, affirmant qu'elles « auraient dû être faites il y a longtemps »."
     },
     {
-      "sujet": "Frappes israéliennes à Gaza",
-      "fait": "Des frappes aériennes israéliennes ont tué au moins 18 Palestiniens à Gaza le jour de l'an. Selon BBC World et Radio-Canada, ces attaques se poursuivent quotidiennement depuis la prise de fonction du Premier ministre israélien Gadi Eisenkot."
+      "sujet": "Tentative d'assassinat du chef suprême iranien",
+      "fait": "Selon Fox News et Axios rapportés par Al Jazeera et Reuters, Israël aurait tenté d'assassiner le chef suprême iranien Mojtaba Khamenei lors des dernières attaques."
     },
     {
-      "sujet": "Interdiction britannique de vente de tabac",
-      "fait": "Le Royaume-Uni a mis en place une interdiction permanente de vente de tabac aux personnes nées à partir du 1er janvier 2009. Selon CBC, cette mesure est entrée en vigueur le 1er janvier 2027."
+      "sujet": "Riposte iranienne avec missiles",
+      "fait": "D'après Al Jazeera, l'Iran a lancé des missiles vers Israël en représailles aux frappes américano-israéliennes."
     },
     {
-      "sujet": "Augmentation des tarifs douaniers américains",
-      "fait": "Le président américain Donald Trump a signé un décret augmentant les tarifs sur les véhicules automobiles canadiens de 25 % à 35 %. Selon Global News et Radio-Canada, cette hausse affecte les importations canadiennes."
+      "sujet": "Position britannique sur les frappes",
+      "fait": "Selon la BBC, le Premier ministre britannique Burnham a préconisé une alternative aux frappes contre l'Iran lors d'un appel avec Trump. La BBC rapporte que les bases britanniques n'ont pas été utilisées dans les frappes américaines du vendredi soir."
     },
     {
-      "sujet": "Augmentation des prix des Pixel 11",
-      "fait": "Google a augmenté les prix de sa gamme Pixel 11, le modèle 512GB passant de 1 019 $ à 1 099 $, et le Pixel 11 Pro 1TB passant de 1 449 $ à 1 799 $. Selon The Verge, cette hausse de 350 $ fait partie d'une vague d'augmentations dans l'industrie technologique."
+      "sujet": "Bilan des frappes israéliennes à Gaza",
+      "fait": "D'après la BBC et Associated Press, des frappes israéliennes ont tué au moins 18 à 20 Palestiniens à Gaza. La BBC précise qu'il y a eu des attaques quotidiennes depuis que le Premier ministre israélien Gadi Eisenkot a pris ses fonctions en promettant de mettre fin à la domination du Hamas."
     },
     {
-      "sujet": "Données envoyées à tiers par Anthropic",
-      "fait": "Anthropic a reconnu avoir envoyé par inadvertance les titres de chats et les données de localisation de Claude à la plateforme tierce Sift pendant plus de deux ans. Selon The Verge, Anthropic a déclaré que Sift n'avait pas besoin de ces données."
+      "sujet": "Crise humanitaire en Haïti",
+      "fait": "Selon Radio-Canada, 47 000 personnes ont été déplacées depuis le début des affrontements avec les gangs en Haïti. 2 500 soldats salvadoriens participent aux offensives contre les groupes criminels."
     },
     {
-      "sujet": "Avalanche au Cachemire himalayen",
-      "fait": "Une avalanche au Cachemire n'a pas été détectée pendant 4 jours, forçant les habitants à chercher seuls les survivants pendant que les réseaux mobiles étaient hors service. Selon BBC World, les routes étaient également bloquées."
+      "sujet": "Négociations commerciales Canada-États-Unis",
+      "fait": "D'après Radio-Canada, Ottawa considère l'obtention d'une entente commerciale avec les États-Unis comme une urgence. Donald Trump prévoit d'augmenter les tarifs sur les véhicules et pièces automobiles du Canada de 25 % à 35 %."
     },
     {
-      "sujet": "Accusations contre Cuba concernant des drones",
-      "fait": "Cuba reconnaît avoir fabriqué des drones qu'elle qualifie de défensifs. Selon BBC World, le chef du complexe militaire cubain déclare que l'installation abrite jusqu'à 30 drones aériens et 50 drones navals, aucun destiné à un usage offensif."
+      "sujet": "Stratégie démocrate face aux tarifs",
+      "fait": "Selon CBC World, les majorités démocrates à la Chambre et au Sénat envisagent d'abroger les droits de douane sur les meubles, les produits laitiers et autres biens la semaine prochaine, mais certaines mesures de la guerre commerciale canadienne pourraient échapper à leur portée législative."
     },
     {
-      "sujet": "Suspension de la Rose Bowl",
-      "fait": "La Rose Bowl a été reportée pour la première fois de son histoire en raison des tempêtes en Californie du Sud. Selon Sportsnet, le match a été déplacé du vendredi au samedi."
+      "sujet": "Interdiction du tabac au Royaume-Uni",
+      "fait": "D'après CBC, le Royaume-Uni a mis en place une interdiction permanente de vente de tabac aux personnes nées à partir du 1er janvier 2009, entrée en vigueur le 1er janvier 2027."
     },
     {
-      "sujet": "Accord commercial Canada-États-Unis",
-      "fait": "Ottawa signale l'urgence de parvenir à un accord commercial avec les États-Unis. Selon Radio-Canada et Le Devoir, les dirigeants démocrates ont mentionné que terminer la guerre commerciale avec le Canada serait une priorité absolue."
+      "sujet": "Cétacés en danger en Colombie-Britannique",
+      "fait": "Selon CBC, l'état d'un des deux orques résidentes du Nord piégées près de Prince Rupert, en Colombie-Britannique, a se détérioré à un point d'où peu de baleines tueuses se rétablissent."
     },
     {
-      "sujet": "Plongée du Nouvel An aux Pays-Bas",
-      "fait": "Plus de 10 000 personnes ont plongé dans la mer du Nord aux Pays-Bas pour accueillir la nouvelle année. Selon Al Jazeera, cette tradition annuelle s'est déroulée le 1er janvier 2027."
+      "sujet": "Inondations en Californie",
+      "fait": "D'après Al Jazeera, une puissante tempête hivernale a frappé la Californie le jour de l'an, causant des inondations dans les rues de Los Angeles et déclenchant des glissements de terrain."
     }
   ]
 }
